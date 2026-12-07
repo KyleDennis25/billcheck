@@ -27,3 +27,25 @@ class Flag(BaseModel):
 class ToolResult(BaseModel):
     flags: list[Flag]
     cleared: list[str]  # things the tool checked and found fine, with the reason
+
+
+class RawItem(BaseModel):
+    """One line as the model read it from the bill."""
+    date: str | None
+    code: str | None
+    description: str | None
+    units: int | None
+    modifiers: list[str]
+    charge: float | None
+
+
+class RawExtraction(BaseModel):
+    """What the model returns when reading a bill."""
+    is_bill: bool
+    items: list[RawItem]
+
+
+class Extraction(BaseModel):
+    status: str  # ok, not_a_bill or missing_codes
+    message: str
+    items: list[LineItem]

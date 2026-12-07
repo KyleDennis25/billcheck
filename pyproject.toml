@@ -6,8 +6,11 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "duckdb>=2.0.1",
+    "google-cloud-aiplatform>=2.11.0",
+    "litellm>=1.112.2",
     "pyarrow>=26.0.1",
     "pydantic>=2.14.4",
+    "pypdf>=7.3.0",
 ]
 
 [build-system]

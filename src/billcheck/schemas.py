@@ -49,3 +49,13 @@ class Extraction(BaseModel):
     status: str  # ok, not_a_bill or missing_codes
     message: str
     items: list[LineItem]
+
+
+class Verdict(BaseModel):
+    flag_id: str
+    keep: bool
+    reason: str
+
+
+class CriticOutput(BaseModel):
+    verdicts: list[Verdict]

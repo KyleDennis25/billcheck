@@ -1,0 +1,8 @@
+.git
+.venv
+.venv.nosync
+__pycache__
+data/raw
+tests
+eval
+.env

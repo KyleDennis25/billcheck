@@ -15,6 +15,8 @@ Reject a flag if:
 - a price comparison is worded as if it were a coding error
 - its wording says "illegal" or gives legal advice
 
+A price flag is a legitimate comparison, not a coding error. Keep it if it is labeled as a price comparison and its evidence shows the charge is far above the Medicare rate. Do not reject it just because it is not a coding error.
+
 Keep a flag only if the evidence directly supports it. Do not suggest new flags. Give one short sentence of reasoning per flag, and return one verdict for every flag."""
 
 

@@ -26,13 +26,11 @@ SYSTEM = """You audit a hospital bill. The bill's line items are in the user mes
 
 - Run the checks that could apply. Each check reads the bill itself, so call it with no arguments.
 - Only the checks can find problems. Never claim a problem the checks did not return.
-- When the checks are done, write a short plain-English summary of what they found, using only their results. Mention that price comparisons are not errors.
-- Say a charge "breaks Medicare's coding rule, which many insurers also follow". Never say "illegal" and never give legal advice."""
+- When the checks are done, reply with the single word DONE. Do not summarize the results."""
 
 
 class AgentResult(BaseModel):
-    flags: list[Flag]
-    questions: list[dict]  # patient questions still waiting for an answer: {"flag_id", "question"}
+    drafts: list[Flag]  # every flag the checks raised, before patient answers and the critic
     cleared: list[str]
     tool_calls: list[str]
     summary: str
@@ -63,7 +61,7 @@ def apply_answers(flags: list[Flag], answers: dict[str, bool]) -> tuple[list[Fla
     return kept, questions, dropped
 
 
-def run_agent(items: list[LineItem], answers: dict[str, bool] | None = None, usage=None) -> AgentResult:
+def run_agent(items: list[LineItem], usage=None) -> AgentResult:
     messages = [{"role": "system", "content": SYSTEM}, {"role": "user", "content": bill_table(items)}]
     found: dict[str, Flag] = {}
     cleared: list[str] = []
@@ -96,5 +94,4 @@ def run_agent(items: list[LineItem], answers: dict[str, bool] | None = None, usa
                 content = result.model_dump_json()
             messages.append({"role": "tool", "tool_call_id": call.id, "content": content})
 
-    flags, questions, dropped = apply_answers(list(found.values()), answers or {})
-    return AgentResult(flags=flags, questions=questions, cleared=cleared + dropped, tool_calls=calls, summary=summary)
+    return AgentResult(drafts=list(found.values()), cleared=cleared, tool_calls=calls, summary=summary)

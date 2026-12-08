@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BillCheck</title>
+<style>
+  :root { --ink:#1f2933; --muted:#64707d; --line:#dde3ea; --bg:#f6f8fa; --card:#fff; --accent:#1b5fa8; --warn:#b45309; --bad:#b42318; --ok:#1a7f4b; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:15px/1.5 system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:860px; margin:0 auto; padding:24px 16px 64px; }
+  h1 { margin:0; font-size:26px; }
+  h2 { font-size:16px; margin:0 0 8px; }
+  .tagline { color:var(--muted); margin:2px 0 14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:16px; margin-bottom:14px; }
+  .notice { font-size:13px; color:var(--muted); }
+  textarea { width:100%; min-height:170px; font:13px/1.4 ui-monospace, monospace; padding:10px; border:1px solid var(--line); border-radius:6px; }
+  button { font:inherit; padding:7px 14px; border-radius:6px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  button.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+  button:disabled { opacity:.5; cursor:default; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin:8px 0; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--line); }
+  td.num, th.num { text-align:right; }
+  .flag { border-left:4px solid var(--bad); padding:8px 12px; margin:10px 0; background:#fff7f6; border-radius:0 6px 6px 0; }
+  .flag.price { border-color:var(--warn); background:#fffaf0; }
+  .badge { display:inline-block; font-size:12px; padding:1px 8px; border-radius:10px; background:#e8eef5; margin-right:6px; }
+  .chip { display:inline-block; font:12px ui-monospace, monospace; padding:2px 8px; border-radius:4px; background:#eef2f6; margin:0 6px 4px 0; }
+  .muted { color:var(--muted); font-size:13px; }
+  .big { font-size:20px; font-weight:600; }
+  details { font-size:13px; margin-top:4px; }
+  pre { margin:4px 0 0; padding:8px; background:#f1f4f7; border-radius:4px; overflow:auto; }
+  .error { color:var(--bad); }
+  #summary { white-space:pre-wrap; }
+</style>
+</head>
+<body>
+<main>
+  <h1>BillCheck</h1>
+  <p class="tagline">Checks a hospital bill against Medicare billing rules and flags only what it can prove.</p>
+
+  <div class="card notice">
+    Use sample, synthetic or redacted bills only. Nothing is stored or sent anywhere. Flags show where a bill breaks Medicare's coding rules, which many insurers also follow. This is not legal advice.
+  </div>
+
+  <div class="card">
+    <h2>1. Add a bill</h2>
+    <div class="row" id="samples"></div>
+    <textarea id="text" placeholder="Paste the text of an itemized bill here, or pick a sample above."></textarea>
+    <div class="row">
+      <label class="muted">or upload a PDF: <input type="file" id="pdf" accept="application/pdf"></label>
+    </div>
+    <div class="row">
+      <button class="primary" id="go">Check this bill</button>
+      <span class="muted" id="status"></span>
+    </div>
+  </div>
+
+  <div id="lines" class="card" hidden></div>
+  <div id="checks" class="card" hidden></div>
+  <div id="questions" class="card" hidden></div>
+  <div id="findings" class="card" hidden></div>
+  <div id="cost" class="muted"></div>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => '$' + Number(n).toLocaleString(undefined, {minimumFractionDigits: 2, maximumFractionDigits: 2});
+
+let sessionId = null, answers = {}, totalCost = 0, totalCalls = 0;
+
+async function post(url, body, isForm) {
+  const r = await fetch(url, {method: 'POST', headers: isForm ? {} : {'Content-Type': 'application/json'},
+                              body: isForm ? body : JSON.stringify(body)});
+  const data = await r.json();
+  if (!r.ok) throw new Error(data.error || 'Something went wrong.');
+  return data;
+}
+
+function addCost(u) {
+  totalCost += u.cost; totalCalls += u.calls;
+  $('cost').textContent = `Model calls: ${totalCalls}, cost so far: $${totalCost.toFixed(3)}`;
+}
+
+function showLines(items) {
+  $('lines').hidden = false;
+  $('lines').innerHTML = '<h2>2. What was read from the bill</h2><table><tr><th>#</th><th>Date</th><th>Code</th><th>Description</th><th class="num">Units</th><th>Modifiers</th><th class="num">Charge</th></tr>' +
+    items.map(i => `<tr><td>${i.line}</td><td>${esc(i.date)}</td><td>${esc(i.code)}</td><td>${esc(i.description)}</td><td class="num">${i.units}</td><td>${esc(i.modifiers.join(', '))}</td><td class="num">${money(i.charge)}</td></tr>`).join('') +
+    '</table>';
+}
+
+function showReport(r) {
+  $('checks').hidden = false;
+  $('checks').innerHTML = '<h2>3. Checks run</h2>' + r.tool_calls.map(t => `<span class="chip">${esc(t)}</span>`).join('') +
+    (r.cleared.length ? '<div class="muted">Checked and fine:</div><ul class="muted">' + r.cleared.map(c => `<li>${esc(c)}</li>`).join('') + '</ul>' : '');
+
+  $('questions').hidden = r.questions.length === 0;
+  $('questions').innerHTML = r.questions.length ? '<h2>We need your help with this</h2>' +
+    r.questions.map(q => `<div class="flag" data-id="${esc(q.flag_id)}"><div>${esc(q.question)}</div><div class="row">
+      <button data-yes="1">Yes, it happened</button><button data-yes="0">No, it did not</button></div></div>`).join('') : '';
+  document.querySelectorAll('#questions button').forEach(b => b.onclick = () => answer(b));
+
+  const flags = r.flags.map(f => `<div class="flag ${f.kind === 'price' ? 'price' : ''}">
+      <span class="badge">${f.kind === 'price' ? 'Price comparison' : esc(f.kind)}</span>
+      <span class="badge">Lines ${f.lines.join(', ')} (${esc(f.codes.join(', '))})</span>
+      <span class="badge">${esc(f.confidence)} confidence</span> <b>${money(f.amount_at_issue)}</b>
+      <div>${esc(f.explanation)}</div>
+      <details><summary>Evidence</summary><pre>${esc(JSON.stringify(f.evidence, null, 2))}</pre></details></div>`).join('');
+  const rejected = r.rejected.map(x => `<div class="muted">Dropped by the reviewer: lines ${x.flag.lines.join(', ')} (${esc(x.flag.kind)}). ${esc(x.reason)}</div>`).join('');
+  $('findings').hidden = false;
+  $('findings').innerHTML = '<h2>4. Findings</h2>' +
+    `<div>Possible coding savings: <span class="big">${money(r.estimated_savings)}</span> &nbsp; Charges above Medicare rates: <span class="big">${money(r.price_gap)}</span> <span class="muted">(price comparison only)</span></div>` +
+    (flags || '<p>No provable problems found.</p>') + rejected +
+    `<h2 style="margin-top:12px">Summary</h2><div id="summary">${esc(r.summary)}</div>`;
+}
+
+async function answer(button) {
+  const box = button.closest('.flag');
+  answers[box.dataset.id] = button.dataset.yes === '1';
+  box.querySelectorAll('button').forEach(b => b.disabled = true);
+  if ([...document.querySelectorAll('#questions .flag')].every(b => b.dataset.id in answers)) {
+    $('status').textContent = 'Updating the report...';
+    try {
+      const data = await post('/answer', {session_id: sessionId, answers});
+      addCost(data.usage); showReport(data.report); $('status').textContent = '';
+    } catch (e) { $('status').innerHTML = `<span class="error">${esc(e.message)}</span>`; }
+  }
+}
+
+async function run() {
+  $('go').disabled = true; answers = {}; totalCost = 0; totalCalls = 0; $('cost').textContent = '';
+  for (const id of ['lines', 'checks', 'questions', 'findings']) $(id).hidden = true;
+  try {
+    $('status').textContent = 'Reading the bill...';
+    const file = $('pdf').files[0];
+    let data;
+    if (file && !$('text').value.trim()) {
+      const form = new FormData(); form.append('file', file);
+      data = await post('/extract-pdf', form, true);
+    } else {
+      data = await post('/extract', {text: $('text').value});
+    }
+    addCost(data.usage);
+    const ex = data.extraction;
+    if (ex.status !== 'ok') { $('status').innerHTML = `<span class="error">${esc(ex.message)}</span>`; return; }
+    showLines(ex.items);
+    $('status').textContent = ex.message + ' Running the checks...';
+    const audit = await post('/audit', {items: ex.items});
+    sessionId = audit.session_id; addCost(audit.usage); showReport(audit.report);
+    $('status').textContent = '';
+  } catch (e) {
+    $('status').innerHTML = `<span class="error">${esc(e.message)}</span>`;
+  } finally { $('go').disabled = false; }
+}
+
+$('go').onclick = run;
+$('pdf').onchange = () => { if ($('pdf').files[0]) $('text').value = ''; };
+fetch('/samples').then(r => r.json()).then(list => {
+  $('samples').innerHTML = '<span class="muted">Samples:</span>';
+  list.forEach(s => { const b = document.createElement('button'); b.textContent = s.title;
+    b.onclick = () => { $('text').value = s.text; $('pdf').value = ''; }; $('samples').appendChild(b); });
+});
+</script>
+</body>
+</html>

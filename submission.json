@@ -1,1 +1,4 @@
-{"deploy_url": "https://<my-service>.run.app", "authors": ["kd3070"]}
+{
+    "deploy_url": "https://billcheck-425887394975.us-east1.run.app", 
+    "authors": ["kd3070"]
+}

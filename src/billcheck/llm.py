@@ -6,6 +6,8 @@ import litellm
 litellm.suppress_debug_info = True
 
 MODEL = os.environ.get("BILLCHECK_MODEL", "vertex_ai/gemini-3.5-flash")
+# How much the model thinks before answering: low, medium or high. Use "default" to leave it to the model.
+REASONING = os.environ.get("BILLCHECK_REASONING", "low")
 
 
 class Usage:
@@ -27,6 +29,8 @@ class Usage:
 
 def complete(messages, usage=None, model=None, **kwargs):
     """Call the model and return its message. Retries because Vertex rate-limits bursts."""
+    if REASONING != "default":
+        kwargs.setdefault("reasoning_effort", REASONING)
     response = litellm.completion(model=model or MODEL, vertex_location="global", messages=messages,
                                   num_retries=5, **kwargs)
     if usage is not None:

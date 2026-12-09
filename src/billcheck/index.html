@@ -106,13 +106,28 @@ function showReport(r) {
       <span class="badge">Lines ${f.lines.join(', ')} (${esc(f.codes.join(', '))})</span>
       <span class="badge">${esc(f.confidence)} confidence</span> <b>${money(f.amount_at_issue)}</b>
       <div>${esc(f.explanation)}</div>
+      <label class="muted"><input type="checkbox" class="approve" data-id="${esc(f.id)}"> Include this in my letter</label>
       <details><summary>Evidence</summary><pre>${esc(JSON.stringify(f.evidence, null, 2))}</pre></details></div>`).join('');
   const rejected = r.rejected.map(x => `<div class="muted">Dropped by the reviewer: lines ${x.flag.lines.join(', ')} (${esc(x.flag.kind)}). ${esc(x.reason)}</div>`).join('');
   $('findings').hidden = false;
   $('findings').innerHTML = '<h2>4. Findings</h2>' +
     `<div>Possible coding savings: <span class="big">${money(r.estimated_savings)}</span> &nbsp; Charges above Medicare rates: <span class="big">${money(r.price_gap)}</span> <span class="muted">(price comparison only)</span></div>` +
     (flags || '<p>No provable problems found.</p>') + rejected +
-    `<h2 style="margin-top:12px">Summary</h2><div id="summary">${esc(r.summary)}</div>`;
+    `<h2 style="margin-top:12px">Summary</h2><div id="summary">${esc(r.summary)}</div>` +
+    (r.flags.length ? `<h2 style="margin-top:12px">5. Your letter</h2>
+      <div class="muted">Tick the flags you agree with, then draft a letter from those only. Nothing is sent: you review it and send it yourself.</div>
+      <div class="row"><button class="primary" id="letterBtn">Draft letter from approved flags</button></div><div id="letter"></div>` : '');
+  if (r.flags.length) $('letterBtn').onclick = draftLetter;
+}
+
+async function draftLetter() {
+  const ids = [...document.querySelectorAll('.approve:checked')].map(c => c.dataset.id);
+  if (!ids.length) { $('letter').innerHTML = '<span class="error">Tick at least one flag first.</span>'; return; }
+  try {
+    const data = await post('/letter', {session_id: sessionId, flag_ids: ids});
+    $('letter').innerHTML = '<textarea id="letterText" style="min-height:340px"></textarea>';
+    $('letterText').value = data.letter;
+  } catch (e) { $('letter').innerHTML = `<span class="error">${esc(e.message)}</span>`; }
 }
 
 async function answer(button) {

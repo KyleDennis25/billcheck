@@ -6,8 +6,9 @@ from fastapi import FastAPI, UploadFile
 from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 
-from .agent import AgentResult, run_agent
+from .agent import run_agent
 from .extract import extract_bill, pdf_to_text
+from .letter import draft_letter
 from .llm import Usage
 from .pipeline import finish
 from .samples import SAMPLES, render
@@ -17,8 +18,9 @@ MAX_PDF_BYTES = 5_000_000
 
 app = FastAPI()
 
-# session id -> (line items, agent result). Kept in memory, so it is lost when the server restarts.
-sessions: dict[str, tuple[list[LineItem], AgentResult]] = {}
+# session id -> {"items", "result" (agent result), "report" (latest report)}.
+# Kept in memory, so it is lost when the server restarts.
+sessions: dict[str, dict] = {}
 
 
 class ExtractRequest(BaseModel):
@@ -33,6 +35,11 @@ class AuditRequest(BaseModel):
 class AnswerRequest(BaseModel):
     session_id: str
     answers: dict[str, bool]
+
+
+class LetterRequest(BaseModel):
+    session_id: str
+    flag_ids: list[str]  # the flags the user approved
 
 
 def usage_dict(usage: Usage) -> dict:
@@ -94,7 +101,7 @@ def audit(request: AuditRequest):
     except Exception as e:
         return error(f"The model call failed: {type(e).__name__}: {str(e)[:200]}", 502)
     session_id = str(uuid.uuid4())
-    sessions[session_id] = (request.items, result)
+    sessions[session_id] = {"items": request.items, "result": result, "report": report}
     return {"session_id": session_id, "report": report, "usage": usage_dict(usage)}
 
 
@@ -102,10 +109,23 @@ def audit(request: AuditRequest):
 def answer(request: AnswerRequest):
     if request.session_id not in sessions:
         return error("This session has expired. Run the check again.", 404)
-    items, result = sessions[request.session_id]
+    session = sessions[request.session_id]
     usage = Usage()
     try:
-        report = finish(items, result, answers=request.answers, usage=usage)
+        report = finish(session["items"], session["result"], answers=request.answers, usage=usage)
     except Exception as e:
         return error(f"The model call failed: {type(e).__name__}: {str(e)[:200]}", 502)
+    session["report"] = report
     return {"report": report, "usage": usage_dict(usage)}
+
+
+@app.post("/letter")
+def letter(request: LetterRequest):
+    """Draft a letter from the flags the user approved. Only flags in the server's own report can be approved."""
+    if request.session_id not in sessions:
+        return error("This session has expired. Run the check again.", 404)
+    session = sessions[request.session_id]
+    approved = [f for f in session["report"].flags if f.id in request.flag_ids]
+    if not approved:
+        return error("Approve at least one flag to draft a letter.")
+    return {"letter": draft_letter(session["items"], approved)}

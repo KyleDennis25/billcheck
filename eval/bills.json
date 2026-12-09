@@ -1,0 +1,5831 @@
+[
+ {
+  "id": "clean-01",
+  "category": "clean",
+  "tricky": null,
+  "layout": "table",
+  "text": "St. Anselm Regional Hospital | Statement of charges | Account 49291\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n12/15/2026 | 99283 |  | ER visit, level 3 | 1 | $651.89\n12/15/2026 | 74177 |  | CT abdomen and pelvis, with contrast | 1 | $469.39\n12/15/2026 | 72125 |  | CT neck spine, no contrast | 1 | $219.44\n12/15/2026 | 72128 |  | CT mid-back spine, no contrast | 1 | $200.51\n12/15/2026 | 71045 |  | Chest x-ray, 1 view | 1 | $159.66\n12/15/2026 | 70470 |  | CT head, with and without contrast | 2 | $764.35\n\nTotal charges: $2,465.24\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-15",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 651.89
+   },
+   {
+    "line": 2,
+    "date": "2026-12-15",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 469.39
+   },
+   {
+    "line": 3,
+    "date": "2026-12-15",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 219.44
+   },
+   {
+    "line": 4,
+    "date": "2026-12-15",
+    "code": "72128",
+    "description": "CT mid-back spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 200.51
+   },
+   {
+    "line": 5,
+    "date": "2026-12-15",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 1,
+    "modifiers": [],
+    "charge": 159.66
+   },
+   {
+    "line": 6,
+    "date": "2026-12-15",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 764.35
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-02",
+  "category": "clean",
+  "tricky": null,
+  "layout": "columns",
+  "text": "St. Anselm Regional Hospital - Itemized Statement\nAccount: 26952\nDate of service: 2026-10-16\n\n99282       ER visit, level 2                           1  $319.83\n70450       CT head, no contrast                        1  $131.06\n36415       Blood draw                                  2  $48.89\n76700       Abdominal ultrasound, complete              1  $206.47\n\nTotal charges: $706.25\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-16",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 319.83
+   },
+   {
+    "line": 2,
+    "date": "2026-10-16",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 131.06
+   },
+   {
+    "line": 3,
+    "date": "2026-10-16",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 2,
+    "modifiers": [],
+    "charge": 48.89
+   },
+   {
+    "line": 4,
+    "date": "2026-10-16",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 206.47
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-03",
+  "category": "clean",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Riverside Medical Center\nPatient account 23419\nService date: 11/04/2026\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $263.15\nLine 2: 29125 Short arm splint - qty 1 - charge $228.05\nLine 3: 74176 CT abdomen and pelvis, no contrast - qty 2 - charge $645.62\nLine 4: 72125 CT neck spine, no contrast - qty 1 - charge $209.47\nLine 5: 85025 Complete blood count - qty 1 - charge $49.24\nLine 6: 76705 Abdominal ultrasound, limited - qty 1 - charge $184.65\n\nTotal charges: $1,580.18\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-04",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 263.15
+   },
+   {
+    "line": 2,
+    "date": "2026-11-04",
+    "code": "29125",
+    "description": "Short arm splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 228.05
+   },
+   {
+    "line": 3,
+    "date": "2026-11-04",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 645.62
+   },
+   {
+    "line": 4,
+    "date": "2026-11-04",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 209.47
+   },
+   {
+    "line": 5,
+    "date": "2026-11-04",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 1,
+    "modifiers": [],
+    "charge": 49.24
+   },
+   {
+    "line": 6,
+    "date": "2026-11-04",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 1,
+    "modifiers": [],
+    "charge": 184.65
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-04",
+  "category": "clean",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Northgate General - Itemized Statement\nAccount: 39719\nDate of service: 10/20/2026\n\n99285       ER visit, level 5                           1  $840.56\n81001       Urinalysis with microscopy                  1  $37.32\n96375       IV push, additional drug                    1  $93.94\n\nTotal charges: $971.82\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-20",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 840.56
+   },
+   {
+    "line": 2,
+    "date": "2026-10-20",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 37.32
+   },
+   {
+    "line": 3,
+    "date": "2026-10-20",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 93.94
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-05",
+  "category": "clean",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Northgate General\nPatient account 96149\nService date: Dec 5, 2026\n\nLine 1: 99285 ER visit, level 5 - qty 1 - charge $1,089.90\nLine 2: 70450 CT head, no contrast - qty 1 - charge $147.55\nLine 3: 71260 CT chest, with contrast - qty 2 - charge $776.94\n\nTotal charges: $2,014.39\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-05",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1089.9
+   },
+   {
+    "line": 2,
+    "date": "2026-12-05",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 147.55
+   },
+   {
+    "line": 3,
+    "date": "2026-12-05",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 776.94
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-06",
+  "category": "clean",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Lakeview Community Hospital - Itemized Statement\nAccount: 46296\nDate of service: 10/18/2026\n\n99282       ER visit, level 2                           1  $291.53\n73610       Ankle x-ray, 3 views                        1  $141.47\n85610       Prothrombin time                            2  $95.37\n29125       Short arm splint                            1  $180.42\n\nTotal charges: $708.79\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-18",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 291.53
+   },
+   {
+    "line": 2,
+    "date": "2026-10-18",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 141.47
+   },
+   {
+    "line": 3,
+    "date": "2026-10-18",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 2,
+    "modifiers": [],
+    "charge": 95.37
+   },
+   {
+    "line": 4,
+    "date": "2026-10-18",
+    "code": "29125",
+    "description": "Short arm splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 180.42
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-07",
+  "category": "clean",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Maple Grove Hospital - Itemized Statement\nAccount: 66560\nDate of service: 2026-10-22\n\n99281       ER visit, level 1                           1  $155.87\n71046       Chest x-ray, 2 views                        2  $402.21\n12001       Wound repair, up to 2.5 cm                  1  $286.02\n\nTotal charges: $844.10\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-22",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 155.87
+   },
+   {
+    "line": 2,
+    "date": "2026-10-22",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 402.21
+   },
+   {
+    "line": 3,
+    "date": "2026-10-22",
+    "code": "12001",
+    "description": "Wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 286.02
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-08",
+  "category": "clean",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Riverside Medical Center - Itemized Statement\nAccount: 44662\nDate of service: 12/03/2026\n\n99284       ER visit, level 4                           1  $685.04\n73562       Knee x-ray, 3 views                         2  $404.42\n71046       Chest x-ray, 2 views                        1  $206.81\n71250       CT chest, no contrast                       1  $230.92\n\nTotal charges: $1,527.19\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-03",
+    "code": "99284",
+    "description": "ER visit, level 4",
+    "units": 1,
+    "modifiers": [],
+    "charge": 685.04
+   },
+   {
+    "line": 2,
+    "date": "2026-12-03",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 404.42
+   },
+   {
+    "line": 3,
+    "date": "2026-12-03",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 206.81
+   },
+   {
+    "line": 4,
+    "date": "2026-12-03",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 230.92
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-09",
+  "category": "clean",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Lakeview Community Hospital\nPatient account 63044\nService date: Dec 23, 2026\n\nLine 1: 99284 ER visit, level 4 - qty 1 - charge $517.47\nLine 2: 29515 Short leg splint - qty 1 - charge $307.98\nLine 3: 76705 Abdominal ultrasound, limited - qty 2 - charge $505.08\nLine 4: 73610 Ankle x-ray, 3 views - qty 1 - charge $180.07\nLine 5: 71250 CT chest, no contrast - qty 1 - charge $172.10\nLine 6: 93306 Heart ultrasound, complete - qty 1 - charge $1,227.45\n\nTotal charges: $2,910.15\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-23",
+    "code": "99284",
+    "description": "ER visit, level 4",
+    "units": 1,
+    "modifiers": [],
+    "charge": 517.47
+   },
+   {
+    "line": 2,
+    "date": "2026-12-23",
+    "code": "29515",
+    "description": "Short leg splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 307.98
+   },
+   {
+    "line": 3,
+    "date": "2026-12-23",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 2,
+    "modifiers": [],
+    "charge": 505.08
+   },
+   {
+    "line": 4,
+    "date": "2026-12-23",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 180.07
+   },
+   {
+    "line": 5,
+    "date": "2026-12-23",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 172.1
+   },
+   {
+    "line": 6,
+    "date": "2026-12-23",
+    "code": "93306",
+    "description": "Heart ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1227.45
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-10",
+  "category": "clean",
+  "tricky": null,
+  "layout": "table",
+  "text": "Riverside Medical Center | Statement of charges | Account 49275\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nOct 19, 2026 | 99281 |  | ER visit, level 1 | 1 | $189.91\nOct 19, 2026 | 74177 |  | CT abdomen and pelvis, with contrast | 1 | $540.71\nOct 19, 2026 | 71260 |  | CT chest, with contrast | 1 | $245.98\n\nTotal charges: $976.60\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-19",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 189.91
+   },
+   {
+    "line": 2,
+    "date": "2026-10-19",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 540.71
+   },
+   {
+    "line": 3,
+    "date": "2026-10-19",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 245.98
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-11",
+  "category": "clean",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Northgate General\nPatient account 43055\nService date: 12/03/2026\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $204.15\nLine 2: 76700 Abdominal ultrasound, complete - qty 1 - charge $186.74\nLine 3: 72125 CT neck spine, no contrast - qty 1 - charge $137.16\nLine 4: 71046 Chest x-ray, 2 views - qty 1 - charge $177.03\n\nTotal charges: $705.08\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-03",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 204.15
+   },
+   {
+    "line": 2,
+    "date": "2026-12-03",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 186.74
+   },
+   {
+    "line": 3,
+    "date": "2026-12-03",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 137.16
+   },
+   {
+    "line": 4,
+    "date": "2026-12-03",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 177.03
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-12",
+  "category": "clean",
+  "tricky": null,
+  "layout": "table",
+  "text": "Lakeview Community Hospital | Statement of charges | Account 37618\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n11/15/2026 | 99283 |  | ER visit, level 3 | 1 | $413.24\n11/15/2026 | 93306 |  | Heart ultrasound, complete | 1 | $1,297.10\n11/15/2026 | 83735 |  | Magnesium test | 1 | $47.24\n11/15/2026 | 96372 |  | Injection | 1 | $160.65\n\nTotal charges: $1,918.23\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-15",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 413.24
+   },
+   {
+    "line": 2,
+    "date": "2026-11-15",
+    "code": "93306",
+    "description": "Heart ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1297.1
+   },
+   {
+    "line": 3,
+    "date": "2026-11-15",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 47.24
+   },
+   {
+    "line": 4,
+    "date": "2026-11-15",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [],
+    "charge": 160.65
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-13",
+  "category": "clean",
+  "tricky": null,
+  "layout": "table",
+  "text": "Northgate General | Statement of charges | Account 76972\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nOct 5, 2026 | 99285 |  | ER visit, level 5 | 1 | $796.05\nOct 5, 2026 | 81001 |  | Urinalysis with microscopy | 1 | $44.19\nOct 5, 2026 | 96360 |  | IV hydration, first hour | 1 | $483.54\nOct 5, 2026 | 73030 |  | Shoulder x-ray | 1 | $117.54\nOct 5, 2026 | 96375 |  | IV push, additional drug | 1 | $93.86\n\nTotal charges: $1,535.18\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-05",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 796.05
+   },
+   {
+    "line": 2,
+    "date": "2026-10-05",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 44.19
+   },
+   {
+    "line": 3,
+    "date": "2026-10-05",
+    "code": "96360",
+    "description": "IV hydration, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 483.54
+   },
+   {
+    "line": 4,
+    "date": "2026-10-05",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 117.54
+   },
+   {
+    "line": 5,
+    "date": "2026-10-05",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 93.86
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "clean-14",
+  "category": "clean",
+  "tricky": null,
+  "layout": "table",
+  "text": "Lakeview Community Hospital | Statement of charges | Account 58274\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nOct 18, 2026 | 99282 |  | ER visit, level 2 | 1 | $333.79\nOct 18, 2026 | 76700 |  | Abdominal ultrasound, complete | 1 | $198.72\nOct 18, 2026 | 74177 |  | CT abdomen and pelvis, with contrast | 2 | $1,630.68\nOct 18, 2026 | 71046 |  | Chest x-ray, 2 views | 2 | $304.59\nOct 18, 2026 | 73562 |  | Knee x-ray, 3 views | 1 | $132.73\nOct 18, 2026 | 12001 |  | Wound repair, up to 2.5 cm | 1 | $288.95\n\nTotal charges: $2,889.46\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-18",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 333.79
+   },
+   {
+    "line": 2,
+    "date": "2026-10-18",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 198.72
+   },
+   {
+    "line": 3,
+    "date": "2026-10-18",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 1630.68
+   },
+   {
+    "line": 4,
+    "date": "2026-10-18",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 304.59
+   },
+   {
+    "line": 5,
+    "date": "2026-10-18",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 132.73
+   },
+   {
+    "line": 6,
+    "date": "2026-10-18",
+    "code": "12001",
+    "description": "Wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 288.95
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-01",
+  "category": "tricky",
+  "tricky": "modifier_bundle",
+  "layout": "columns",
+  "text": "Harborview Health - Itemized Statement\nAccount: 15183\nDate of service: 11/28/2026\n\n99285       ER visit, level 5                           1  $877.70\n85025       Complete blood count                        1  $50.15\n36410       Blood draw by skilled nurse                 1  $63.67\n96374       IV push, single drug                        1  $289.17\n96372-XS    Injection                                   1  $150.15\n\nTotal charges: $1,430.84\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-28",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 877.7
+   },
+   {
+    "line": 2,
+    "date": "2026-11-28",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 1,
+    "modifiers": [],
+    "charge": 50.15
+   },
+   {
+    "line": 3,
+    "date": "2026-11-28",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 1,
+    "modifiers": [],
+    "charge": 63.67
+   },
+   {
+    "line": 4,
+    "date": "2026-11-28",
+    "code": "96374",
+    "description": "IV push, single drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 289.17
+   },
+   {
+    "line": 5,
+    "date": "2026-11-28",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [
+     "XS"
+    ],
+    "charge": 150.15
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-02",
+  "category": "tricky",
+  "tricky": "em_modifier_25",
+  "layout": "narrative",
+  "text": "Northgate General\nPatient account 57489\nService date: 2026-11-23\n\nLine 1: 99282 (modifier 25) ER visit, level 2 - qty 1 - charge $232.03\nLine 2: 12011 Face wound repair, up to 2.5 cm - qty 1 - charge $410.13\nLine 3: 76700 Abdominal ultrasound, complete - qty 1 - charge $246.75\nLine 4: 90471 Vaccine administration - qty 1 - charge $131.79\n\nTotal charges: $1,020.70\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-23",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [
+     "25"
+    ],
+    "charge": 232.03
+   },
+   {
+    "line": 2,
+    "date": "2026-11-23",
+    "code": "12011",
+    "description": "Face wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 410.13
+   },
+   {
+    "line": 3,
+    "date": "2026-11-23",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 246.75
+   },
+   {
+    "line": 4,
+    "date": "2026-11-23",
+    "code": "90471",
+    "description": "Vaccine administration",
+    "units": 1,
+    "modifiers": [],
+    "charge": 131.79
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-03",
+  "category": "tricky",
+  "tricky": "repeat_modifier_76",
+  "layout": "columns",
+  "text": "Riverside Medical Center - Itemized Statement\nAccount: 20255\nDate of service: Oct 15, 2026\n\n99284       ER visit, level 4                           1  $612.89\n96372       Injection                                   1  $105.10\n96372-76    Injection                                   1  $105.10\n73562       Knee x-ray, 3 views                         2  $220.19\n76700       Abdominal ultrasound, complete              1  $213.33\n74176       CT abdomen and pelvis, no contrast          2  $1,075.98\n\nTotal charges: $2,332.59\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-15",
+    "code": "99284",
+    "description": "ER visit, level 4",
+    "units": 1,
+    "modifiers": [],
+    "charge": 612.89
+   },
+   {
+    "line": 2,
+    "date": "2026-10-15",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [],
+    "charge": 105.1
+   },
+   {
+    "line": 3,
+    "date": "2026-10-15",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [
+     "76"
+    ],
+    "charge": 105.1
+   },
+   {
+    "line": 4,
+    "date": "2026-10-15",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 220.19
+   },
+   {
+    "line": 5,
+    "date": "2026-10-15",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 213.33
+   },
+   {
+    "line": 6,
+    "date": "2026-10-15",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 1075.98
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-04",
+  "category": "tricky",
+  "tricky": "units_at_limit",
+  "layout": "table",
+  "text": "St. Anselm Regional Hospital | Statement of charges | Account 66352\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 23, 2026 | 99281 |  | ER visit, level 1 | 1 | $139.71\nNov 23, 2026 | 70470 |  | CT head, with and without contrast | 1 | $278.99\nNov 23, 2026 | 81001 |  | Urinalysis with microscopy | 1 | $28.42\nNov 23, 2026 | 73560 |  | Knee x-ray, 1-2 views | 4 | $472.54\n\nTotal charges: $919.66\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-23",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 139.71
+   },
+   {
+    "line": 2,
+    "date": "2026-11-23",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 278.99
+   },
+   {
+    "line": 3,
+    "date": "2026-11-23",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 28.42
+   },
+   {
+    "line": 4,
+    "date": "2026-11-23",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 4,
+    "modifiers": [],
+    "charge": 472.54
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-05",
+  "category": "tricky",
+  "tricky": "price_just_under",
+  "layout": "narrative",
+  "text": "St. Anselm Regional Hospital\nPatient account 58886\nService date: Nov 10, 2026\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $362.95\nLine 2: 76700 Abdominal ultrasound, complete - qty 1 - charge $224.04\nLine 3: 72125 CT neck spine, no contrast - qty 1 - charge $309.75\nLine 4: 71046 Chest x-ray, 2 views - qty 1 - charge $189.89\n\nTotal charges: $1,086.63\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-10",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 362.95
+   },
+   {
+    "line": 2,
+    "date": "2026-11-10",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 224.04
+   },
+   {
+    "line": 3,
+    "date": "2026-11-10",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 309.75
+   },
+   {
+    "line": 4,
+    "date": "2026-11-10",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 189.89
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-06",
+  "category": "tricky",
+  "tricky": "unrated_high_charge",
+  "layout": "narrative",
+  "text": "Maple Grove Hospital\nPatient account 95412\nService date: 10/09/2026\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $401.33\nLine 2: 71045 Chest x-ray, 1 view - qty 1 - charge $117.98\nLine 3: 36410 Blood draw by skilled nurse - qty 1 - charge $54.53\nLine 4: 36415 Blood draw - qty 1 - charge $24.25\nLine 5: 80048 Basic metabolic panel - qty 1 - charge $501.99\n\nTotal charges: $1,100.08\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-09",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 401.33
+   },
+   {
+    "line": 2,
+    "date": "2026-10-09",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 1,
+    "modifiers": [],
+    "charge": 117.98
+   },
+   {
+    "line": 3,
+    "date": "2026-10-09",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 1,
+    "modifiers": [],
+    "charge": 54.53
+   },
+   {
+    "line": 4,
+    "date": "2026-10-09",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 24.25
+   },
+   {
+    "line": 5,
+    "date": "2026-10-09",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 501.99
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-07",
+  "category": "tricky",
+  "tricky": "same_code_other_day",
+  "layout": "table",
+  "text": "Riverside Medical Center | Statement of charges | Account 82292\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n10/05/2026 | 99281 |  | ER visit, level 1 | 1 | $188.03\n10/05/2026 | 51701 |  | Bladder catheter | 1 | $316.77\n10/05/2026 | 71045 |  | Chest x-ray, 1 view | 2 | $405.78\n10/05/2026 | 73562 |  | Knee x-ray, 3 views | 2 | $237.61\n10/05/2026 | 72125 |  | CT neck spine, no contrast | 1 | $139.77\n10/05/2026 | 83735 |  | Magnesium test | 1 | $51.52\n10/06/2026 | 71045 |  | Chest x-ray, 1 view | 2 | $405.78\n\nTotal charges: $1,745.26\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-05",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 188.03
+   },
+   {
+    "line": 2,
+    "date": "2026-10-05",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 316.77
+   },
+   {
+    "line": 3,
+    "date": "2026-10-05",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 2,
+    "modifiers": [],
+    "charge": 405.78
+   },
+   {
+    "line": 4,
+    "date": "2026-10-05",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 237.61
+   },
+   {
+    "line": 5,
+    "date": "2026-10-05",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 139.77
+   },
+   {
+    "line": 6,
+    "date": "2026-10-05",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 51.52
+   },
+   {
+    "line": 7,
+    "date": "2026-10-06",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 2,
+    "modifiers": [],
+    "charge": 405.78
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-08",
+  "category": "tricky",
+  "tricky": "bilateral",
+  "layout": "table",
+  "text": "Maple Grove Hospital | Statement of charges | Account 65059\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nDec 18, 2026 | 99284 |  | ER visit, level 4 | 1 | $557.10\nDec 18, 2026 | 96365 |  | IV infusion, first hour | 1 | $325.20\nDec 18, 2026 | 74176 |  | CT abdomen and pelvis, no contrast | 1 | $304.55\nDec 18, 2026 | 73030 |  | Shoulder x-ray | 1 | $177.95\nDec 18, 2026 | 73610 |  | Ankle x-ray, 3 views | 1 | $119.25\nDec 18, 2026 | 73560 | LT | Knee x-ray, 1-2 views | 1 | $170.66\nDec 18, 2026 | 73560 | RT | Knee x-ray, 1-2 views | 1 | $170.66\n\nTotal charges: $1,825.37\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-18",
+    "code": "99284",
+    "description": "ER visit, level 4",
+    "units": 1,
+    "modifiers": [],
+    "charge": 557.1
+   },
+   {
+    "line": 2,
+    "date": "2026-12-18",
+    "code": "96365",
+    "description": "IV infusion, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 325.2
+   },
+   {
+    "line": 3,
+    "date": "2026-12-18",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 304.55
+   },
+   {
+    "line": 4,
+    "date": "2026-12-18",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 177.95
+   },
+   {
+    "line": 5,
+    "date": "2026-12-18",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 119.25
+   },
+   {
+    "line": 6,
+    "date": "2026-12-18",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [
+     "LT"
+    ],
+    "charge": 170.66
+   },
+   {
+    "line": 7,
+    "date": "2026-12-18",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [
+     "RT"
+    ],
+    "charge": 170.66
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-09",
+  "category": "tricky",
+  "tricky": "modifier_bundle",
+  "layout": "narrative",
+  "text": "St. Anselm Regional Hospital\nPatient account 30809\nService date: Nov 3, 2026\n\nLine 1: 99285 ER visit, level 5 - qty 1 - charge $912.10\nLine 2: 70470 CT head, with and without contrast - qty 1 - charge $220.60\nLine 3: 73562 Knee x-ray, 3 views - qty 1 - charge $212.97\nLine 4: 76700 Abdominal ultrasound, complete - qty 1 - charge $222.00\nLine 5: 74176 CT abdomen and pelvis, no contrast - qty 1 - charge $349.19\nLine 6: 36415 Blood draw - qty 2 - charge $47.20\nLine 7: 12011 Face wound repair, up to 2.5 cm - qty 1 - charge $414.75\nLine 8: 93005 (modifier XS) ECG tracing - qty 1 - charge $139.63\n\nTotal charges: $2,518.44\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-03",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 912.1
+   },
+   {
+    "line": 2,
+    "date": "2026-11-03",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 220.6
+   },
+   {
+    "line": 3,
+    "date": "2026-11-03",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 212.97
+   },
+   {
+    "line": 4,
+    "date": "2026-11-03",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 222.0
+   },
+   {
+    "line": 5,
+    "date": "2026-11-03",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 349.19
+   },
+   {
+    "line": 6,
+    "date": "2026-11-03",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 2,
+    "modifiers": [],
+    "charge": 47.2
+   },
+   {
+    "line": 7,
+    "date": "2026-11-03",
+    "code": "12011",
+    "description": "Face wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 414.75
+   },
+   {
+    "line": 8,
+    "date": "2026-11-03",
+    "code": "93005",
+    "description": "ECG tracing",
+    "units": 1,
+    "modifiers": [
+     "XS"
+    ],
+    "charge": 139.63
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-10",
+  "category": "tricky",
+  "tricky": "em_modifier_25",
+  "layout": "columns",
+  "text": "Maple Grove Hospital - Itemized Statement\nAccount: 14429\nDate of service: 12/11/2026\n\n99285-25    ER visit, level 5                           1  $930.89\n76700       Abdominal ultrasound, complete              1  $174.35\n12001       Wound repair, up to 2.5 cm                  1  $434.06\n73610       Ankle x-ray, 3 views                        2  $262.47\n80048       Basic metabolic panel                       1  $85.34\n73560       Knee x-ray, 1-2 views                       1  $139.77\n99291       Critical care, first hour                   1  $1,952.96\n\nTotal charges: $3,979.84\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-11",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [
+     "25"
+    ],
+    "charge": 930.89
+   },
+   {
+    "line": 2,
+    "date": "2026-12-11",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 174.35
+   },
+   {
+    "line": 3,
+    "date": "2026-12-11",
+    "code": "12001",
+    "description": "Wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 434.06
+   },
+   {
+    "line": 4,
+    "date": "2026-12-11",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 262.47
+   },
+   {
+    "line": 5,
+    "date": "2026-12-11",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 85.34
+   },
+   {
+    "line": 6,
+    "date": "2026-12-11",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 139.77
+   },
+   {
+    "line": 7,
+    "date": "2026-12-11",
+    "code": "99291",
+    "description": "Critical care, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1952.96
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-11",
+  "category": "tricky",
+  "tricky": "repeat_modifier_76",
+  "layout": "columns",
+  "text": "Lakeview Community Hospital - Itemized Statement\nAccount: 30868\nDate of service: 11/01/2026\n\n99282       ER visit, level 2                           1  $243.02\n73610       Ankle x-ray, 3 views                        1  $175.50\n71250       CT chest, no contrast                       1  $204.40\n80048       Basic metabolic panel                       2  $198.17\n71045       Chest x-ray, 1 view                         2  $266.41\n74176       CT abdomen and pelvis, no contrast          1  $305.40\n74176-76    CT abdomen and pelvis, no contrast          1  $305.40\n\nTotal charges: $1,698.30\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-01",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 243.02
+   },
+   {
+    "line": 2,
+    "date": "2026-11-01",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 175.5
+   },
+   {
+    "line": 3,
+    "date": "2026-11-01",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 204.4
+   },
+   {
+    "line": 4,
+    "date": "2026-11-01",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 2,
+    "modifiers": [],
+    "charge": 198.17
+   },
+   {
+    "line": 5,
+    "date": "2026-11-01",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 2,
+    "modifiers": [],
+    "charge": 266.41
+   },
+   {
+    "line": 6,
+    "date": "2026-11-01",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 305.4
+   },
+   {
+    "line": 7,
+    "date": "2026-11-01",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [
+     "76"
+    ],
+    "charge": 305.4
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-12",
+  "category": "tricky",
+  "tricky": "units_at_limit",
+  "layout": "narrative",
+  "text": "St. Anselm Regional Hospital\nPatient account 35157\nService date: Oct 7, 2026\n\nLine 1: 99281 ER visit, level 1 - qty 1 - charge $104.66\nLine 2: 36415 Blood draw - qty 1 - charge $28.03\nLine 3: 96360 IV hydration, first hour - qty 1 - charge $283.05\nLine 4: 73562 Knee x-ray, 3 views - qty 1 - charge $124.81\nLine 5: 76705 Abdominal ultrasound, limited - qty 2 - charge $472.11\n\nTotal charges: $1,012.66\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-07",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 104.66
+   },
+   {
+    "line": 2,
+    "date": "2026-10-07",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 28.03
+   },
+   {
+    "line": 3,
+    "date": "2026-10-07",
+    "code": "96360",
+    "description": "IV hydration, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 283.05
+   },
+   {
+    "line": 4,
+    "date": "2026-10-07",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 124.81
+   },
+   {
+    "line": 5,
+    "date": "2026-10-07",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 2,
+    "modifiers": [],
+    "charge": 472.11
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-13",
+  "category": "tricky",
+  "tricky": "price_just_under",
+  "layout": "columns",
+  "text": "St. Anselm Regional Hospital - Itemized Statement\nAccount: 51830\nDate of service: Dec 4, 2026\n\n99283       ER visit, level 3                           1  $808.78\n74176       CT abdomen and pelvis, no contrast          2  $647.72\n36415       Blood draw                                  1  $22.54\n81001       Urinalysis with microscopy                  1  $28.60\n70450       CT head, no contrast                        1  $233.92\n96372       Injection                                   1  $130.39\n\nTotal charges: $1,871.95\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-04",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 808.78
+   },
+   {
+    "line": 2,
+    "date": "2026-12-04",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 647.72
+   },
+   {
+    "line": 3,
+    "date": "2026-12-04",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 22.54
+   },
+   {
+    "line": 4,
+    "date": "2026-12-04",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 28.6
+   },
+   {
+    "line": 5,
+    "date": "2026-12-04",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 233.92
+   },
+   {
+    "line": 6,
+    "date": "2026-12-04",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [],
+    "charge": 130.39
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-14",
+  "category": "tricky",
+  "tricky": "unrated_high_charge",
+  "layout": "table",
+  "text": "Maple Grove Hospital | Statement of charges | Account 83564\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n10/25/2026 | 99284 |  | ER visit, level 4 | 1 | $645.16\n10/25/2026 | 96365 |  | IV infusion, first hour | 1 | $411.50\n10/25/2026 | 73610 |  | Ankle x-ray, 3 views | 1 | $136.96\n10/25/2026 | 80053 |  | Comprehensive metabolic panel | 1 | $108.88\n10/25/2026 | 71250 |  | CT chest, no contrast | 1 | $192.04\n10/25/2026 | 36415 |  | Blood draw | 1 | $869.36\n\nTotal charges: $2,363.90\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-25",
+    "code": "99284",
+    "description": "ER visit, level 4",
+    "units": 1,
+    "modifiers": [],
+    "charge": 645.16
+   },
+   {
+    "line": 2,
+    "date": "2026-10-25",
+    "code": "96365",
+    "description": "IV infusion, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 411.5
+   },
+   {
+    "line": 3,
+    "date": "2026-10-25",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 136.96
+   },
+   {
+    "line": 4,
+    "date": "2026-10-25",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 108.88
+   },
+   {
+    "line": 5,
+    "date": "2026-10-25",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 192.04
+   },
+   {
+    "line": 6,
+    "date": "2026-10-25",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 869.36
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-15",
+  "category": "tricky",
+  "tricky": "same_code_other_day",
+  "layout": "table",
+  "text": "Lakeview Community Hospital | Statement of charges | Account 40960\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 17, 2026 | 99283 |  | ER visit, level 3 | 1 | $453.68\nNov 17, 2026 | 72128 |  | CT mid-back spine, no contrast | 1 | $187.39\nNov 17, 2026 | 36415 |  | Blood draw | 1 | $26.35\nNov 17, 2026 | 12001 |  | Wound repair, up to 2.5 cm | 1 | $311.77\nNov 17, 2026 | 74177 |  | CT abdomen and pelvis, with contrast | 1 | $737.10\nNov 17, 2026 | 73562 |  | Knee x-ray, 3 views | 1 | $183.85\nNov 18, 2026 | 73562 |  | Knee x-ray, 3 views | 1 | $183.85\n\nTotal charges: $2,083.99\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-17",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 453.68
+   },
+   {
+    "line": 2,
+    "date": "2026-11-17",
+    "code": "72128",
+    "description": "CT mid-back spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 187.39
+   },
+   {
+    "line": 3,
+    "date": "2026-11-17",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 26.35
+   },
+   {
+    "line": 4,
+    "date": "2026-11-17",
+    "code": "12001",
+    "description": "Wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 311.77
+   },
+   {
+    "line": 5,
+    "date": "2026-11-17",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 737.1
+   },
+   {
+    "line": 6,
+    "date": "2026-11-17",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 183.85
+   },
+   {
+    "line": 7,
+    "date": "2026-11-18",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 183.85
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "tricky-16",
+  "category": "tricky",
+  "tricky": "bilateral",
+  "layout": "narrative",
+  "text": "Harborview Health\nPatient account 56592\nService date: 2026-10-25\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $544.93\nLine 2: 96374 IV push, single drug - qty 1 - charge $315.56\nLine 3: 72125 CT neck spine, no contrast - qty 1 - charge $215.89\nLine 4: 73560 (modifier LT) Knee x-ray, 1-2 views - qty 1 - charge $148.57\nLine 5: 73560 (modifier RT) Knee x-ray, 1-2 views - qty 1 - charge $148.57\n\nTotal charges: $1,373.52\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-25",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 544.93
+   },
+   {
+    "line": 2,
+    "date": "2026-10-25",
+    "code": "96374",
+    "description": "IV push, single drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 315.56
+   },
+   {
+    "line": 3,
+    "date": "2026-10-25",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 215.89
+   },
+   {
+    "line": 4,
+    "date": "2026-10-25",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [
+     "LT"
+    ],
+    "charge": 148.57
+   },
+   {
+    "line": 5,
+    "date": "2026-10-25",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [
+     "RT"
+    ],
+    "charge": 148.57
+   }
+  ],
+  "labels": [],
+  "answers": {}
+ },
+ {
+  "id": "duplicate-01",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Riverside Medical Center\nPatient account 96411\nService date: Dec 14, 2026\n\nLine 1: 99281 ER visit, level 1 - qty 1 - charge $129.48\nLine 2: 96374 IV push, single drug - qty 1 - charge $440.04\nLine 3: 80048 Basic metabolic panel - qty 2 - charge $205.09\nLine 4: 96375 IV push, additional drug - qty 2 - charge $115.13\nLine 5: 71046 Chest x-ray, 2 views - qty 1 - charge $144.89\nLine 6: 74176 CT abdomen and pelvis, no contrast - qty 1 - charge $386.23\nLine 7: 74176 CT abdomen and pelvis, no contrast - qty 1 - charge $386.23\n\nTotal charges: $1,807.09\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-14",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 129.48
+   },
+   {
+    "line": 2,
+    "date": "2026-12-14",
+    "code": "96374",
+    "description": "IV push, single drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 440.04
+   },
+   {
+    "line": 3,
+    "date": "2026-12-14",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 2,
+    "modifiers": [],
+    "charge": 205.09
+   },
+   {
+    "line": 4,
+    "date": "2026-12-14",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 2,
+    "modifiers": [],
+    "charge": 115.13
+   },
+   {
+    "line": 5,
+    "date": "2026-12-14",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 144.89
+   },
+   {
+    "line": 6,
+    "date": "2026-12-14",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 386.23
+   },
+   {
+    "line": 7,
+    "date": "2026-12-14",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 386.23
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L6-L7": false
+  }
+ },
+ {
+  "id": "duplicate-02",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "St. Anselm Regional Hospital | Statement of charges | Account 76027\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 12, 2026 | 99282 |  | ER visit, level 2 | 1 | $320.09\nNov 12, 2026 | 73560 |  | Knee x-ray, 1-2 views | 1 | $153.12\nNov 12, 2026 | 70470 |  | CT head, with and without contrast | 2 | $538.28\nNov 12, 2026 | 93005 |  | ECG tracing | 1 | $132.12\nNov 12, 2026 | 93005 |  | ECG tracing | 1 | $132.12\n\nTotal charges: $1,275.73\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-12",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 320.09
+   },
+   {
+    "line": 2,
+    "date": "2026-11-12",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 153.12
+   },
+   {
+    "line": 3,
+    "date": "2026-11-12",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 538.28
+   },
+   {
+    "line": 4,
+    "date": "2026-11-12",
+    "code": "93005",
+    "description": "ECG tracing",
+    "units": 1,
+    "modifiers": [],
+    "charge": 132.12
+   },
+   {
+    "line": 5,
+    "date": "2026-11-12",
+    "code": "93005",
+    "description": "ECG tracing",
+    "units": 1,
+    "modifiers": [],
+    "charge": 132.12
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "93005"
+    ],
+    "lines": [
+     4,
+     5
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L4-L5": false
+  }
+ },
+ {
+  "id": "duplicate-03",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Maple Grove Hospital\nPatient account 43816\nService date: Nov 26, 2026\n\nLine 1: 99285 ER visit, level 5 - qty 1 - charge $981.87\nLine 2: 29515 Short leg splint - qty 1 - charge $372.39\nLine 3: 71260 CT chest, with contrast - qty 2 - charge $763.19\nLine 4: 71046 Chest x-ray, 2 views - qty 1 - charge $146.05\nLine 5: 71046 Chest x-ray, 2 views - qty 1 - charge $146.05\n\nTotal charges: $2,409.55\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-26",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 981.87
+   },
+   {
+    "line": 2,
+    "date": "2026-11-26",
+    "code": "29515",
+    "description": "Short leg splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 372.39
+   },
+   {
+    "line": 3,
+    "date": "2026-11-26",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 763.19
+   },
+   {
+    "line": 4,
+    "date": "2026-11-26",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 146.05
+   },
+   {
+    "line": 5,
+    "date": "2026-11-26",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 146.05
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71046"
+    ],
+    "lines": [
+     4,
+     5
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L4-L5": false
+  }
+ },
+ {
+  "id": "duplicate-04",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Maple Grove Hospital\nPatient account 28979\nService date: 2026-12-25\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $267.64\nLine 2: 74176 CT abdomen and pelvis, no contrast - qty 1 - charge $373.10\nLine 3: 76700 Abdominal ultrasound, complete - qty 1 - charge $201.10\nLine 4: 80048 Basic metabolic panel - qty 2 - charge $210.02\nLine 5: 36410 Blood draw by skilled nurse - qty 1 - charge $75.68\nLine 6: 36410 Blood draw by skilled nurse - qty 1 - charge $75.68\n\nTotal charges: $1,203.22\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-25",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 267.64
+   },
+   {
+    "line": 2,
+    "date": "2026-12-25",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 373.1
+   },
+   {
+    "line": 3,
+    "date": "2026-12-25",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 201.1
+   },
+   {
+    "line": 4,
+    "date": "2026-12-25",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 2,
+    "modifiers": [],
+    "charge": 210.02
+   },
+   {
+    "line": 5,
+    "date": "2026-12-25",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 1,
+    "modifiers": [],
+    "charge": 75.68
+   },
+   {
+    "line": 6,
+    "date": "2026-12-25",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 1,
+    "modifiers": [],
+    "charge": 75.68
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36410"
+    ],
+    "lines": [
+     5,
+     6
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L5-L6": false
+  }
+ },
+ {
+  "id": "duplicate-05",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Maple Grove Hospital | Statement of charges | Account 10220\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 26, 2026 | 99281 |  | ER visit, level 1 | 1 | $133.69\nNov 26, 2026 | 74176 |  | CT abdomen and pelvis, no contrast | 1 | $546.89\nNov 26, 2026 | 85610 |  | Prothrombin time | 1 | $48.63\nNov 26, 2026 | 85610 |  | Prothrombin time | 1 | $48.63\nNov 26, 2026 | 93010 |  | ECG reading | 1 | $49.16\nNov 26, 2026 | 70450 |  | CT head, no contrast | 1 | $176.45\nNov 26, 2026 | 96375 |  | IV push, additional drug | 2 | $183.91\n\nTotal charges: $1,187.36\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-26",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 133.69
+   },
+   {
+    "line": 2,
+    "date": "2026-11-26",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 546.89
+   },
+   {
+    "line": 3,
+    "date": "2026-11-26",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 1,
+    "modifiers": [],
+    "charge": 48.63
+   },
+   {
+    "line": 4,
+    "date": "2026-11-26",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 1,
+    "modifiers": [],
+    "charge": 48.63
+   },
+   {
+    "line": 5,
+    "date": "2026-11-26",
+    "code": "93010",
+    "description": "ECG reading",
+    "units": 1,
+    "modifiers": [],
+    "charge": 49.16
+   },
+   {
+    "line": 6,
+    "date": "2026-11-26",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 176.45
+   },
+   {
+    "line": 7,
+    "date": "2026-11-26",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 2,
+    "modifiers": [],
+    "charge": 183.91
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "85610"
+    ],
+    "lines": [
+     3,
+     4
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L3-L4": false
+  }
+ },
+ {
+  "id": "duplicate-06",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Lakeview Community Hospital\nPatient account 42283\nService date: 11/12/2026\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $424.37\nLine 2: 71046 Chest x-ray, 2 views - qty 1 - charge $129.38\nLine 3: 73030 Shoulder x-ray - qty 1 - charge $125.97\nLine 4: 83735 Magnesium test - qty 1 - charge $49.07\nLine 5: 83735 Magnesium test - qty 1 - charge $49.07\n\nTotal charges: $777.86\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-12",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 424.37
+   },
+   {
+    "line": 2,
+    "date": "2026-11-12",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 129.38
+   },
+   {
+    "line": 3,
+    "date": "2026-11-12",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 125.97
+   },
+   {
+    "line": 4,
+    "date": "2026-11-12",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 49.07
+   },
+   {
+    "line": 5,
+    "date": "2026-11-12",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 49.07
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "83735"
+    ],
+    "lines": [
+     4,
+     5
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L4-L5": false
+  }
+ },
+ {
+  "id": "duplicate-07",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Lakeview Community Hospital - Itemized Statement\nAccount: 20195\nDate of service: 2026-10-26\n\n99281       ER visit, level 1                           1  $192.59\n96374       IV push, single drug                        1  $327.79\n71250       CT chest, no contrast                       1  $176.23\n71250       CT chest, no contrast                       1  $176.23\n71045       Chest x-ray, 1 view                         2  $249.36\n36415       Blood draw                                  1  $30.09\n93010       ECG reading                                 1  $46.53\n\nTotal charges: $1,198.82\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-26",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 192.59
+   },
+   {
+    "line": 2,
+    "date": "2026-10-26",
+    "code": "96374",
+    "description": "IV push, single drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 327.79
+   },
+   {
+    "line": 3,
+    "date": "2026-10-26",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 176.23
+   },
+   {
+    "line": 4,
+    "date": "2026-10-26",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 176.23
+   },
+   {
+    "line": 5,
+    "date": "2026-10-26",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 2,
+    "modifiers": [],
+    "charge": 249.36
+   },
+   {
+    "line": 6,
+    "date": "2026-10-26",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 30.09
+   },
+   {
+    "line": 7,
+    "date": "2026-10-26",
+    "code": "93010",
+    "description": "ECG reading",
+    "units": 1,
+    "modifiers": [],
+    "charge": 46.53
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71250"
+    ],
+    "lines": [
+     3,
+     4
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L3-L4": false
+  }
+ },
+ {
+  "id": "duplicate-08",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Riverside Medical Center | Statement of charges | Account 43789\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n11/18/2026 | 99283 |  | ER visit, level 3 | 1 | $632.09\n11/18/2026 | 73030 |  | Shoulder x-ray | 2 | $406.11\n11/18/2026 | 81001 |  | Urinalysis with microscopy | 1 | $30.68\n11/18/2026 | 81001 |  | Urinalysis with microscopy | 1 | $30.68\n11/18/2026 | 85025 |  | Complete blood count | 1 | $61.35\n\nTotal charges: $1,160.91\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-18",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 632.09
+   },
+   {
+    "line": 2,
+    "date": "2026-11-18",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 2,
+    "modifiers": [],
+    "charge": 406.11
+   },
+   {
+    "line": 3,
+    "date": "2026-11-18",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 30.68
+   },
+   {
+    "line": 4,
+    "date": "2026-11-18",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 30.68
+   },
+   {
+    "line": 5,
+    "date": "2026-11-18",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 1,
+    "modifiers": [],
+    "charge": 61.35
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "81001"
+    ],
+    "lines": [
+     3,
+     4
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L3-L4": false
+  }
+ },
+ {
+  "id": "bundling_never-01",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "St. Anselm Regional Hospital | Statement of charges | Account 93778\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 17, 2026 | 99283 |  | ER visit, level 3 | 1 | $479.26\nNov 17, 2026 | 76700 |  | Abdominal ultrasound, complete | 1 | $225.75\nNov 17, 2026 | 96375 |  | IV push, additional drug | 1 | $69.24\nNov 17, 2026 | 74176 |  | CT abdomen and pelvis, no contrast | 1 | $463.05\nNov 17, 2026 | 96372 |  | Injection | 1 | $89.16\nNov 17, 2026 | 80053 |  | Comprehensive metabolic panel | 1 | $146.46\nNov 17, 2026 | 80048 |  | Basic metabolic panel | 1 | $113.23\n\nTotal charges: $1,586.15\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-17",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 479.26
+   },
+   {
+    "line": 2,
+    "date": "2026-11-17",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 225.75
+   },
+   {
+    "line": 3,
+    "date": "2026-11-17",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 69.24
+   },
+   {
+    "line": 4,
+    "date": "2026-11-17",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 463.05
+   },
+   {
+    "line": 5,
+    "date": "2026-11-17",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [],
+    "charge": 89.16
+   },
+   {
+    "line": 6,
+    "date": "2026-11-17",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 146.46
+   },
+   {
+    "line": 7,
+    "date": "2026-11-17",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 113.23
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_never-02",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Harborview Health | Statement of charges | Account 75635\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 4, 2026 | 99281 |  | ER visit, level 1 | 1 | $104.98\nNov 4, 2026 | 84484 |  | Troponin test | 1 | $101.78\nNov 4, 2026 | 96375 |  | IV push, additional drug | 1 | $58.52\nNov 4, 2026 | 36415 |  | Blood draw | 1 | $23.27\nNov 4, 2026 | 36410 |  | Blood draw by skilled nurse | 2 | $127.37\nNov 4, 2026 | 73610 |  | Ankle x-ray, 3 views | 2 | $235.33\nNov 4, 2026 | 80053 |  | Comprehensive metabolic panel | 1 | $139.03\nNov 4, 2026 | 80048 |  | Basic metabolic panel | 1 | $74.03\n\nTotal charges: $864.31\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-04",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 104.98
+   },
+   {
+    "line": 2,
+    "date": "2026-11-04",
+    "code": "84484",
+    "description": "Troponin test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 101.78
+   },
+   {
+    "line": 3,
+    "date": "2026-11-04",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 58.52
+   },
+   {
+    "line": 4,
+    "date": "2026-11-04",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 23.27
+   },
+   {
+    "line": 5,
+    "date": "2026-11-04",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 2,
+    "modifiers": [],
+    "charge": 127.37
+   },
+   {
+    "line": 6,
+    "date": "2026-11-04",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 235.33
+   },
+   {
+    "line": 7,
+    "date": "2026-11-04",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 139.03
+   },
+   {
+    "line": 8,
+    "date": "2026-11-04",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 74.03
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "lines": [
+     7,
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_never-03",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Harborview Health\nPatient account 44835\nService date: 2026-10-02\n\nLine 1: 99281 ER visit, level 1 - qty 1 - charge $116.00\nLine 2: 96374 IV push, single drug - qty 1 - charge $278.83\nLine 3: 73562 Knee x-ray, 3 views - qty 2 - charge $256.23\nLine 4: 85610 Prothrombin time - qty 1 - charge $36.51\nLine 5: 72128 CT mid-back spine, no contrast - qty 1 - charge $182.10\nLine 6: 83735 Magnesium test - qty 2 - charge $118.83\nLine 7: 80053 Comprehensive metabolic panel - qty 1 - charge $133.99\nLine 8: 80048 Basic metabolic panel - qty 1 - charge $108.42\n\nTotal charges: $1,230.91\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-02",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 116.0
+   },
+   {
+    "line": 2,
+    "date": "2026-10-02",
+    "code": "96374",
+    "description": "IV push, single drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 278.83
+   },
+   {
+    "line": 3,
+    "date": "2026-10-02",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 256.23
+   },
+   {
+    "line": 4,
+    "date": "2026-10-02",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 1,
+    "modifiers": [],
+    "charge": 36.51
+   },
+   {
+    "line": 5,
+    "date": "2026-10-02",
+    "code": "72128",
+    "description": "CT mid-back spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 182.1
+   },
+   {
+    "line": 6,
+    "date": "2026-10-02",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 2,
+    "modifiers": [],
+    "charge": 118.83
+   },
+   {
+    "line": 7,
+    "date": "2026-10-02",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 133.99
+   },
+   {
+    "line": 8,
+    "date": "2026-10-02",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 108.42
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "lines": [
+     7,
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_never-04",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Riverside Medical Center | Statement of charges | Account 41752\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 16, 2026 | 99285 |  | ER visit, level 5 | 1 | $929.75\nNov 16, 2026 | 85025 |  | Complete blood count | 2 | $99.07\nNov 16, 2026 | 80053 |  | Comprehensive metabolic panel | 1 | $138.62\nNov 16, 2026 | 70470 |  | CT head, with and without contrast | 1 | $406.81\nNov 16, 2026 | 70450 |  | CT head, no contrast | 1 | $167.10\n\nTotal charges: $1,741.35\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-16",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 929.75
+   },
+   {
+    "line": 2,
+    "date": "2026-11-16",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 2,
+    "modifiers": [],
+    "charge": 99.07
+   },
+   {
+    "line": 3,
+    "date": "2026-11-16",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 138.62
+   },
+   {
+    "line": 4,
+    "date": "2026-11-16",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 406.81
+   },
+   {
+    "line": 5,
+    "date": "2026-11-16",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 167.1
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "70470",
+     "70450"
+    ],
+    "lines": [
+     4,
+     5
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_never-05",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "St. Anselm Regional Hospital | Statement of charges | Account 91448\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n2026-10-19 | 99282 |  | ER visit, level 2 | 1 | $223.79\n2026-10-19 | 85610 |  | Prothrombin time | 1 | $48.42\n2026-10-19 | 96375 |  | IV push, additional drug | 1 | $99.82\n2026-10-19 | 96360 |  | IV hydration, first hour | 2 | $661.67\n2026-10-19 | 85025 |  | Complete blood count | 1 | $55.36\n2026-10-19 | 70450 |  | CT head, no contrast | 1 | $128.73\n2026-10-19 | 80053 |  | Comprehensive metabolic panel | 1 | $125.87\n2026-10-19 | 80048 |  | Basic metabolic panel | 1 | $115.32\n\nTotal charges: $1,458.98\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-19",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 223.79
+   },
+   {
+    "line": 2,
+    "date": "2026-10-19",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 1,
+    "modifiers": [],
+    "charge": 48.42
+   },
+   {
+    "line": 3,
+    "date": "2026-10-19",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 99.82
+   },
+   {
+    "line": 4,
+    "date": "2026-10-19",
+    "code": "96360",
+    "description": "IV hydration, first hour",
+    "units": 2,
+    "modifiers": [],
+    "charge": 661.67
+   },
+   {
+    "line": 5,
+    "date": "2026-10-19",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 1,
+    "modifiers": [],
+    "charge": 55.36
+   },
+   {
+    "line": 6,
+    "date": "2026-10-19",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 128.73
+   },
+   {
+    "line": 7,
+    "date": "2026-10-19",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 125.87
+   },
+   {
+    "line": 8,
+    "date": "2026-10-19",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 115.32
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "lines": [
+     7,
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_never-06",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Lakeview Community Hospital\nPatient account 34669\nService date: Dec 21, 2026\n\nLine 1: 99281 ER visit, level 1 - qty 1 - charge $142.62\nLine 2: 96360 IV hydration, first hour - qty 2 - charge $763.67\nLine 3: 76705 Abdominal ultrasound, limited - qty 1 - charge $204.40\nLine 4: 70450 CT head, no contrast - qty 1 - charge $186.24\nLine 5: 72128 CT mid-back spine, no contrast - qty 1 - charge $129.50\nLine 6: 73030 Shoulder x-ray - qty 1 - charge $162.73\nLine 7: 80053 Comprehensive metabolic panel - qty 1 - charge $120.57\nLine 8: 80048 Basic metabolic panel - qty 1 - charge $94.54\n\nTotal charges: $1,804.27\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-21",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 142.62
+   },
+   {
+    "line": 2,
+    "date": "2026-12-21",
+    "code": "96360",
+    "description": "IV hydration, first hour",
+    "units": 2,
+    "modifiers": [],
+    "charge": 763.67
+   },
+   {
+    "line": 3,
+    "date": "2026-12-21",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 1,
+    "modifiers": [],
+    "charge": 204.4
+   },
+   {
+    "line": 4,
+    "date": "2026-12-21",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 186.24
+   },
+   {
+    "line": 5,
+    "date": "2026-12-21",
+    "code": "72128",
+    "description": "CT mid-back spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 129.5
+   },
+   {
+    "line": 6,
+    "date": "2026-12-21",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 162.73
+   },
+   {
+    "line": 7,
+    "date": "2026-12-21",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 120.57
+   },
+   {
+    "line": 8,
+    "date": "2026-12-21",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 94.54
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "lines": [
+     7,
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_never-07",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Harborview Health\nPatient account 28837\nService date: 2026-12-28\n\nLine 1: 99284 ER visit, level 4 - qty 1 - charge $717.02\nLine 2: 72125 CT neck spine, no contrast - qty 1 - charge $245.71\nLine 3: 73560 Knee x-ray, 1-2 views - qty 2 - charge $393.09\nLine 4: 71250 CT chest, no contrast - qty 1 - charge $213.80\nLine 5: 29125 Short arm splint - qty 1 - charge $195.19\nLine 6: 80053 Comprehensive metabolic panel - qty 1 - charge $142.14\nLine 7: 80048 Basic metabolic panel - qty 1 - charge $97.52\n\nTotal charges: $2,004.47\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-28",
+    "code": "99284",
+    "description": "ER visit, level 4",
+    "units": 1,
+    "modifiers": [],
+    "charge": 717.02
+   },
+   {
+    "line": 2,
+    "date": "2026-12-28",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 245.71
+   },
+   {
+    "line": 3,
+    "date": "2026-12-28",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 393.09
+   },
+   {
+    "line": 4,
+    "date": "2026-12-28",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 213.8
+   },
+   {
+    "line": 5,
+    "date": "2026-12-28",
+    "code": "29125",
+    "description": "Short arm splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 195.19
+   },
+   {
+    "line": 6,
+    "date": "2026-12-28",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 142.14
+   },
+   {
+    "line": 7,
+    "date": "2026-12-28",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 97.52
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_never-08",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Harborview Health - Itemized Statement\nAccount: 32745\nDate of service: Oct 8, 2026\n\n99282       ER visit, level 2                           1  $265.63\n12011       Face wound repair, up to 2.5 cm             1  $389.30\n76700       Abdominal ultrasound, complete              1  $251.17\n71260       CT chest, with contrast                     1  $226.78\n71250       CT chest, no contrast                       1  $158.71\n\nTotal charges: $1,291.59\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-08",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 265.63
+   },
+   {
+    "line": 2,
+    "date": "2026-10-08",
+    "code": "12011",
+    "description": "Face wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 389.3
+   },
+   {
+    "line": 3,
+    "date": "2026-10-08",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 251.17
+   },
+   {
+    "line": 4,
+    "date": "2026-10-08",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 226.78
+   },
+   {
+    "line": 5,
+    "date": "2026-10-08",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 158.71
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71260",
+     "71250"
+    ],
+    "lines": [
+     4,
+     5
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-01",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "St. Anselm Regional Hospital\nPatient account 21526\nService date: 10/07/2026\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $205.68\nLine 2: 73560 Knee x-ray, 1-2 views - qty 2 - charge $365.04\nLine 3: 80048 Basic metabolic panel - qty 1 - charge $106.93\nLine 4: 96372 Injection - qty 1 - charge $116.61\nLine 5: 36410 Blood draw by skilled nurse - qty 1 - charge $50.04\nLine 6: 76700 Abdominal ultrasound, complete - qty 1 - charge $231.37\nLine 7: 76705 Abdominal ultrasound, limited - qty 1 - charge $225.38\n\nTotal charges: $1,301.05\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-07",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 205.68
+   },
+   {
+    "line": 2,
+    "date": "2026-10-07",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 365.04
+   },
+   {
+    "line": 3,
+    "date": "2026-10-07",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 106.93
+   },
+   {
+    "line": 4,
+    "date": "2026-10-07",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [],
+    "charge": 116.61
+   },
+   {
+    "line": 5,
+    "date": "2026-10-07",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 1,
+    "modifiers": [],
+    "charge": 50.04
+   },
+   {
+    "line": 6,
+    "date": "2026-10-07",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 231.37
+   },
+   {
+    "line": 7,
+    "date": "2026-10-07",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 1,
+    "modifiers": [],
+    "charge": 225.38
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-02",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Riverside Medical Center\nPatient account 42041\nService date: 2026-12-19\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $376.88\nLine 2: 72128 CT mid-back spine, no contrast - qty 1 - charge $200.53\nLine 3: 96360 IV hydration, first hour - qty 1 - charge $409.46\nLine 4: 71045 Chest x-ray, 1 view - qty 1 - charge $205.46\nLine 5: 73030 Shoulder x-ray - qty 1 - charge $206.52\nLine 6: 83735 Magnesium test - qty 1 - charge $60.86\nLine 7: 76700 Abdominal ultrasound, complete - qty 1 - charge $243.66\nLine 8: 76705 Abdominal ultrasound, limited - qty 1 - charge $240.34\n\nTotal charges: $1,943.71\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-19",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 376.88
+   },
+   {
+    "line": 2,
+    "date": "2026-12-19",
+    "code": "72128",
+    "description": "CT mid-back spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 200.53
+   },
+   {
+    "line": 3,
+    "date": "2026-12-19",
+    "code": "96360",
+    "description": "IV hydration, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 409.46
+   },
+   {
+    "line": 4,
+    "date": "2026-12-19",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 1,
+    "modifiers": [],
+    "charge": 205.46
+   },
+   {
+    "line": 5,
+    "date": "2026-12-19",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 206.52
+   },
+   {
+    "line": 6,
+    "date": "2026-12-19",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 60.86
+   },
+   {
+    "line": 7,
+    "date": "2026-12-19",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 243.66
+   },
+   {
+    "line": 8,
+    "date": "2026-12-19",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 1,
+    "modifiers": [],
+    "charge": 240.34
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "lines": [
+     7,
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-03",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Maple Grove Hospital - Itemized Statement\nAccount: 56066\nDate of service: 2026-11-23\n\n99281       ER visit, level 1                           1  $107.22\n70470       CT head, with and without contrast          1  $291.99\n71046       Chest x-ray, 2 views                        2  $233.13\n74177       CT abdomen and pelvis, with contrast        1  $486.39\n73610       Ankle x-ray, 3 views                        2  $356.42\n12011       Face wound repair, up to 2.5 cm             1  $419.54\n51701       Bladder catheter                            1  $164.08\n\nTotal charges: $2,058.77\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-23",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 107.22
+   },
+   {
+    "line": 2,
+    "date": "2026-11-23",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 291.99
+   },
+   {
+    "line": 3,
+    "date": "2026-11-23",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 233.13
+   },
+   {
+    "line": 4,
+    "date": "2026-11-23",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 486.39
+   },
+   {
+    "line": 5,
+    "date": "2026-11-23",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 356.42
+   },
+   {
+    "line": 6,
+    "date": "2026-11-23",
+    "code": "12011",
+    "description": "Face wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 419.54
+   },
+   {
+    "line": 7,
+    "date": "2026-11-23",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 164.08
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "12011",
+     "51701"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-04",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Riverside Medical Center | Statement of charges | Account 57093\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n12/26/2026 | 99283 |  | ER visit, level 3 | 1 | $379.31\n12/26/2026 | 71250 |  | CT chest, no contrast | 2 | $277.87\n12/26/2026 | 73560 |  | Knee x-ray, 1-2 views | 1 | $211.27\n12/26/2026 | 73030 |  | Shoulder x-ray | 1 | $118.30\n12/26/2026 | 70470 |  | CT head, with and without contrast | 1 | $420.78\n12/26/2026 | 96374 |  | IV push, single drug | 1 | $388.12\n\nTotal charges: $1,795.65\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-26",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 379.31
+   },
+   {
+    "line": 2,
+    "date": "2026-12-26",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 277.87
+   },
+   {
+    "line": 3,
+    "date": "2026-12-26",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 211.27
+   },
+   {
+    "line": 4,
+    "date": "2026-12-26",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 118.3
+   },
+   {
+    "line": 5,
+    "date": "2026-12-26",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 420.78
+   },
+   {
+    "line": 6,
+    "date": "2026-12-26",
+    "code": "96374",
+    "description": "IV push, single drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 388.12
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "70470",
+     "96374"
+    ],
+    "lines": [
+     5,
+     6
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-05",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Northgate General | Statement of charges | Account 35010\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n10/03/2026 | 99283 |  | ER visit, level 3 | 1 | $544.75\n10/03/2026 | 71260 |  | CT chest, with contrast | 2 | $644.92\n10/03/2026 | 73560 |  | Knee x-ray, 1-2 views | 1 | $212.92\n10/03/2026 | 36415 |  | Blood draw | 1 | $21.77\n10/03/2026 | 76700 |  | Abdominal ultrasound, complete | 1 | $157.33\n10/03/2026 | 12011 |  | Face wound repair, up to 2.5 cm | 1 | $354.99\n10/03/2026 | 12001 |  | Wound repair, up to 2.5 cm | 1 | $484.53\n\nTotal charges: $2,421.21\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-03",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 544.75
+   },
+   {
+    "line": 2,
+    "date": "2026-10-03",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 644.92
+   },
+   {
+    "line": 3,
+    "date": "2026-10-03",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 212.92
+   },
+   {
+    "line": 4,
+    "date": "2026-10-03",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 21.77
+   },
+   {
+    "line": 5,
+    "date": "2026-10-03",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 157.33
+   },
+   {
+    "line": 6,
+    "date": "2026-10-03",
+    "code": "12011",
+    "description": "Face wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 354.99
+   },
+   {
+    "line": 7,
+    "date": "2026-10-03",
+    "code": "12001",
+    "description": "Wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 484.53
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "12011",
+     "12001"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-06",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Harborview Health\nPatient account 64575\nService date: Nov 19, 2026\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $335.61\nLine 2: 51701 Bladder catheter - qty 1 - charge $241.53\nLine 3: 71260 CT chest, with contrast - qty 1 - charge $279.40\nLine 4: 93306 Heart ultrasound, complete - qty 1 - charge $899.95\nLine 5: 83735 Magnesium test - qty 1 - charge $61.20\nLine 6: 85610 Prothrombin time - qty 1 - charge $45.57\nLine 7: 73562 Knee x-ray, 3 views - qty 1 - charge $180.45\nLine 8: 73560 Knee x-ray, 1-2 views - qty 1 - charge $122.37\n\nTotal charges: $2,166.08\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-19",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 335.61
+   },
+   {
+    "line": 2,
+    "date": "2026-11-19",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 241.53
+   },
+   {
+    "line": 3,
+    "date": "2026-11-19",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 279.4
+   },
+   {
+    "line": 4,
+    "date": "2026-11-19",
+    "code": "93306",
+    "description": "Heart ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 899.95
+   },
+   {
+    "line": 5,
+    "date": "2026-11-19",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 61.2
+   },
+   {
+    "line": 6,
+    "date": "2026-11-19",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 1,
+    "modifiers": [],
+    "charge": 45.57
+   },
+   {
+    "line": 7,
+    "date": "2026-11-19",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 180.45
+   },
+   {
+    "line": 8,
+    "date": "2026-11-19",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 122.37
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "73562",
+     "73560"
+    ],
+    "lines": [
+     7,
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-07",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Maple Grove Hospital - Itemized Statement\nAccount: 27772\nDate of service: Nov 15, 2026\n\n99285       ER visit, level 5                           1  $905.52\n73610       Ankle x-ray, 3 views                        1  $209.97\n81001       Urinalysis with microscopy                  1  $37.85\n96365       IV infusion, first hour                     1  $296.45\n85610       Prothrombin time                            1  $40.09\n83735       Magnesium test                              1  $49.31\n71046       Chest x-ray, 2 views                        1  $181.58\n71045       Chest x-ray, 1 view                         1  $208.65\n\nTotal charges: $1,929.42\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-15",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 905.52
+   },
+   {
+    "line": 2,
+    "date": "2026-11-15",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 209.97
+   },
+   {
+    "line": 3,
+    "date": "2026-11-15",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 37.85
+   },
+   {
+    "line": 4,
+    "date": "2026-11-15",
+    "code": "96365",
+    "description": "IV infusion, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 296.45
+   },
+   {
+    "line": 5,
+    "date": "2026-11-15",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 1,
+    "modifiers": [],
+    "charge": 40.09
+   },
+   {
+    "line": 6,
+    "date": "2026-11-15",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 49.31
+   },
+   {
+    "line": 7,
+    "date": "2026-11-15",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 181.58
+   },
+   {
+    "line": 8,
+    "date": "2026-11-15",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 1,
+    "modifiers": [],
+    "charge": 208.65
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71045"
+    ],
+    "lines": [
+     7,
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "bundling_modifier_missing-08",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Riverside Medical Center | Statement of charges | Account 13245\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nNov 23, 2026 | 99281 |  | ER visit, level 1 | 1 | $167.60\nNov 23, 2026 | 12011 |  | Face wound repair, up to 2.5 cm | 1 | $291.55\nNov 23, 2026 | 70450 |  | CT head, no contrast | 1 | $240.16\nNov 23, 2026 | 72125 |  | CT neck spine, no contrast | 1 | $213.99\nNov 23, 2026 | 71046 |  | Chest x-ray, 2 views | 1 | $169.46\nNov 23, 2026 | 71045 |  | Chest x-ray, 1 view | 1 | $133.39\n\nTotal charges: $1,216.15\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-23",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 167.6
+   },
+   {
+    "line": 2,
+    "date": "2026-11-23",
+    "code": "12011",
+    "description": "Face wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 291.55
+   },
+   {
+    "line": 3,
+    "date": "2026-11-23",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 240.16
+   },
+   {
+    "line": 4,
+    "date": "2026-11-23",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 213.99
+   },
+   {
+    "line": 5,
+    "date": "2026-11-23",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 169.46
+   },
+   {
+    "line": 6,
+    "date": "2026-11-23",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 1,
+    "modifiers": [],
+    "charge": 133.39
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71045"
+    ],
+    "lines": [
+     5,
+     6
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-01",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Harborview Health\nPatient account 93181\nService date: 11/25/2026\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $279.95\nLine 2: 93010 ECG reading - qty 1 - charge $52.36\nLine 3: 70450 CT head, no contrast - qty 1 - charge $163.12\nLine 4: 96375 IV push, additional drug - qty 1 - charge $61.05\nLine 5: 74177 CT abdomen and pelvis, with contrast - qty 1 - charge $580.34\nLine 6: 76705 Abdominal ultrasound, limited - qty 1 - charge $255.34\nLine 7: 71045 Chest x-ray, 1 view - qty 5 - charge $998.84\n\nTotal charges: $2,391.00\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-25",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 279.95
+   },
+   {
+    "line": 2,
+    "date": "2026-11-25",
+    "code": "93010",
+    "description": "ECG reading",
+    "units": 1,
+    "modifiers": [],
+    "charge": 52.36
+   },
+   {
+    "line": 3,
+    "date": "2026-11-25",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 163.12
+   },
+   {
+    "line": 4,
+    "date": "2026-11-25",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 61.05
+   },
+   {
+    "line": 5,
+    "date": "2026-11-25",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 580.34
+   },
+   {
+    "line": 6,
+    "date": "2026-11-25",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 1,
+    "modifiers": [],
+    "charge": 255.34
+   },
+   {
+    "line": 7,
+    "date": "2026-11-25",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 5,
+    "modifiers": [],
+    "charge": 998.84
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "lines": [
+     7
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-02",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Riverside Medical Center\nPatient account 73506\nService date: Nov 23, 2026\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $599.69\nLine 2: 80048 Basic metabolic panel - qty 1 - charge $113.46\nLine 3: 70450 CT head, no contrast - qty 1 - charge $203.14\nLine 4: 83735 Magnesium test - qty 1 - charge $54.51\nLine 5: 96360 IV hydration, first hour - qty 4 - charge $2,055.46\n\nTotal charges: $3,026.26\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-23",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 599.69
+   },
+   {
+    "line": 2,
+    "date": "2026-11-23",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 113.46
+   },
+   {
+    "line": 3,
+    "date": "2026-11-23",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 203.14
+   },
+   {
+    "line": 4,
+    "date": "2026-11-23",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 54.51
+   },
+   {
+    "line": 5,
+    "date": "2026-11-23",
+    "code": "96360",
+    "description": "IV hydration, first hour",
+    "units": 4,
+    "modifiers": [],
+    "charge": 2055.46
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "96360"
+    ],
+    "lines": [
+     5
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-03",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Northgate General | Statement of charges | Account 11782\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n11/20/2026 | 99282 |  | ER visit, level 2 | 1 | $240.18\n11/20/2026 | 76700 |  | Abdominal ultrasound, complete | 1 | $211.35\n11/20/2026 | 72125 |  | CT neck spine, no contrast | 1 | $180.12\n11/20/2026 | 96365 |  | IV infusion, first hour | 1 | $306.28\n11/20/2026 | 73562 |  | Knee x-ray, 3 views | 2 | $383.29\n11/20/2026 | 71045 |  | Chest x-ray, 1 view | 6 | $1,136.88\n\nTotal charges: $2,458.10\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-20",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 240.18
+   },
+   {
+    "line": 2,
+    "date": "2026-11-20",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 211.35
+   },
+   {
+    "line": 3,
+    "date": "2026-11-20",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 180.12
+   },
+   {
+    "line": 4,
+    "date": "2026-11-20",
+    "code": "96365",
+    "description": "IV infusion, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 306.28
+   },
+   {
+    "line": 5,
+    "date": "2026-11-20",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 383.29
+   },
+   {
+    "line": 6,
+    "date": "2026-11-20",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 6,
+    "modifiers": [],
+    "charge": 1136.88
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "lines": [
+     6
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-04",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Harborview Health\nPatient account 36861\nService date: 2026-10-04\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $523.47\nLine 2: 83735 Magnesium test - qty 1 - charge $53.95\nLine 3: 36415 Blood draw - qty 1 - charge $28.19\nLine 4: 93005 ECG tracing - qty 1 - charge $83.22\nLine 5: 85025 Complete blood count - qty 1 - charge $55.02\nLine 6: 70470 CT head, with and without contrast - qty 3 - charge $1,048.08\n\nTotal charges: $1,791.93\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-04",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 523.47
+   },
+   {
+    "line": 2,
+    "date": "2026-10-04",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 53.95
+   },
+   {
+    "line": 3,
+    "date": "2026-10-04",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 28.19
+   },
+   {
+    "line": 4,
+    "date": "2026-10-04",
+    "code": "93005",
+    "description": "ECG tracing",
+    "units": 1,
+    "modifiers": [],
+    "charge": 83.22
+   },
+   {
+    "line": 5,
+    "date": "2026-10-04",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 1,
+    "modifiers": [],
+    "charge": 55.02
+   },
+   {
+    "line": 6,
+    "date": "2026-10-04",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 3,
+    "modifiers": [],
+    "charge": 1048.08
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "lines": [
+     6
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-05",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "St. Anselm Regional Hospital - Itemized Statement\nAccount: 47036\nDate of service: 11/28/2026\n\n99282       ER visit, level 2                           1  $237.02\n93005       ECG tracing                                 1  $95.90\n70450       CT head, no contrast                        2  $421.10\n73030       Shoulder x-ray                              1  $200.52\n73560       Knee x-ray, 1-2 views                       2  $259.60\n85025       Complete blood count                        5  $285.64\n\nTotal charges: $1,499.78\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-28",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 237.02
+   },
+   {
+    "line": 2,
+    "date": "2026-11-28",
+    "code": "93005",
+    "description": "ECG tracing",
+    "units": 1,
+    "modifiers": [],
+    "charge": 95.9
+   },
+   {
+    "line": 3,
+    "date": "2026-11-28",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 421.1
+   },
+   {
+    "line": 4,
+    "date": "2026-11-28",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 200.52
+   },
+   {
+    "line": 5,
+    "date": "2026-11-28",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 259.6
+   },
+   {
+    "line": 6,
+    "date": "2026-11-28",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 5,
+    "modifiers": [],
+    "charge": 285.64
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "lines": [
+     6
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-06",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "St. Anselm Regional Hospital - Itemized Statement\nAccount: 18461\nDate of service: 10/24/2026\n\n99283       ER visit, level 3                           1  $335.98\n73610       Ankle x-ray, 3 views                        1  $191.20\n73562       Knee x-ray, 3 views                         1  $110.73\n80053       Comprehensive metabolic panel               1  $126.29\n72125       CT neck spine, no contrast                  3  $653.07\n\nTotal charges: $1,417.27\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-24",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 335.98
+   },
+   {
+    "line": 2,
+    "date": "2026-10-24",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 191.2
+   },
+   {
+    "line": 3,
+    "date": "2026-10-24",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 110.73
+   },
+   {
+    "line": 4,
+    "date": "2026-10-24",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 126.29
+   },
+   {
+    "line": 5,
+    "date": "2026-10-24",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 3,
+    "modifiers": [],
+    "charge": 653.07
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "72125"
+    ],
+    "lines": [
+     5
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-07",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Maple Grove Hospital - Itemized Statement\nAccount: 10688\nDate of service: 11/13/2026\n\n99281       ER visit, level 1                           1  $202.33\n71250       CT chest, no contrast                       2  $508.17\n73030       Shoulder x-ray                              1  $149.29\n73560       Knee x-ray, 1-2 views                       1  $164.31\n85025       Complete blood count                        5  $273.22\n\nTotal charges: $1,297.32\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-13",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 202.33
+   },
+   {
+    "line": 2,
+    "date": "2026-11-13",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 508.17
+   },
+   {
+    "line": 3,
+    "date": "2026-11-13",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 149.29
+   },
+   {
+    "line": 4,
+    "date": "2026-11-13",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 164.31
+   },
+   {
+    "line": 5,
+    "date": "2026-11-13",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 5,
+    "modifiers": [],
+    "charge": 273.22
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "lines": [
+     5
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "units-08",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Lakeview Community Hospital\nPatient account 79137\nService date: 11/17/2026\n\nLine 1: 99285 ER visit, level 5 - qty 1 - charge $1,095.94\nLine 2: 70450 CT head, no contrast - qty 1 - charge $161.79\nLine 3: 93306 Heart ultrasound, complete - qty 1 - charge $1,233.30\nLine 4: 93010 ECG reading - qty 1 - charge $47.75\nLine 5: 85025 Complete blood count - qty 2 - charge $119.39\nLine 6: 71260 CT chest, with contrast - qty 3 - charge $1,243.36\n\nTotal charges: $3,901.53\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-17",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1095.94
+   },
+   {
+    "line": 2,
+    "date": "2026-11-17",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 161.79
+   },
+   {
+    "line": 3,
+    "date": "2026-11-17",
+    "code": "93306",
+    "description": "Heart ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1233.3
+   },
+   {
+    "line": 4,
+    "date": "2026-11-17",
+    "code": "93010",
+    "description": "ECG reading",
+    "units": 1,
+    "modifiers": [],
+    "charge": 47.75
+   },
+   {
+    "line": 5,
+    "date": "2026-11-17",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 2,
+    "modifiers": [],
+    "charge": 119.39
+   },
+   {
+    "line": 6,
+    "date": "2026-11-17",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 3,
+    "modifiers": [],
+    "charge": 1243.36
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "lines": [
+     6
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-01",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Harborview Health - Itemized Statement\nAccount: 33387\nDate of service: Nov 19, 2026\n\n99283       ER visit, level 3                           1  $414.53\n93306       Heart ultrasound, complete                  1  $1,087.08\n36415       Blood draw                                  1  $30.02\n29515       Short leg splint                            1  $963.48\n\nTotal charges: $2,495.11\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-19",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 414.53
+   },
+   {
+    "line": 2,
+    "date": "2026-11-19",
+    "code": "93306",
+    "description": "Heart ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1087.08
+   },
+   {
+    "line": 3,
+    "date": "2026-11-19",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 30.02
+   },
+   {
+    "line": 4,
+    "date": "2026-11-19",
+    "code": "29515",
+    "description": "Short leg splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 963.48
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "29515"
+    ],
+    "lines": [
+     4
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-02",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Northgate General | Statement of charges | Account 72076\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n12/15/2026 | 99285 |  | ER visit, level 5 | 1 | $930.60\n12/15/2026 | 29515 |  | Short leg splint | 1 | $349.84\n12/15/2026 | 74177 |  | CT abdomen and pelvis, with contrast | 2 | $1,191.84\n12/15/2026 | 71045 |  | Chest x-ray, 1 view | 2 | $319.35\n12/15/2026 | 76705 |  | Abdominal ultrasound, limited | 1 | $731.67\n\nTotal charges: $3,523.30\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-15",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 930.6
+   },
+   {
+    "line": 2,
+    "date": "2026-12-15",
+    "code": "29515",
+    "description": "Short leg splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 349.84
+   },
+   {
+    "line": 3,
+    "date": "2026-12-15",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 1191.84
+   },
+   {
+    "line": 4,
+    "date": "2026-12-15",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 2,
+    "modifiers": [],
+    "charge": 319.35
+   },
+   {
+    "line": 5,
+    "date": "2026-12-15",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 1,
+    "modifiers": [],
+    "charge": 731.67
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "76705"
+    ],
+    "lines": [
+     5
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-03",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Riverside Medical Center\nPatient account 50219\nService date: Nov 17, 2026\n\nLine 1: 99281 ER visit, level 1 - qty 1 - charge $148.85\nLine 2: 76700 Abdominal ultrasound, complete - qty 1 - charge $194.59\nLine 3: 71260 CT chest, with contrast - qty 1 - charge $1,294.32\nLine 4: 29515 Short leg splint - qty 1 - charge $306.58\nLine 5: 71045 Chest x-ray, 1 view - qty 1 - charge $115.93\nLine 6: 73030 Shoulder x-ray - qty 2 - charge $267.80\n\nTotal charges: $2,328.07\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-17",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 148.85
+   },
+   {
+    "line": 2,
+    "date": "2026-11-17",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 194.59
+   },
+   {
+    "line": 3,
+    "date": "2026-11-17",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1294.32
+   },
+   {
+    "line": 4,
+    "date": "2026-11-17",
+    "code": "29515",
+    "description": "Short leg splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 306.58
+   },
+   {
+    "line": 5,
+    "date": "2026-11-17",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 1,
+    "modifiers": [],
+    "charge": 115.93
+   },
+   {
+    "line": 6,
+    "date": "2026-11-17",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 2,
+    "modifiers": [],
+    "charge": 267.8
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "71260"
+    ],
+    "lines": [
+     3
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-04",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Lakeview Community Hospital | Statement of charges | Account 98323\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n2026-10-26 | 99282 |  | ER visit, level 2 | 1 | $351.41\n2026-10-26 | 83735 |  | Magnesium test | 1 | $61.95\n2026-10-26 | 96375 |  | IV push, additional drug | 1 | $67.75\n2026-10-26 | 96365 |  | IV infusion, first hour | 1 | $1,574.25\n2026-10-26 | 93010 |  | ECG reading | 1 | $54.32\n2026-10-26 | 80048 |  | Basic metabolic panel | 2 | $160.21\n\nTotal charges: $2,269.89\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-26",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 351.41
+   },
+   {
+    "line": 2,
+    "date": "2026-10-26",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 61.95
+   },
+   {
+    "line": 3,
+    "date": "2026-10-26",
+    "code": "96375",
+    "description": "IV push, additional drug",
+    "units": 1,
+    "modifiers": [],
+    "charge": 67.75
+   },
+   {
+    "line": 4,
+    "date": "2026-10-26",
+    "code": "96365",
+    "description": "IV infusion, first hour",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1574.25
+   },
+   {
+    "line": 5,
+    "date": "2026-10-26",
+    "code": "93010",
+    "description": "ECG reading",
+    "units": 1,
+    "modifiers": [],
+    "charge": 54.32
+   },
+   {
+    "line": 6,
+    "date": "2026-10-26",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 2,
+    "modifiers": [],
+    "charge": 160.21
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "96365"
+    ],
+    "lines": [
+     4
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-05",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Northgate General\nPatient account 24991\nService date: 11/14/2026\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $2,206.84\nLine 2: 73560 Knee x-ray, 1-2 views - qty 2 - charge $246.67\nLine 3: 12001 Wound repair, up to 2.5 cm - qty 1 - charge $317.57\nLine 4: 73030 Shoulder x-ray - qty 1 - charge $127.83\n\nTotal charges: $2,898.91\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-14",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 2206.84
+   },
+   {
+    "line": 2,
+    "date": "2026-11-14",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 246.67
+   },
+   {
+    "line": 3,
+    "date": "2026-11-14",
+    "code": "12001",
+    "description": "Wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 317.57
+   },
+   {
+    "line": 4,
+    "date": "2026-11-14",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 127.83
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "99283"
+    ],
+    "lines": [
+     1
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-06",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Northgate General | Statement of charges | Account 14705\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n12/06/2026 | 99283 |  | ER visit, level 3 | 1 | $375.54\n12/06/2026 | 71260 |  | CT chest, with contrast | 1 | $253.50\n12/06/2026 | 73030 |  | Shoulder x-ray | 1 | $484.72\n12/06/2026 | 81001 |  | Urinalysis with microscopy | 2 | $59.35\n\nTotal charges: $1,173.11\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-06",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 375.54
+   },
+   {
+    "line": 2,
+    "date": "2026-12-06",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 253.5
+   },
+   {
+    "line": 3,
+    "date": "2026-12-06",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 1,
+    "modifiers": [],
+    "charge": 484.72
+   },
+   {
+    "line": 4,
+    "date": "2026-12-06",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 2,
+    "modifiers": [],
+    "charge": 59.35
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "73030"
+    ],
+    "lines": [
+     3
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-07",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Northgate General - Itemized Statement\nAccount: 84764\nDate of service: 10/01/2026\n\n99281       ER visit, level 1                           1  $737.65\n85610       Prothrombin time                            1  $51.76\n36415       Blood draw                                  1  $29.08\n\nTotal charges: $818.49\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-01",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 737.65
+   },
+   {
+    "line": 2,
+    "date": "2026-10-01",
+    "code": "85610",
+    "description": "Prothrombin time",
+    "units": 1,
+    "modifiers": [],
+    "charge": 51.76
+   },
+   {
+    "line": 3,
+    "date": "2026-10-01",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 29.08
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "99281"
+    ],
+    "lines": [
+     1
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "price-08",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "Maple Grove Hospital | Statement of charges | Account 18767\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n12/08/2026 | 99282 |  | ER visit, level 2 | 1 | $912.19\n12/08/2026 | 71046 |  | Chest x-ray, 2 views | 1 | $184.98\n12/08/2026 | 81001 |  | Urinalysis with microscopy | 1 | $30.65\n12/08/2026 | 72125 |  | CT neck spine, no contrast | 1 | $172.30\n\nTotal charges: $1,300.12\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-08",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 912.19
+   },
+   {
+    "line": 2,
+    "date": "2026-12-08",
+    "code": "71046",
+    "description": "Chest x-ray, 2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 184.98
+   },
+   {
+    "line": 3,
+    "date": "2026-12-08",
+    "code": "81001",
+    "description": "Urinalysis with microscopy",
+    "units": 1,
+    "modifiers": [],
+    "charge": 30.65
+   },
+   {
+    "line": 4,
+    "date": "2026-12-08",
+    "code": "72125",
+    "description": "CT neck spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 172.3
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "99282"
+    ],
+    "lines": [
+     1
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "combo-01",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "St. Anselm Regional Hospital | Statement of charges | Account 75493\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\nDec 27, 2026 | 99285 |  | ER visit, level 5 | 1 | $1,393.15\nDec 27, 2026 | 70450 |  | CT head, no contrast | 1 | $155.90\nDec 27, 2026 | 70450 |  | CT head, no contrast | 1 | $155.90\nDec 27, 2026 | 73560 |  | Knee x-ray, 1-2 views | 1 | $146.77\nDec 27, 2026 | 84484 |  | Troponin test | 6 | $637.78\nDec 27, 2026 | 12011 |  | Face wound repair, up to 2.5 cm | 1 | $335.11\nDec 27, 2026 | 36410 |  | Blood draw by skilled nurse | 1 | $54.73\n\nTotal charges: $2,879.34\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-27",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1393.15
+   },
+   {
+    "line": 2,
+    "date": "2026-12-27",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 155.9
+   },
+   {
+    "line": 3,
+    "date": "2026-12-27",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 155.9
+   },
+   {
+    "line": 4,
+    "date": "2026-12-27",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 146.77
+   },
+   {
+    "line": 5,
+    "date": "2026-12-27",
+    "code": "84484",
+    "description": "Troponin test",
+    "units": 6,
+    "modifiers": [],
+    "charge": 637.78
+   },
+   {
+    "line": 6,
+    "date": "2026-12-27",
+    "code": "12011",
+    "description": "Face wound repair, up to 2.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 335.11
+   },
+   {
+    "line": 7,
+    "date": "2026-12-27",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 1,
+    "modifiers": [],
+    "charge": 54.73
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "70450"
+    ],
+    "lines": [
+     2,
+     3
+    ]
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "84484"
+    ],
+    "lines": [
+     5
+    ]
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "12011",
+     "36410"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L2-L3": false
+  }
+ },
+ {
+  "id": "combo-02",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Harborview Health - Itemized Statement\nAccount: 85597\nDate of service: 2026-10-09\n\n99285       ER visit, level 5                           1  $1,307.45\n12002       Wound repair, 2.6 to 7.5 cm                 1  $1,053.69\n83735       Magnesium test                              1  $53.94\n83735       Magnesium test                              1  $53.94\n73610       Ankle x-ray, 3 views                        2  $279.78\n73030       Shoulder x-ray                              6  $727.85\n\nTotal charges: $3,476.65\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-09",
+    "code": "99285",
+    "description": "ER visit, level 5",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1307.45
+   },
+   {
+    "line": 2,
+    "date": "2026-10-09",
+    "code": "12002",
+    "description": "Wound repair, 2.6 to 7.5 cm",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1053.69
+   },
+   {
+    "line": 3,
+    "date": "2026-10-09",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 53.94
+   },
+   {
+    "line": 4,
+    "date": "2026-10-09",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 53.94
+   },
+   {
+    "line": 5,
+    "date": "2026-10-09",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 2,
+    "modifiers": [],
+    "charge": 279.78
+   },
+   {
+    "line": 6,
+    "date": "2026-10-09",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 6,
+    "modifiers": [],
+    "charge": 727.85
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "83735"
+    ],
+    "lines": [
+     3,
+     4
+    ]
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "12002"
+    ],
+    "lines": [
+     2
+    ]
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "lines": [
+     6
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L3-L4": false
+  }
+ },
+ {
+  "id": "combo-03",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Northgate General\nPatient account 93507\nService date: 11/20/2026\n\nLine 1: 99281 ER visit, level 1 - qty 1 - charge $206.52\nLine 2: 71250 CT chest, no contrast - qty 1 - charge $207.73\nLine 3: 74176 CT abdomen and pelvis, no contrast - qty 2 - charge $820.87\nLine 4: 51701 Bladder catheter - qty 1 - charge $222.13\nLine 5: 73562 Knee x-ray, 3 views - qty 1 - charge $147.82\nLine 6: 73560 Knee x-ray, 1-2 views - qty 1 - charge $209.50\nLine 7: 73030 Shoulder x-ray - qty 5 - charge $642.27\n\nTotal charges: $2,456.84\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-11-20",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 206.52
+   },
+   {
+    "line": 2,
+    "date": "2026-11-20",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 207.73
+   },
+   {
+    "line": 3,
+    "date": "2026-11-20",
+    "code": "74176",
+    "description": "CT abdomen and pelvis, no contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 820.87
+   },
+   {
+    "line": 4,
+    "date": "2026-11-20",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 222.13
+   },
+   {
+    "line": 5,
+    "date": "2026-11-20",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 147.82
+   },
+   {
+    "line": 6,
+    "date": "2026-11-20",
+    "code": "73560",
+    "description": "Knee x-ray, 1-2 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 209.5
+   },
+   {
+    "line": 7,
+    "date": "2026-11-20",
+    "code": "73030",
+    "description": "Shoulder x-ray",
+    "units": 5,
+    "modifiers": [],
+    "charge": 642.27
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "73562",
+     "73560"
+    ],
+    "lines": [
+     5,
+     6
+    ]
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "lines": [
+     7
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "combo-04",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Riverside Medical Center\nPatient account 85214\nService date: 2026-10-14\n\nLine 1: 99283 ER visit, level 3 - qty 1 - charge $349.38\nLine 2: 71260 CT chest, with contrast - qty 2 - charge $598.92\nLine 3: 93010 ECG reading - qty 1 - charge $43.87\nLine 4: 85025 Complete blood count - qty 1 - charge $63.58\nLine 5: 72128 CT mid-back spine, no contrast - qty 1 - charge $146.55\nLine 6: 76700 Abdominal ultrasound, complete - qty 1 - charge $213.97\nLine 7: 76705 Abdominal ultrasound, limited - qty 1 - charge $243.72\nLine 8: 70470 CT head, with and without contrast - qty 1 - charge $260.85\nLine 9: 70450 CT head, no contrast - qty 1 - charge $215.57\n\nTotal charges: $2,136.41\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-14",
+    "code": "99283",
+    "description": "ER visit, level 3",
+    "units": 1,
+    "modifiers": [],
+    "charge": 349.38
+   },
+   {
+    "line": 2,
+    "date": "2026-10-14",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 598.92
+   },
+   {
+    "line": 3,
+    "date": "2026-10-14",
+    "code": "93010",
+    "description": "ECG reading",
+    "units": 1,
+    "modifiers": [],
+    "charge": 43.87
+   },
+   {
+    "line": 4,
+    "date": "2026-10-14",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 1,
+    "modifiers": [],
+    "charge": 63.58
+   },
+   {
+    "line": 5,
+    "date": "2026-10-14",
+    "code": "72128",
+    "description": "CT mid-back spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 146.55
+   },
+   {
+    "line": 6,
+    "date": "2026-10-14",
+    "code": "76700",
+    "description": "Abdominal ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 213.97
+   },
+   {
+    "line": 7,
+    "date": "2026-10-14",
+    "code": "76705",
+    "description": "Abdominal ultrasound, limited",
+    "units": 1,
+    "modifiers": [],
+    "charge": 243.72
+   },
+   {
+    "line": 8,
+    "date": "2026-10-14",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 260.85
+   },
+   {
+    "line": 9,
+    "date": "2026-10-14",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 215.57
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "lines": [
+     6,
+     7,
+     8,
+     9
+    ]
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "70470",
+     "70450"
+    ],
+    "lines": [
+     6,
+     7,
+     8,
+     9
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "combo-05",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Lakeview Community Hospital\nPatient account 46924\nService date: 2026-10-08\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $297.02\nLine 2: 93306 Heart ultrasound, complete - qty 1 - charge $3,976.29\nLine 3: 74177 CT abdomen and pelvis, with contrast - qty 2 - charge $1,393.71\nLine 4: 93010 ECG reading - qty 1 - charge $46.05\nLine 5: 71045 Chest x-ray, 1 view - qty 1 - charge $210.96\nLine 6: 85025 Complete blood count - qty 1 - charge $45.09\nLine 7: 80053 Comprehensive metabolic panel - qty 2 - charge $250.05\nLine 8: 71260 CT chest, with contrast - qty 1 - charge $350.40\nLine 9: 71250 CT chest, no contrast - qty 1 - charge $171.76\n\nTotal charges: $6,741.33\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-08",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 297.02
+   },
+   {
+    "line": 2,
+    "date": "2026-10-08",
+    "code": "93306",
+    "description": "Heart ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 3976.29
+   },
+   {
+    "line": 3,
+    "date": "2026-10-08",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 2,
+    "modifiers": [],
+    "charge": 1393.71
+   },
+   {
+    "line": 4,
+    "date": "2026-10-08",
+    "code": "93010",
+    "description": "ECG reading",
+    "units": 1,
+    "modifiers": [],
+    "charge": 46.05
+   },
+   {
+    "line": 5,
+    "date": "2026-10-08",
+    "code": "71045",
+    "description": "Chest x-ray, 1 view",
+    "units": 1,
+    "modifiers": [],
+    "charge": 210.96
+   },
+   {
+    "line": 6,
+    "date": "2026-10-08",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 1,
+    "modifiers": [],
+    "charge": 45.09
+   },
+   {
+    "line": 7,
+    "date": "2026-10-08",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 2,
+    "modifiers": [],
+    "charge": 250.05
+   },
+   {
+    "line": 8,
+    "date": "2026-10-08",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 350.4
+   },
+   {
+    "line": 9,
+    "date": "2026-10-08",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 171.76
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "80053"
+    ],
+    "lines": [
+     7
+    ]
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71260",
+     "71250"
+    ],
+    "lines": [
+     8,
+     9
+    ]
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "93306"
+    ],
+    "lines": [
+     2
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "combo-06",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Harborview Health\nPatient account 59664\nService date: 12/07/2026\n\nLine 1: 99281 ER visit, level 1 - qty 1 - charge $198.48\nLine 2: 80053 Comprehensive metabolic panel - qty 1 - charge $152.25\nLine 3: 36415 Blood draw - qty 1 - charge $28.88\nLine 4: 36415 Blood draw - qty 1 - charge $28.88\nLine 5: 83735 Magnesium test - qty 5 - charge $301.48\nLine 6: 51701 Bladder catheter - qty 1 - charge $184.95\nLine 7: 96372 Injection - qty 1 - charge $89.41\n\nTotal charges: $984.33\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-07",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 198.48
+   },
+   {
+    "line": 2,
+    "date": "2026-12-07",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 152.25
+   },
+   {
+    "line": 3,
+    "date": "2026-12-07",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 28.88
+   },
+   {
+    "line": 4,
+    "date": "2026-12-07",
+    "code": "36415",
+    "description": "Blood draw",
+    "units": 1,
+    "modifiers": [],
+    "charge": 28.88
+   },
+   {
+    "line": 5,
+    "date": "2026-12-07",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 5,
+    "modifiers": [],
+    "charge": 301.48
+   },
+   {
+    "line": 6,
+    "date": "2026-12-07",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 184.95
+   },
+   {
+    "line": 7,
+    "date": "2026-12-07",
+    "code": "96372",
+    "description": "Injection",
+    "units": 1,
+    "modifiers": [],
+    "charge": 89.41
+   }
+  ],
+  "labels": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36415"
+    ],
+    "lines": [
+     3,
+     4
+    ]
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "83735"
+    ],
+    "lines": [
+     5
+    ]
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "51701",
+     "96372"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L3-L4": false
+  }
+ },
+ {
+  "id": "combo-07",
+  "category": "planted",
+  "tricky": null,
+  "layout": "columns",
+  "text": "Northgate General - Itemized Statement\nAccount: 16380\nDate of service: Oct 7, 2026\n\n99281       ER visit, level 1                           1  $514.36\n83735       Magnesium test                              1  $57.49\n36410       Blood draw by skilled nurse                 1  $48.15\n84484       Troponin test                               5  $614.32\n\nTotal charges: $1,234.32\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-07",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 514.36
+   },
+   {
+    "line": 2,
+    "date": "2026-10-07",
+    "code": "83735",
+    "description": "Magnesium test",
+    "units": 1,
+    "modifiers": [],
+    "charge": 57.49
+   },
+   {
+    "line": 3,
+    "date": "2026-10-07",
+    "code": "36410",
+    "description": "Blood draw by skilled nurse",
+    "units": 1,
+    "modifiers": [],
+    "charge": 48.15
+   },
+   {
+    "line": 4,
+    "date": "2026-10-07",
+    "code": "84484",
+    "description": "Troponin test",
+    "units": 5,
+    "modifiers": [],
+    "charge": 614.32
+   }
+  ],
+  "labels": [
+   {
+    "kind": "units",
+    "codes": [
+     "84484"
+    ],
+    "lines": [
+     4
+    ]
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "99281"
+    ],
+    "lines": [
+     1
+    ]
+   }
+  ],
+  "answers": {}
+ },
+ {
+  "id": "combo-08",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "St. Anselm Regional Hospital\nPatient account 98821\nService date: 12/03/2026\n\nLine 1: 99282 ER visit, level 2 - qty 1 - charge $365.41\nLine 2: 93306 Heart ultrasound, complete - qty 1 - charge $1,119.20\nLine 3: 51701 Bladder catheter - qty 1 - charge $167.04\nLine 4: 51701 Bladder catheter - qty 1 - charge $167.04\nLine 5: 72128 CT mid-back spine, no contrast - qty 1 - charge $623.24\nLine 6: 74177 CT abdomen and pelvis, with contrast - qty 3 - charge $2,069.31\n\nTotal charges: $4,511.24\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-03",
+    "code": "99282",
+    "description": "ER visit, level 2",
+    "units": 1,
+    "modifiers": [],
+    "charge": 365.41
+   },
+   {
+    "line": 2,
+    "date": "2026-12-03",
+    "code": "93306",
+    "description": "Heart ultrasound, complete",
+    "units": 1,
+    "modifiers": [],
+    "charge": 1119.2
+   },
+   {
+    "line": 3,
+    "date": "2026-12-03",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 167.04
+   },
+   {
+    "line": 4,
+    "date": "2026-12-03",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 167.04
+   },
+   {
+    "line": 5,
+    "date": "2026-12-03",
+    "code": "72128",
+    "description": "CT mid-back spine, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 623.24
+   },
+   {
+    "line": 6,
+    "date": "2026-12-03",
+    "code": "74177",
+    "description": "CT abdomen and pelvis, with contrast",
+    "units": 3,
+    "modifiers": [],
+    "charge": 2069.31
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "72128"
+    ],
+    "lines": [
+     5
+    ]
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "51701"
+    ],
+    "lines": [
+     3,
+     4
+    ]
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "lines": [
+     6
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L3-L4": false
+  }
+ },
+ {
+  "id": "combo-09",
+  "category": "planted",
+  "tricky": null,
+  "layout": "table",
+  "text": "St. Anselm Regional Hospital | Statement of charges | Account 42734\nDate | CPT/HCPCS | Mod | Description | Qty | Amount\n12/25/2026 | 99281 |  | ER visit, level 1 | 1 | $178.87\n12/25/2026 | 51701 |  | Bladder catheter | 1 | $291.60\n12/25/2026 | 51701 |  | Bladder catheter | 1 | $291.60\n12/25/2026 | 70450 |  | CT head, no contrast | 1 | $814.27\n12/25/2026 | 80053 |  | Comprehensive metabolic panel | 1 | $101.68\n12/25/2026 | 80048 |  | Basic metabolic panel | 1 | $91.93\n\nTotal charges: $1,769.95\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-12-25",
+    "code": "99281",
+    "description": "ER visit, level 1",
+    "units": 1,
+    "modifiers": [],
+    "charge": 178.87
+   },
+   {
+    "line": 2,
+    "date": "2026-12-25",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 291.6
+   },
+   {
+    "line": 3,
+    "date": "2026-12-25",
+    "code": "51701",
+    "description": "Bladder catheter",
+    "units": 1,
+    "modifiers": [],
+    "charge": 291.6
+   },
+   {
+    "line": 4,
+    "date": "2026-12-25",
+    "code": "70450",
+    "description": "CT head, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 814.27
+   },
+   {
+    "line": 5,
+    "date": "2026-12-25",
+    "code": "80053",
+    "description": "Comprehensive metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 101.68
+   },
+   {
+    "line": 6,
+    "date": "2026-12-25",
+    "code": "80048",
+    "description": "Basic metabolic panel",
+    "units": 1,
+    "modifiers": [],
+    "charge": 91.93
+   }
+  ],
+  "labels": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "lines": [
+     5,
+     6
+    ]
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "70450"
+    ],
+    "lines": [
+     4
+    ]
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "51701"
+    ],
+    "lines": [
+     2,
+     3
+    ]
+   }
+  ],
+  "answers": {
+   "duplicate-L2-L3": false
+  }
+ },
+ {
+  "id": "combo-10",
+  "category": "planted",
+  "tricky": null,
+  "layout": "narrative",
+  "text": "Northgate General\nPatient account 49832\nService date: 10/20/2026\n\nLine 1: 99284 ER visit, level 4 - qty 1 - charge $786.70\nLine 2: 70470 CT head, with and without contrast - qty 1 - charge $346.34\nLine 3: 73610 Ankle x-ray, 3 views - qty 1 - charge $786.17\nLine 4: 29515 Short leg splint - qty 1 - charge $347.85\nLine 5: 85025 Complete blood count - qty 2 - charge $101.67\nLine 6: 71260 CT chest, with contrast - qty 1 - charge $363.66\nLine 7: 71250 CT chest, no contrast - qty 1 - charge $154.99\nLine 8: 73562 Knee x-ray, 3 views - qty 4 - charge $706.78\n\nTotal charges: $3,594.16\nInsurance adjustments: $0.00",
+  "items": [
+   {
+    "line": 1,
+    "date": "2026-10-20",
+    "code": "99284",
+    "description": "ER visit, level 4",
+    "units": 1,
+    "modifiers": [],
+    "charge": 786.7
+   },
+   {
+    "line": 2,
+    "date": "2026-10-20",
+    "code": "70470",
+    "description": "CT head, with and without contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 346.34
+   },
+   {
+    "line": 3,
+    "date": "2026-10-20",
+    "code": "73610",
+    "description": "Ankle x-ray, 3 views",
+    "units": 1,
+    "modifiers": [],
+    "charge": 786.17
+   },
+   {
+    "line": 4,
+    "date": "2026-10-20",
+    "code": "29515",
+    "description": "Short leg splint",
+    "units": 1,
+    "modifiers": [],
+    "charge": 347.85
+   },
+   {
+    "line": 5,
+    "date": "2026-10-20",
+    "code": "85025",
+    "description": "Complete blood count",
+    "units": 2,
+    "modifiers": [],
+    "charge": 101.67
+   },
+   {
+    "line": 6,
+    "date": "2026-10-20",
+    "code": "71260",
+    "description": "CT chest, with contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 363.66
+   },
+   {
+    "line": 7,
+    "date": "2026-10-20",
+    "code": "71250",
+    "description": "CT chest, no contrast",
+    "units": 1,
+    "modifiers": [],
+    "charge": 154.99
+   },
+   {
+    "line": 8,
+    "date": "2026-10-20",
+    "code": "73562",
+    "description": "Knee x-ray, 3 views",
+    "units": 4,
+    "modifiers": [],
+    "charge": 706.78
+   }
+  ],
+  "labels": [
+   {
+    "kind": "price",
+    "codes": [
+     "73610"
+    ],
+    "lines": [
+     3
+    ]
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71260",
+     "71250"
+    ],
+    "lines": [
+     6,
+     7
+    ]
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "lines": [
+     8
+    ]
+   }
+  ],
+  "answers": {}
+ }
+]

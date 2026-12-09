@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_never-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "70450",
+     "70470"
+    ],
+    "explanation": "CT head without contrast (70450) is bundled into CT head with and without contrast (70470) performed on the same day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Two units of complete blood count (85025) were billed, which is typically a duplicate charge for a single emergency department visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ],
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.0048945,
+   "seconds": 4.5413758754730225,
+   "tokens_in": 485,
+   "tokens_out": 463
+  },
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.007644,
+   "tokens_in": 2036,
+   "tokens_out": 510,
+   "seconds": 6.958705902099609
+  },
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.011453999999999999,
+   "tokens_in": 2842,
+   "tokens_out": 799,
+   "seconds": 10.238765716552734,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

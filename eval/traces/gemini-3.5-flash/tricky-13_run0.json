@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-13",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "Billing 2 units of CPT 74176 (CT abdomen and pelvis) is typically incorrect for a single visit, as this code already represents the scan of both the abdomen and pelvis. Only 1 unit should be billed unless a repeat study was medically necessary and documented with appropriate modifiers."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.0030465,
+   "seconds": 9.170603036880493,
+   "tokens_in": 429,
+   "tokens_out": 267
+  },
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.010182,
+   "tokens_in": 1928,
+   "tokens_out": 810,
+   "seconds": 8.83814811706543
+  },
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.010182,
+   "tokens_in": 1928,
+   "tokens_out": 810,
+   "seconds": 8.838179349899292,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

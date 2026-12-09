@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional IV push and cannot be billed without a primary administration code (such as CPT 96374)."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "The bill lists 5 units for a single-view chest x-ray (CPT 71045) on a single service date, which is highly unusual and likely a clerical unit error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.005619,
+   "seconds": 5.430477142333984,
+   "tokens_in": 500,
+   "tokens_out": 541
+  },
+  {
+   "bill_id": "units-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.009492,
+   "tokens_in": 2212,
+   "tokens_out": 686,
+   "seconds": 10.440473079681396
+  },
+  {
+   "bill_id": "units-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.0121725,
+   "tokens_in": 3063,
+   "tokens_out": 842,
+   "seconds": 12.905762195587158,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

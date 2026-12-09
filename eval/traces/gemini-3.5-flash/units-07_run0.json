@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-07",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Five units of a complete blood count (CBC) were billed for a single ER visit, which is highly unusual and likely a billing unit error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "Two units of CT chest without contrast were billed. Typically, only one such CT scan is performed per encounter unless specific circumstances dictate otherwise."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0045645,
+   "seconds": 5.937430143356323,
+   "tokens_in": 415,
+   "tokens_out": 438
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.014152499999999998,
+   "tokens_in": 1971,
+   "tokens_out": 1244,
+   "seconds": 10.720952033996582
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.0167985,
+   "tokens_in": 2739,
+   "tokens_out": 1410,
+   "seconds": 12.977303981781006,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

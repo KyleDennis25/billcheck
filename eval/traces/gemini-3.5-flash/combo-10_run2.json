@@ -1,0 +1,220 @@
+{
+ "bill_id": "combo-10",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71260",
+     "71250"
+    ],
+    "explanation": "CT chest with contrast (71260) and CT chest without contrast (71250) were billed separately instead of being bundled into a single code for CT chest without and with contrast (71270)."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "A complete blood count (85025) was billed with 2 units, but typically only one CBC is performed per standard emergency room visit."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray, 3 views (73562) was billed with 4 units. Even for bilateral knee x-rays, the maximum units would typically be 2."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "The charge of $786.17 for a 3-view ankle x-ray (73610) is excessively high compared to standard market rates and other radiology procedures on this bill."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7",
+  "units-L8",
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-10",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73610"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ],
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "price",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.009279,
+   "seconds": 8.294607877731323,
+   "tokens_in": 534,
+   "tokens_out": 942
+  },
+  {
+   "bill_id": "combo-10",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73610"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "price",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.0081075,
+   "tokens_in": 2597,
+   "tokens_out": 468,
+   "seconds": 5.307793855667114
+  },
+  {
+   "bill_id": "combo-10",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73610"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "price",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.011871,
+   "tokens_in": 3876,
+   "tokens_out": 673,
+   "seconds": 11.673962116241455,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

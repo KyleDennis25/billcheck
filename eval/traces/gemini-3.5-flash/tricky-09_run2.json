@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-09",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 (routine venipuncture) is a per-session charge and should only be billed for a single unit per encounter, but was billed here with a quantity of 2."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.005209500000000001,
+   "seconds": 4.992029905319214,
+   "tokens_in": 539,
+   "tokens_out": 489
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0102825,
+   "tokens_in": 2229,
+   "tokens_out": 771,
+   "seconds": 6.574448823928833
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0102825,
+   "tokens_in": 2229,
+   "tokens_out": 771,
+   "seconds": 6.5744898319244385,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

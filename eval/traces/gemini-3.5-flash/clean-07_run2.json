@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-07",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Chest x-ray code 71046 represents a 2-view chest x-ray. Billing 2 units of this code implies either 4 views were taken (which should be billed under CPT 71047 or 71048) or the same 2-view service was erroneously billed twice."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.0043950000000000005,
+   "seconds": 3.820624351501465,
+   "tokens_in": 374,
+   "tokens_out": 426
+  },
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.00585,
+   "tokens_in": 1602,
+   "tokens_out": 383,
+   "seconds": 5.6264519691467285
+  },
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.00585,
+   "tokens_in": 1602,
+   "tokens_out": 383,
+   "seconds": 5.626481056213379,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

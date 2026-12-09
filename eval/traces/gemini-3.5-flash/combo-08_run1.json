@@ -1,0 +1,187 @@
+{
+ "bill_id": "combo-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "51701"
+    ],
+    "explanation": "CPT code 51701 for bladder catheter insertion was billed twice on the same day, which appears to be a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "CPT code 74177 for CT scan of abdomen and pelvis with contrast was billed with a quantity of 3, which is highly unlikely for a single visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "units-L6",
+  "price-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "cost": 0.0052245,
+   "seconds": 4.2006049156188965,
+   "tokens_in": 477,
+   "tokens_out": 501
+  },
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ]
+   ],
+   "cost": 0.012285,
+   "tokens_in": 2346,
+   "tokens_out": 974,
+   "seconds": 10.141860246658325
+  },
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ]
+   ],
+   "cost": 0.0156645,
+   "tokens_in": 3495,
+   "tokens_out": 1158,
+   "seconds": 11.774679183959961,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

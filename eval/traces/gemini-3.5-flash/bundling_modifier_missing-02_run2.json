@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_modifier_missing-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound, limited (76705) is bundled into Abdominal ultrasound, complete (76700) and they should not be billed together for the same encounter."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "The charge of $409.46 for 96360 (IV hydration, first hour) is excessively high and far above the standard reimbursement rate."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.0060149999999999995,
+   "seconds": 5.3042449951171875,
+   "tokens_in": 530,
+   "tokens_out": 580
+  },
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0079785,
+   "tokens_in": 2331,
+   "tokens_out": 498,
+   "seconds": 45.149555683135986
+  },
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0101145,
+   "tokens_in": 3257,
+   "tokens_out": 581,
+   "seconds": 46.12028884887695,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

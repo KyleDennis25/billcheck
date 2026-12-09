@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-03",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CPT code 74176 represents a combined CT scan of both the abdomen and pelvis. It is a single study and should only be billed with 1 unit, not 2 units."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.006123,
+   "seconds": 4.354608774185181,
+   "tokens_in": 470,
+   "tokens_out": 602
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0066825,
+   "tokens_in": 1947,
+   "tokens_out": 418,
+   "seconds": 26.94324803352356
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0066825,
+   "tokens_in": 1947,
+   "tokens_out": 418,
+   "seconds": 26.943288803100586,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

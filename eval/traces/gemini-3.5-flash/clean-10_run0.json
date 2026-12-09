@@ -1,0 +1,79 @@
+{
+ "bill_id": "clean-10",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "99281",
+     "74177",
+     "71260"
+    ],
+    "explanation": "There is a clinical mismatch between an ER Level 1 visit (99281), which is for minor problems, and the ordering of multiple high-complexity contrast CT scans (74177 and 71260). This suggests either the ER visit level was undercoded, or the necessity of the scans warrants review."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "71260",
+      "74177",
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.009819000000000001,
+   "seconds": 16.840323209762573,
+   "tokens_in": 414,
+   "tokens_out": 1022
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.010152,
+   "tokens_in": 1632,
+   "tokens_out": 856,
+   "seconds": 20.30614686012268
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.010152,
+   "tokens_in": 1632,
+   "tokens_out": 856,
+   "seconds": 20.306172609329224,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

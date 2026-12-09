@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85610"
+    ],
+    "explanation": "Prothrombin time (CPT 85610) has a Medically Unlikely Edit (MUE) limit of 1 unit per day. Billing 2 units is likely an error unless serial testing was specifically ordered and documented with a modifier."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-06",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.004146,
+   "seconds": 3.3663291931152344,
+   "tokens_in": 388,
+   "tokens_out": 396
+  },
+  {
+   "bill_id": "clean-06",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.005296500000000001,
+   "tokens_in": 1707,
+   "tokens_out": 304,
+   "seconds": 4.481321334838867
+  },
+  {
+   "bill_id": "clean-06",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.005296500000000001,
+   "tokens_in": 1707,
+   "tokens_out": 304,
+   "seconds": 4.481358289718628,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

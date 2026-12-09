@@ -1,0 +1,130 @@
+{
+ "bill_id": "bundling_modifier_missing-03",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Billing two units for a chest x-ray (2 views) is unusual and likely a billing entry error unless there was a specific clinical need for two separate sessions."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Billing two units of a 3-view ankle x-ray suggests a potential duplicate charge or an error in units, unless bilateral x-rays were performed and should have been billed with appropriate modifiers."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.005754,
+   "seconds": 6.271448850631714,
+   "tokens_in": 470,
+   "tokens_out": 561
+  },
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "cost": 0.0105735,
+   "tokens_in": 2195,
+   "tokens_out": 809,
+   "seconds": 33.6590518951416
+  },
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "cost": 0.0178515,
+   "tokens_in": 3075,
+   "tokens_out": 1471,
+   "seconds": 38.99579668045044,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

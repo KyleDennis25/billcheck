@@ -1,0 +1,112 @@
+{
+ "bill_id": "price-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "99282"
+    ],
+    "explanation": "The charge of $912.19 for a Level 2 Emergency Department visit (CPT 99282) is exceptionally high for a low-to-moderate severity visit, where the average cost is typically much lower."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "cost": 0.006205499999999999,
+   "seconds": 5.420674085617065,
+   "tokens_in": 453,
+   "tokens_out": 614
+  },
+  {
+   "bill_id": "price-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "cost": 0.005868,
+   "tokens_in": 1932,
+   "tokens_out": 330,
+   "seconds": 5.114856004714966
+  },
+  {
+   "bill_id": "price-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "cost": 0.0076155,
+   "tokens_in": 2695,
+   "tokens_out": 397,
+   "seconds": 6.7575843334198,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

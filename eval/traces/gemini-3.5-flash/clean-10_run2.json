@@ -1,0 +1,79 @@
+{
+ "bill_id": "clean-10",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "99281",
+     "74177",
+     "71260"
+    ],
+    "explanation": "Billing a Level 1 Emergency Department visit (99281) is clinically inconsistent with a patient who requires advanced imaging, including CT scans of the chest, abdomen, and pelvis. Level 1 is reserved for minor, low-severity presentation, whereas the necessity of multi-system CT scans indicates a much higher level of severity and medical decision-making."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "71260",
+      "74177",
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.0066960000000000006,
+   "seconds": 8.00186014175415,
+   "tokens_in": 414,
+   "tokens_out": 675
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0049380000000000005,
+   "tokens_in": 1636,
+   "tokens_out": 276,
+   "seconds": 26.081312894821167
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0049380000000000005,
+   "tokens_in": 1636,
+   "tokens_out": 276,
+   "seconds": 26.0813410282135,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

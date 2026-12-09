@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "85610"
+    ],
+    "explanation": "The prothrombin time test (CPT 85610) was billed twice on the same day, which appears to be a duplicate charge."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional sequential IV push and cannot be billed without a primary initial injection/infusion code (such as CPT 96374)."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0059325,
+   "seconds": 4.710725784301758,
+   "tokens_in": 553,
+   "tokens_out": 567
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.009417,
+   "tokens_in": 2276,
+   "tokens_out": 667,
+   "seconds": 5.5814759731292725
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.0127665,
+   "tokens_in": 3153,
+   "tokens_out": 893,
+   "seconds": 8.405350923538208,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

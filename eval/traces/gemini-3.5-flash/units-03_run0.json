@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Six units of a single-view chest x-ray (CPT 71045) on the same day is highly excessive and likely a billing entry error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Billing two units of a 3-view knee x-ray (CPT 73562) is improper. If both knees were imaged, it should be billed with appropriate modifiers (RT/LT or 50) rather than multiple units of the same unilateral code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.0062805,
+   "seconds": 6.626389980316162,
+   "tokens_in": 533,
+   "tokens_out": 609
+  },
+  {
+   "bill_id": "units-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.0071775,
+   "tokens_in": 2139,
+   "tokens_out": 441,
+   "seconds": 13.76755690574646
+  },
+  {
+   "bill_id": "units-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.010494,
+   "tokens_in": 2940,
+   "tokens_out": 676,
+   "seconds": 17.391488790512085,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

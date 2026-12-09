@@ -1,0 +1,79 @@
+{
+ "bill_id": "clean-10",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "99281",
+     "74177",
+     "71260"
+    ],
+    "explanation": "There is a clinical mismatch between the emergency department visit level and the services rendered. A Level 1 ER visit (99281) represents a minor, low-intensity encounter, whereas ordering and performing multiple contrast-enhanced CT scans of the chest, abdomen, and pelvis (71260, 74177) indicates high-complexity medical decision-making and workup, which typically warrants a higher-level evaluation and management code (e.g., 99284 or 99285)."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "71260",
+      "74177",
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.007911000000000001,
+   "seconds": 6.215346813201904,
+   "tokens_in": 414,
+   "tokens_out": 810
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006012000000000001,
+   "tokens_in": 1650,
+   "tokens_out": 393,
+   "seconds": 54.62268805503845
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006012000000000001,
+   "tokens_in": 1650,
+   "tokens_out": 393,
+   "seconds": 54.62272024154663,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

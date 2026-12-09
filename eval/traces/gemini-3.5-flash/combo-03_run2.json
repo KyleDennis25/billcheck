@@ -1,0 +1,191 @@
+{
+ "bill_id": "combo-03",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT abdomen and pelvis without contrast (74176) is billed with 2 units, but typically only a single unit of this scan is performed and billed per session."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "73562",
+     "73560"
+    ],
+    "explanation": "Both knee x-ray codes 73562 (3 views) and 73560 (1-2 views) were billed, which represents unbundling or double-billing of overlapping services for the same knee."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "A quantity of 5 units for shoulder x-ray (73030) is excessive and likely a billing entry error."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "73560",
+     "73562"
+    ],
+    "explanation": "The charge for knee x-ray with 1-2 views (73560, $209.50) is higher than the more comprehensive 3-view knee x-ray (73562, $147.82), which is a pricing anomaly."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6",
+  "units-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "price",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.010145999999999999,
+   "seconds": 8.623079299926758,
+   "tokens_in": 506,
+   "tokens_out": 1043
+  },
+  {
+   "bill_id": "combo-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.0095985,
+   "tokens_in": 2343,
+   "tokens_out": 676,
+   "seconds": 5.286515474319458
+  },
+  {
+   "bill_id": "combo-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.012441,
+   "tokens_in": 3374,
+   "tokens_out": 820,
+   "seconds": 6.570688486099243,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

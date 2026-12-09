@@ -1,0 +1,92 @@
+{
+ "bill_id": "clean-13",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT code 96375 (IV push, additional drug) was billed without the primary/initial IV push code (CPT 96374)."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "99285",
+     "96360",
+     "96375"
+    ],
+    "explanation": "CPT code 99285 (ER visit) requires a modifier 25 to indicate a significant, separately identifiable evaluation and management service when billed on the same day as IV hydration (96360) and IV push (96375) services."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "96375"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96360",
+      "96375",
+      "99285"
+     ]
+    ]
+   ],
+   "cost": 0.0069375,
+   "seconds": 30.385208129882812,
+   "tokens_in": 479,
+   "tokens_out": 691
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0074115000000000006,
+   "tokens_in": 1857,
+   "tokens_out": 514,
+   "seconds": 31.843410968780518
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0074115000000000006,
+   "tokens_in": 1857,
+   "tokens_out": 514,
+   "seconds": 31.84345293045044,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

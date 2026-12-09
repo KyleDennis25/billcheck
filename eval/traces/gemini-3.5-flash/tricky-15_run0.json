@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-15",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "99283",
+     "12001"
+    ],
+    "explanation": "The Emergency Department visit code (99283) was billed alongside a minor surgical procedure (12001) without modifier 25, which is required to indicate that the evaluation and management service was significant and separately identifiable."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "A knee x-ray (CPT 73562) was billed on consecutive days (November 17 and November 18). This should be reviewed to confirm if a repeat x-ray was medically necessary or if it represents a duplicate billing error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12001",
+      "99283"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.007719,
+   "seconds": 6.25100302696228,
+   "tokens_in": 574,
+   "tokens_out": 762
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0073950000000000005,
+   "tokens_in": 2158,
+   "tokens_out": 462,
+   "seconds": 5.460087776184082
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0073950000000000005,
+   "tokens_in": 2158,
+   "tokens_out": 462,
+   "seconds": 5.46011757850647,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

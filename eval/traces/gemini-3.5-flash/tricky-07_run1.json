@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray, 1 view (71045) was billed with 2 units on both 10/05/2026 and 10/06/2026. If multiple views were taken during the same session, they should be billed under a multi-view code like 71046 instead of multiple units of a single-view code."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray, 3 views (73562) was billed with 2 units. If both knees were imaged, modifiers (such as RT and LT, or modifier 50) should be applied to indicate bilateral procedures, rather than simply doubling the unit quantity."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-07",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.008949,
+   "seconds": 8.843562126159668,
+   "tokens_in": 566,
+   "tokens_out": 900
+  },
+  {
+   "bill_id": "tricky-07",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0091035,
+   "tokens_in": 2133,
+   "tokens_out": 656,
+   "seconds": 5.869019985198975
+  },
+  {
+   "bill_id": "tricky-07",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0091035,
+   "tokens_in": 2133,
+   "tokens_out": 656,
+   "seconds": 5.8690550327301025,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

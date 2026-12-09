@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "CPT code 73562 represents a unilateral knee x-ray (3 views). Billing 2 units of this code is inappropriate; if both knees were imaged, it should be billed as a single unit with modifier 50 (bilateral) or with appropriate LT/RT modifiers on separate lines."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71250"
+    ],
+    "explanation": "Chest x-ray (71046) and Chest CT (71250) performed on the same day may represent bundling. The routine screening chest x-ray is often bundled into the more comprehensive CT chest procedure unless there is a specific, documented clinical justification for performing both separately."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71046",
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0075885,
+   "seconds": 10.631479978561401,
+   "tokens_in": 397,
+   "tokens_out": 777
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0087765,
+   "tokens_in": 1711,
+   "tokens_out": 690,
+   "seconds": 9.693548202514648
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0087765,
+   "tokens_in": 1711,
+   "tokens_out": 690,
+   "seconds": 9.693583250045776,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "Vaccine administration (CPT 90471) was billed without a corresponding vaccine product code (e.g., Tdap, MMR, or influenza vaccine)."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "The charge of $131.79 for a vaccine administration is significantly higher than the usual and customary rate, which is typically between $25 and $50."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "90471"
+     ]
+    ],
+    [
+     "price",
+     [
+      "90471"
+     ]
+    ]
+   ],
+   "cost": 0.007597500000000001,
+   "seconds": 6.368504047393799,
+   "tokens_in": 421,
+   "tokens_out": 774
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0057495,
+   "tokens_in": 1781,
+   "tokens_out": 342,
+   "seconds": 8.058435440063477
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0057495,
+   "tokens_in": 1781,
+   "tokens_out": 342,
+   "seconds": 8.058468341827393,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

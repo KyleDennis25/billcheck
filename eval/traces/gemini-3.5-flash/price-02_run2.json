@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "CT of the abdomen and pelvis with contrast is typically performed once per encounter. Billing for 2 units is likely a billing or units error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Two units of a single-view chest x-ray were billed. If multiple views were taken, a different CPT code representing multiple views should have been billed, or modifier 59/76 should have been used if they were performed at distinct times."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.0073635,
+   "seconds": 4.666332006454468,
+   "tokens_in": 493,
+   "tokens_out": 736
+  },
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.006727500000000001,
+   "tokens_in": 2067,
+   "tokens_out": 403,
+   "seconds": 7.737864017486572
+  },
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.010174500000000001,
+   "tokens_in": 2859,
+   "tokens_out": 654,
+   "seconds": 12.800993919372559,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

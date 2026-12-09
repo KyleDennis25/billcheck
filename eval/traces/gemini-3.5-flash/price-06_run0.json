@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-06",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "Urinalysis with microscopy (CPT 81001) is billed with a quantity of 2, but this test is typically only performed and billed once per encounter."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "The charge of $484.72 for a shoulder X-ray (CPT 73030) is excessively high, especially compared to the CT scan of the chest (CPT 71260) which is billed at $253.50."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "81001"
+     ]
+    ],
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.00519,
+   "seconds": 6.561602830886841,
+   "tokens_in": 448,
+   "tokens_out": 502
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.0059475,
+   "tokens_in": 1949,
+   "tokens_out": 336,
+   "seconds": 5.001543045043945
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.0090885,
+   "tokens_in": 2705,
+   "tokens_out": 559,
+   "seconds": 8.797241926193237,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

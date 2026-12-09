@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound complete (76700) and limited (76705) should not be billed together for the same session. The limited ultrasound is considered bundled into the complete ultrasound."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.005555999999999999,
+   "seconds": 4.876192092895508,
+   "tokens_in": 530,
+   "tokens_out": 529
+  },
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.010089,
+   "tokens_in": 2316,
+   "tokens_out": 735,
+   "seconds": 7.004754066467285
+  },
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.014511,
+   "tokens_in": 3242,
+   "tokens_out": 1072,
+   "seconds": 10.995647192001343,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

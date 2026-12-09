@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "Urinalysis with microscopy (CPT 81001) was billed twice on the same date of service, which is likely a duplicate billing error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "Shoulder x-ray (CPT 73030) was billed with 2 units. X-rays of a single site are typically billed as 1 unit unless bilateral modifiers are applied to separate lines."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.005691,
+   "seconds": 3.8868682384490967,
+   "tokens_in": 482,
+   "tokens_out": 552
+  },
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.0066885,
+   "tokens_in": 2059,
+   "tokens_out": 400,
+   "seconds": 7.06971001625061
+  },
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.009565500000000001,
+   "tokens_in": 2855,
+   "tokens_out": 587,
+   "seconds": 11.986591815948486,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "bill_id": "bundling_never-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "explanation": "Comprehensive metabolic panel (80053) already includes all components of the Basic metabolic panel (80048). Billing both represents an unbundling error."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "36415",
+     "36410"
+    ],
+    "explanation": "Routine venipuncture (36415) and skilled venipuncture (36410) are billed together. Only one blood draw CPT code should be billed per blood draw session."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Ankle x-ray 3 views (73610) is billed with 2 units. Multiple units of this code on the same day without appropriate modifiers (like LT/RT for bilateral) represents an over-billing of units."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional IV push. It cannot be billed without a primary service code, such as 96374 for the initial IV push."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "36410",
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0126525,
+   "seconds": 16.95452380180359,
+   "tokens_in": 581,
+   "tokens_out": 1309
+  },
+  {
+   "bill_id": "bundling_never-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0081525,
+   "tokens_in": 2435,
+   "tokens_out": 500,
+   "seconds": 7.682777166366577
+  },
+  {
+   "bill_id": "bundling_never-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.010374000000000001,
+   "tokens_in": 3418,
+   "tokens_out": 583,
+   "seconds": 8.926509141921997,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-16",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "An IV push charge (96374) is billed without any accompanying J-codes representing the actual medication administered. Hospitals must bill the drug code alongside the administration code."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "The charge of $315.56 for a single IV push is significantly inflated compared to standard Medicare reimbursement rates and average market rates for this service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96374"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.0074145,
+   "seconds": 5.736703157424927,
+   "tokens_in": 461,
+   "tokens_out": 747
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007842,
+   "tokens_in": 1898,
+   "tokens_out": 555,
+   "seconds": 5.767175912857056
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007842,
+   "tokens_in": 1898,
+   "tokens_out": 555,
+   "seconds": 5.767225027084351,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

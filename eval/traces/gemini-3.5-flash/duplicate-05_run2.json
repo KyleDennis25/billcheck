@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-05",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "85610"
+    ],
+    "explanation": "CPT 85610 (Prothrombin time) is billed twice on the same day, which appears to be a duplicate charge."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional IV push and should not be billed without the primary injection code (such as CPT 96374)."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.007210500000000001,
+   "seconds": 6.808753967285156,
+   "tokens_in": 553,
+   "tokens_out": 709
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.009546,
+   "tokens_in": 2266,
+   "tokens_out": 683,
+   "seconds": 7.2548828125
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.012292500000000001,
+   "tokens_in": 3143,
+   "tokens_out": 842,
+   "seconds": 15.237522602081299,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Code 73562 represents a unilateral knee x-ray. Billing 2 units of this code is typically incorrect; bilateral knee x-rays should be billed with a single unit and modifier 50, or under the appropriate bilateral code."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71250"
+    ],
+    "explanation": "A routine chest x-ray (71046) and a CT scan of the chest (71250) were performed on the same day. Performing both is often redundant as the CT scan provides more detailed imaging of the same anatomical area, making the separate x-ray charge unnecessary."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71046",
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0068505,
+   "seconds": 57.726377964019775,
+   "tokens_in": 397,
+   "tokens_out": 695
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0067065,
+   "tokens_in": 1717,
+   "tokens_out": 459,
+   "seconds": 52.41140651702881
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0067065,
+   "tokens_in": 1717,
+   "tokens_out": 459,
+   "seconds": 52.41144037246704,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

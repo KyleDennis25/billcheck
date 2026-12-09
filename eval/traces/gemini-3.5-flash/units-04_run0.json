@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "CT head with and without contrast (70470) is billed with a quantity of 3, which is highly unusual for a single ER visit; typically only 1 unit is appropriate."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.003813,
+   "seconds": 3.6760430335998535,
+   "tokens_in": 460,
+   "tokens_out": 347
+  },
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0083355,
+   "tokens_in": 2077,
+   "tokens_out": 580,
+   "seconds": 5.427034139633179
+  },
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0121155,
+   "tokens_in": 2911,
+   "tokens_out": 861,
+   "seconds": 8.228591203689575,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

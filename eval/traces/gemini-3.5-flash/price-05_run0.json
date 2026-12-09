@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Knee x-ray (73560) is billed with a quantity of 2. If both knees were imaged, they should be billed with appropriate modifiers (LT/RT or 50) rather than multiple units of the same code, or it may represent a duplicate charge for a single knee."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "99283"
+    ],
+    "explanation": "The charge of $2,206.84 for a Level 3 Emergency Room visit (99283) is significantly higher than average market rates for this level of care."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.0077625,
+   "seconds": 6.230447769165039,
+   "tokens_in": 423,
+   "tokens_out": 792
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.00729,
+   "tokens_in": 1914,
+   "tokens_out": 491,
+   "seconds": 6.082279920578003
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.0106125,
+   "tokens_in": 2671,
+   "tokens_out": 734,
+   "seconds": 9.777976036071777,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

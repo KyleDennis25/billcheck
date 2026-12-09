@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_never-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "CPT code 96360 represents the initial hour of hydration therapy and should only be billed as a single unit. Additional hours should be billed using the add-on code 96361."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "explanation": "A Basic Metabolic Panel (80048) is a component of and bundled into the Comprehensive Metabolic Panel (80053). Billing both codes together represents unbundling or double billing."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0059445,
+   "seconds": 4.6074299812316895,
+   "tokens_in": 525,
+   "tokens_out": 573
+  },
+  {
+   "bill_id": "bundling_never-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.007929,
+   "tokens_in": 2328,
+   "tokens_out": 493,
+   "seconds": 4.988900184631348
+  },
+  {
+   "bill_id": "bundling_never-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0100155,
+   "tokens_in": 3263,
+   "tokens_out": 569,
+   "seconds": 6.190364837646484,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-07",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Billing 5 units for a Complete Blood Count (CBC) is excessive and highly unusual for a single emergency department visit."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "Billing 2 units of CT chest without contrast (71250) on the same day is typically an error as it is usually performed and billed once per encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0057075,
+   "seconds": 5.348337173461914,
+   "tokens_in": 415,
+   "tokens_out": 565
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.011205,
+   "tokens_in": 1944,
+   "tokens_out": 921,
+   "seconds": 8.7778160572052
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.015318000000000002,
+   "tokens_in": 2712,
+   "tokens_out": 1250,
+   "seconds": 14.32530927658081,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

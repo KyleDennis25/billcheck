@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-01",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "A quantity of 2 for CPT 70470 (CT head, with and without contrast) is highly unusual for a single ER visit and likely represents a billing unit error or duplicate charge."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.006567,
+   "seconds": 5.534666061401367,
+   "tokens_in": 538,
+   "tokens_out": 640
+  },
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0085605,
+   "tokens_in": 2041,
+   "tokens_out": 611,
+   "seconds": 33.75501608848572
+  },
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0085605,
+   "tokens_in": 2041,
+   "tokens_out": 611,
+   "seconds": 33.755415201187134,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

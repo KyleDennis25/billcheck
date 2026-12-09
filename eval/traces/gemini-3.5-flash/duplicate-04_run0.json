@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "The blood draw code 36410 is billed twice (Line 5 and Line 6) on the same day of service, which is a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "The basic metabolic panel (80048) is billed with 2 units, but typically only one metabolic panel is performed and billed per encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.005229,
+   "seconds": 3.9612009525299072,
+   "tokens_in": 468,
+   "tokens_out": 503
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.010263000000000001,
+   "tokens_in": 2102,
+   "tokens_out": 790,
+   "seconds": 7.819123983383179
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.013603500000000001,
+   "tokens_in": 2943,
+   "tokens_out": 1021,
+   "seconds": 11.365832090377808,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "bill_id": "bundling_modifier_missing-01",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "explanation": "CPT 76700 (complete abdominal ultrasound) and CPT 76705 (limited abdominal ultrasound) are bundled. A limited exam cannot be billed in addition to a complete exam of the same anatomy during the same encounter."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "CPT 73560 represents a unilateral knee x-ray of 1 or 2 views. Billing 2 units of this code is improper; a bilateral procedure should be billed on a single line with modifier 50, or under a bilateral-specific CPT code."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT 36410 represents venipuncture necessitating the skill of a physician or qualified healthcare professional. Routine blood draws performed by nursing staff should be billed under the standard venipuncture code 36415."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ],
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.012126000000000001,
+   "seconds": 7.568917989730835,
+   "tokens_in": 500,
+   "tokens_out": 1264
+  },
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.007089000000000001,
+   "tokens_in": 2212,
+   "tokens_out": 419,
+   "seconds": 16.587821006774902
+  },
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.008911500000000001,
+   "tokens_in": 3109,
+   "tokens_out": 472,
+   "seconds": 19.441391944885254,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

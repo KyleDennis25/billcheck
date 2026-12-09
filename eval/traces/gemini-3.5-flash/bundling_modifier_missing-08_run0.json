@@ -1,0 +1,134 @@
+{
+ "bill_id": "bundling_modifier_missing-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71045"
+    ],
+    "explanation": "Chest x-ray 2 views (71046) and chest x-ray 1 view (71045) are overlapping services. You should not be billed for both a 1-view and a 2-view chest x-ray on the same day."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "99281",
+     "12011"
+    ],
+    "explanation": "The emergency department visit (99281) is bundled into the surgical procedure (12011) because it lacks Modifier 25, which is required to prove a separate, significant medical evaluation took place."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.008727,
+   "seconds": 15.33636212348938,
+   "tokens_in": 538,
+   "tokens_out": 880
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.007069500000000001,
+   "tokens_in": 2181,
+   "tokens_out": 422,
+   "seconds": 5.4290149211883545
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.011859000000000001,
+   "tokens_in": 3016,
+   "tokens_out": 815,
+   "seconds": 9.02387022972107,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

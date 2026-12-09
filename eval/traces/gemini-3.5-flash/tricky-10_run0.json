@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-10",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "99285",
+     "99291"
+    ],
+    "explanation": "Emergency department visit code 99285 and critical care code 99291 should not be billed together for the same patient encounter on the same day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Two units of ankle x-ray (73610) were billed without appropriate modifiers (such as RT/LT or -50) to indicate bilateral procedures, which typically represents a unit coding error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "99285",
+      "99291"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.0057135,
+   "seconds": 4.154253959655762,
+   "tokens_in": 473,
+   "tokens_out": 556
+  },
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0076305,
+   "tokens_in": 2129,
+   "tokens_out": 493,
+   "seconds": 4.9437079429626465
+  },
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0076305,
+   "tokens_in": 2129,
+   "tokens_out": 493,
+   "seconds": 4.943729877471924,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

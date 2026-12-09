@@ -1,0 +1,103 @@
+{
+ "bill_id": "tricky-11",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Basic metabolic panel (80048) was billed with 2 units. This laboratory panel is typically only billed once per day unless clinically justified and properly modified."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Two units of a single-view chest x-ray (71045) were billed. If multiple views were taken, they should be bundled into a multi-view code such as 71046, or have distinct modifiers if performed at separate times."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176",
+     "74176-76"
+    ],
+    "explanation": "CT scan of the abdomen and pelvis without contrast (74176) was billed twice, with the second instance utilizing modifier 76 (repeat procedure). This is a highly unusual duplicate charge for a comprehensive imaging study on the same day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "74176",
+      "74176-76"
+     ]
+    ]
+   ],
+   "cost": 0.010115999999999998,
+   "seconds": 6.339828014373779,
+   "tokens_in": 468,
+   "tokens_out": 1046
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006915000000000001,
+   "tokens_in": 2066,
+   "tokens_out": 424,
+   "seconds": 4.324028253555298
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006915000000000001,
+   "tokens_in": 2066,
+   "tokens_out": 424,
+   "seconds": 4.324071168899536,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

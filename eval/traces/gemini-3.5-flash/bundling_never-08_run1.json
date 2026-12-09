@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_never-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71260",
+     "71250"
+    ],
+    "explanation": "CT chest with contrast (71260) and CT chest without contrast (71250) were billed as separate line items. These should be bundled together and billed under the single combination code 71270 (CT chest, without contrast, followed by contrast material and further sections)."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.006132,
+   "seconds": 5.511706829071045,
+   "tokens_in": 416,
+   "tokens_out": 612
+  },
+  {
+   "bill_id": "bundling_never-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.007738500000000001,
+   "tokens_in": 1955,
+   "tokens_out": 534,
+   "seconds": 5.891948938369751
+  },
+  {
+   "bill_id": "bundling_never-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.012526500000000001,
+   "tokens_in": 2735,
+   "tokens_out": 936,
+   "seconds": 10.49732494354248,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

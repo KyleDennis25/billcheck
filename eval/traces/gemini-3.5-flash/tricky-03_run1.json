@@ -1,0 +1,101 @@
+{
+ "bill_id": "tricky-03",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT abdomen and pelvis (74176) is a combined scan code. Billing 2 units is inappropriate as the single code already covers both the abdomen and pelvis areas."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray (73562) is billed with 2 units. Standard billing requires using modifiers RT/LT or modifier 50 for bilateral imaging rather than multiple units of the same unilateral code."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "Therapeutic injection (96372) is listed twice. Even with the 76 modifier representing a repeat procedure, multiple injections are often subject to duplicate billing reviews unless clearly documented as medically necessary separate administrations."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "96372"
+     ]
+    ]
+   ],
+   "cost": 0.009999,
+   "seconds": 11.001051902770996,
+   "tokens_in": 438,
+   "tokens_out": 1038
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0081765,
+   "tokens_in": 1923,
+   "tokens_out": 588,
+   "seconds": 7.697314739227295
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0081765,
+   "tokens_in": 1923,
+   "tokens_out": 588,
+   "seconds": 7.697384834289551,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

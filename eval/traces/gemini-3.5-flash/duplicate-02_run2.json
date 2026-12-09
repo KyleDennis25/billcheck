@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "93005"
+    ],
+    "explanation": "ECG tracing (CPT 93005) was billed twice on the same day, which represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "CT head with and without contrast (CPT 70470) was billed with 2 units, which is highly unusual and likely a billing error for a single visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ],
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0053535,
+   "seconds": 3.52878999710083,
+   "tokens_in": 491,
+   "tokens_out": 513
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.0063255,
+   "tokens_in": 2003,
+   "tokens_out": 369,
+   "seconds": 5.413928031921387
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.009516,
+   "tokens_in": 2750,
+   "tokens_out": 599,
+   "seconds": 8.694830179214478,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

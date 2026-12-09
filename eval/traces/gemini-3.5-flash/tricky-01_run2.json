@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-01",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT code 36410 is for a venipuncture requiring a physician's skill. Routine blood draws by nursing staff should be billed under CPT 36415, which has a lower reimbursement rate."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "96372",
+     "96374"
+    ],
+    "explanation": "CPT 96372 (subcutaneous or intramuscular injection) is an NCCI-bundled component of CPT 96374 (intravenous push) when performed during the same outpatient visit, unless administered for a completely distinct encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "96372",
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.0081165,
+   "seconds": 6.011888027191162,
+   "tokens_in": 407,
+   "tokens_out": 834
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0129405,
+   "tokens_in": 1847,
+   "tokens_out": 1130,
+   "seconds": 20.509408950805664
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0129405,
+   "tokens_in": 1847,
+   "tokens_out": 1130,
+   "seconds": 20.509428024291992,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

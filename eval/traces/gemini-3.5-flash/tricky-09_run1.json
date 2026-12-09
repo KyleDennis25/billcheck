@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-09",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 (venipuncture/blood draw) represents a single collection event and should only be billed for 1 unit per encounter, regardless of the number of blood tubes drawn or attempts made."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0048945,
+   "seconds": 7.772467136383057,
+   "tokens_in": 539,
+   "tokens_out": 454
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007896,
+   "tokens_in": 2228,
+   "tokens_out": 506,
+   "seconds": 6.194059133529663
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007896,
+   "tokens_in": 2228,
+   "tokens_out": 506,
+   "seconds": 6.194085359573364,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "The quantity of 3 units billed for a CT scan of the head (CPT 70470) on a single emergency room visit is highly unusual and likely a billing unit error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.004947,
+   "seconds": 4.605647802352905,
+   "tokens_in": 460,
+   "tokens_out": 473
+  },
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.011179499999999998,
+   "tokens_in": 2077,
+   "tokens_out": 896,
+   "seconds": 8.930546998977661
+  },
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.015175499999999998,
+   "tokens_in": 2911,
+   "tokens_out": 1201,
+   "seconds": 11.78600001335144,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

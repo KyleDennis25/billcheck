@@ -1,0 +1,112 @@
+{
+ "bill_id": "price-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "29515"
+    ],
+    "explanation": "The charge of $963.48 for a short leg splint application is significantly higher than the standard market rate, which typically ranges from $100 to $250."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "cost": 0.003288,
+   "seconds": 8.541123867034912,
+   "tokens_in": 386,
+   "tokens_out": 301
+  },
+  {
+   "bill_id": "price-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "cost": 0.0055980000000000005,
+   "tokens_in": 1836,
+   "tokens_out": 316,
+   "seconds": 6.348070859909058
+  },
+  {
+   "bill_id": "price-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "cost": 0.0099885,
+   "tokens_in": 2591,
+   "tokens_out": 678,
+   "seconds": 9.773286819458008,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

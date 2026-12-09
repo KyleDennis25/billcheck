@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Bilateral knee x-rays (73560) were billed on two separate lines with LT and RT modifiers. Some insurance payers require these to be billed on a single line with modifier 50 and a single unit, or with modifier 50 and a 150% payment adjustment, to prevent overcharging."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96365"
+    ],
+    "explanation": "The charge of $325.20 for a single hour of IV infusion is exceptionally high compared to standard Medicare reimbursement rates and reasonable hospital cost-to-charge ratios for this service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "73560"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.00936,
+   "seconds": 9.499282836914062,
+   "tokens_in": 576,
+   "tokens_out": 944
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0093975,
+   "tokens_in": 2185,
+   "tokens_out": 680,
+   "seconds": 5.459866046905518
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0093975,
+   "tokens_in": 2185,
+   "tokens_out": 680,
+   "seconds": 5.460231065750122,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

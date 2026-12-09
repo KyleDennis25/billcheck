@@ -1,0 +1,60 @@
+{
+ "bill_id": "clean-11",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": []
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [],
+   "cost": 0.005166,
+   "seconds": 6.686174154281616,
+   "tokens_in": 414,
+   "tokens_out": 505
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.010926000000000002,
+   "tokens_in": 1716,
+   "tokens_out": 928,
+   "seconds": 10.252242088317871
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.010926000000000002,
+   "tokens_in": 1716,
+   "tokens_out": 928,
+   "seconds": 10.252276182174683,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

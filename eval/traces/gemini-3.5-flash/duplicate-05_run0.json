@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "85610"
+    ],
+    "explanation": "The prothrombin time test (CPT 85610) was billed twice on the same day."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional IV push and should not be billed without the primary initial administration code (such as CPT 96374)."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0058605,
+   "seconds": 4.811805963516235,
+   "tokens_in": 553,
+   "tokens_out": 559
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.007425,
+   "tokens_in": 2250,
+   "tokens_out": 450,
+   "seconds": 5.911150217056274
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.010207500000000001,
+   "tokens_in": 3127,
+   "tokens_out": 613,
+   "seconds": 9.012359142303467,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

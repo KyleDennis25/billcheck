@@ -1,0 +1,138 @@
+{
+ "bill_id": "units-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Five complete blood counts (CBC) billed for a single, routine emergency room visit is highly excessive and represents a likely unit billing error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "70450"
+    ],
+    "explanation": "Billing for two non-contrast head CT scans on the same day is unusual and typically represents a duplicate charge or unit entry error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Two units of a 1-2 view knee x-ray were billed. If both knees were imaged, this should be billed using appropriate bilateral modifiers or separate codes, rather than multiple units of the same unilateral code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "check_units",
+  "find_duplicates",
+  "check_bundling",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.005742000000000001,
+   "seconds": 4.402408123016357,
+   "tokens_in": 438,
+   "tokens_out": 565
+  },
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.0082305,
+   "tokens_in": 2031,
+   "tokens_out": 576,
+   "seconds": 4.82052206993103
+  },
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.012978,
+   "tokens_in": 2838,
+   "tokens_out": 969,
+   "seconds": 8.542931318283081,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

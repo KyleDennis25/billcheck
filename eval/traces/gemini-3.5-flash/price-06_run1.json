@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "Urinalysis (CPT 81001) is typically billed with a maximum of 1 unit per encounter, but 2 units were billed here."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "The charge of $484.72 for a shoulder X-ray (CPT 73030) is abnormally high, especially when compared to the CT chest (CPT 71260) billed at $253.50, as CT scans are typically significantly more expensive than standard X-rays."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "81001"
+     ]
+    ],
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.005631,
+   "seconds": 4.711308002471924,
+   "tokens_in": 448,
+   "tokens_out": 551
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.007179,
+   "tokens_in": 1930,
+   "tokens_out": 476,
+   "seconds": 7.65080714225769
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.011625,
+   "tokens_in": 2686,
+   "tokens_out": 844,
+   "seconds": 11.675470113754272,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

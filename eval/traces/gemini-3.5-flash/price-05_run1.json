@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "99283"
+    ],
+    "explanation": "The charge of $2,206.84 for a level 3 ER visit (CPT 99283) is excessively high and far above the standard national average for this service."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Two units of knee x-ray (CPT 73560) were billed. Typically, a single unit is billed per knee; bilateral x-rays should be billed with appropriate modifiers rather than multiple units of the same code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.0054855,
+   "seconds": 4.107667922973633,
+   "tokens_in": 423,
+   "tokens_out": 539
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.006495,
+   "tokens_in": 1966,
+   "tokens_out": 394,
+   "seconds": 6.7464940547943115
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.0106275,
+   "tokens_in": 2723,
+   "tokens_out": 727,
+   "seconds": 10.910138845443726,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

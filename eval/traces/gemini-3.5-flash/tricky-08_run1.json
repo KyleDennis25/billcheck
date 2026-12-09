@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "96365"
+    ],
+    "explanation": "The charge of $325.20 for a single hour of IV infusion is significantly higher than the standard reimbursement rate, especially when compared to more complex procedures on the bill."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.009486000000000001,
+   "seconds": 9.28389596939087,
+   "tokens_in": 576,
+   "tokens_out": 958
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.009399000000000001,
+   "tokens_in": 2174,
+   "tokens_out": 682,
+   "seconds": 5.675324201583862
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.009399000000000001,
+   "tokens_in": 2174,
+   "tokens_out": 682,
+   "seconds": 5.675360441207886,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

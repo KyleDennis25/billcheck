@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-01",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Billing 5 units of a single-view chest x-ray (71045) on the same date of service is highly unusual and likely a units billing error."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT code 96375 is an add-on code for an additional sequential IV push and must be billed with an appropriate primary initial administration code, which is missing from this bill."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-01",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0064199999999999995,
+   "seconds": 5.603765964508057,
+   "tokens_in": 500,
+   "tokens_out": 630
+  },
+  {
+   "bill_id": "units-01",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.008013,
+   "tokens_in": 2198,
+   "tokens_out": 524,
+   "seconds": 5.310094833374023
+  },
+  {
+   "bill_id": "units-01",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.0117465,
+   "tokens_in": 3049,
+   "tokens_out": 797,
+   "seconds": 16.09248161315918,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

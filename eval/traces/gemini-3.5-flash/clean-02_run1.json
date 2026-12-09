@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-02",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "Venipuncture (blood draw) CPT code 36415 should only be billed once per session/day, regardless of how many blood tubes are drawn. Two units were billed here."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0031995,
+   "seconds": 30.429317951202393,
+   "tokens_in": 387,
+   "tokens_out": 291
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007083000000000001,
+   "tokens_in": 1692,
+   "tokens_out": 505,
+   "seconds": 27.524607181549072
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007083000000000001,
+   "tokens_in": 1692,
+   "tokens_out": 505,
+   "seconds": 27.524651288986206,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

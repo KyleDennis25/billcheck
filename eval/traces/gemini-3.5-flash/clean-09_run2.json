@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-09",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound, limited (CPT 76705) was billed with 2 units. This procedure is typically only billed once per day, and a duplicate unit is likely an error unless a separate distinct session was medically necessary and documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.004446,
+   "seconds": 6.278855085372925,
+   "tokens_in": 474,
+   "tokens_out": 415
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0071415,
+   "tokens_in": 2013,
+   "tokens_out": 458,
+   "seconds": 7.369211912155151
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0071415,
+   "tokens_in": 2013,
+   "tokens_out": 458,
+   "seconds": 7.369236946105957,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

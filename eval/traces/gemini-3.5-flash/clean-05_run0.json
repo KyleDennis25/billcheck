@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "The quantity billed for the CT chest (CPT 71260) is 2, but standard protocol is to perform and bill only 1 CT chest per session/day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0035355,
+   "seconds": 4.830758810043335,
+   "tokens_in": 383,
+   "tokens_out": 329
+  },
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.004857,
+   "tokens_in": 1606,
+   "tokens_out": 272,
+   "seconds": 5.236278533935547
+  },
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.004857,
+   "tokens_in": 1606,
+   "tokens_out": 272,
+   "seconds": 5.236314535140991,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

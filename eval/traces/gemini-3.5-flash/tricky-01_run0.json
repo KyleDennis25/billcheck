@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-01",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "36410",
+     "96374"
+    ],
+    "explanation": "Venipuncture (36410) is bundled into the administration of IV push (96374) when performed during the same encounter."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT 36410 (venipuncture requiring physician skill) is commonly miscoded in place of CPT 36415 (routine venipuncture) for standard blood draws."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "36410",
+      "96374"
+     ]
+    ],
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.0069285,
+   "seconds": 6.058264970779419,
+   "tokens_in": 407,
+   "tokens_out": 702
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0138105,
+   "tokens_in": 1827,
+   "tokens_out": 1230,
+   "seconds": 24.406359672546387
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0138105,
+   "tokens_in": 1827,
+   "tokens_out": 1230,
+   "seconds": 24.4063777923584,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

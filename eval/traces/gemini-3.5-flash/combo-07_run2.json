@@ -1,0 +1,156 @@
+{
+ "bill_id": "combo-07",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "84484"
+    ],
+    "explanation": "Five units of Troponin testing (84484) were billed. Typically, the Medically Unlikely Edit limit for troponin tests is 3 per day."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT 36410 represents a blood draw requiring the skill of a physician or QHP. Routine venipuncture by a nurse should be billed under CPT 36415, which is significantly cheaper and often bundled."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L4",
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.0058005,
+   "seconds": 4.648863077163696,
+   "tokens_in": 381,
+   "tokens_out": 581
+  },
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.0059235,
+   "tokens_in": 2005,
+   "tokens_out": 324,
+   "seconds": 5.0176777839660645
+  },
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.008493,
+   "tokens_in": 2950,
+   "tokens_out": 452,
+   "seconds": 8.190451622009277,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

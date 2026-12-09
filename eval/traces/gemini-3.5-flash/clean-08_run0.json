@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Billing 2 units for a 3-view knee x-ray (73562) is likely an error. If both knees were imaged, they should be billed as separate line items with bilateral modifiers, or only 1 unit should be billed for a single joint."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71250"
+    ],
+    "explanation": "A chest x-ray (71046) and a CT scan of the chest (71250) were billed on the same day. Typically, the more advanced CT scan makes the standard chest x-ray redundant, representing a potential bundling or unnecessary duplicate imaging error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71046",
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0082005,
+   "seconds": 5.199738025665283,
+   "tokens_in": 397,
+   "tokens_out": 845
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.005817,
+   "tokens_in": 1736,
+   "tokens_out": 357,
+   "seconds": 31.152501821517944
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.005817,
+   "tokens_in": 1736,
+   "tokens_out": 357,
+   "seconds": 31.152544736862183,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

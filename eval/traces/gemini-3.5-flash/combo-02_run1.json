@@ -1,0 +1,200 @@
+{
+ "bill_id": "combo-02",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "83735"
+    ],
+    "explanation": "The magnesium test (CPT 83735) was billed twice on the same day, which is a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "Six units of shoulder x-ray (CPT 73030) is excessively high and likely a billing unit error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Two units of a 3-view ankle x-ray (CPT 73610) is likely an error unless bilateral imaging was performed and specifically documented with appropriate modifiers."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "units-L6",
+  "price-L2"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.0071745,
+   "seconds": 5.646529674530029,
+   "tokens_in": 445,
+   "tokens_out": 723
+  },
+  {
+   "bill_id": "combo-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ]
+   ],
+   "cost": 0.0091695,
+   "tokens_in": 2369,
+   "tokens_out": 624,
+   "seconds": 5.416594982147217
+  },
+  {
+   "bill_id": "combo-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ]
+   ],
+   "cost": 0.012564,
+   "tokens_in": 3558,
+   "tokens_out": 803,
+   "seconds": 10.729678869247437,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

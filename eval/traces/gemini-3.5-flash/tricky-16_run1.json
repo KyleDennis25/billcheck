@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-16",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "The charge of $315.56 for a single IV push (96374) is significantly higher than the typical Medicare reimbursement or average market rate, which is usually under $150."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "An IV push administration code (96374) is billed, but there is no corresponding HCPCS J-code on the bill representing the actual drug or medication that was administered."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "check_bundling",
+  "check_units",
+  "find_duplicates",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "96374"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.0086745,
+   "seconds": 6.431024789810181,
+   "tokens_in": 461,
+   "tokens_out": 887
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007627500000000001,
+   "tokens_in": 1887,
+   "tokens_out": 533,
+   "seconds": 6.3268349170684814
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007627500000000001,
+   "tokens_in": 1887,
+   "tokens_out": 533,
+   "seconds": 6.326863050460815,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

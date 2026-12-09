@@ -1,0 +1,88 @@
+{
+ "bill_id": "clean-13",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT code 96375 (IV push, additional drug) is an add-on code and should not be billed without an initial administration code (such as 96374 or 96365) being reported first."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "The charge of $483.54 for the first hour of IV hydration (CPT 96360) is significantly higher than the typical fair market price and standard reimbursement rates for this service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.006937500000000001,
+   "seconds": 24.767294883728027,
+   "tokens_in": 479,
+   "tokens_out": 691
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007398000000000001,
+   "tokens_in": 1872,
+   "tokens_out": 510,
+   "seconds": 26.700443267822266
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007398000000000001,
+   "tokens_in": 1872,
+   "tokens_out": 510,
+   "seconds": 26.700491189956665,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

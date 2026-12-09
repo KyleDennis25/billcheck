@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-12",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound (limited) CPT code 76705 is typically billed with a quantity of 1 per encounter. Billing 2 units for a single service date is likely a unit error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0051705,
+   "seconds": 4.131227970123291,
+   "tokens_in": 441,
+   "tokens_out": 501
+  },
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0135615,
+   "tokens_in": 1847,
+   "tokens_out": 1199,
+   "seconds": 11.313644886016846
+  },
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0135615,
+   "tokens_in": 1847,
+   "tokens_out": 1199,
+   "seconds": 11.313698768615723,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

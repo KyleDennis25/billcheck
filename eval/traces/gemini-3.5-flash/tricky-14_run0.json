@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-14",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "The charge of $869.36 for a routine blood draw (CPT 36415) is extremely excessive. Routine venipuncture typically costs between $10 and $50."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-14",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0044925,
+   "seconds": 2.865492105484009,
+   "tokens_in": 523,
+   "tokens_out": 412
+  },
+  {
+   "bill_id": "tricky-14",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007296,
+   "tokens_in": 2080,
+   "tokens_out": 464,
+   "seconds": 14.258306980133057
+  },
+  {
+   "bill_id": "tricky-14",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007296,
+   "tokens_in": 2080,
+   "tokens_out": 464,
+   "seconds": 14.258326292037964,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

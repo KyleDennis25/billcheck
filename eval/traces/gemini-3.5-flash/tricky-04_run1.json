@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "CPT 73560 represents a knee x-ray of 1 to 2 views. Billing 4 units of this code is incorrect. If 3 or 4 views were performed on the same knee, CPT 73562 or 73564 should be used instead. If bilateral x-rays were performed, they should be billed with appropriate modifiers (such as -50 or -RT/-LT) rather than multiple units of the 1-2 view code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.0056175,
+   "seconds": 3.824709892272949,
+   "tokens_in": 457,
+   "tokens_out": 548
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0057315000000000005,
+   "tokens_in": 1787,
+   "tokens_out": 339,
+   "seconds": 5.233015060424805
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0057315000000000005,
+   "tokens_in": 1787,
+   "tokens_out": 339,
+   "seconds": 5.233050107955933,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

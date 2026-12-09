@@ -1,0 +1,128 @@
+{
+ "bill_id": "bundling_modifier_missing-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "A CT scan of the chest (71250) was billed with 2 units, which is highly unusual for a single encounter as a chest CT typically covers the entire chest area in a single scan."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "The charge of $388.12 for a single IV push (96374) is significantly higher than the standard reimbursement and market rate for this basic administration service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [
+  {
+   "flag": "bundling-L5-L6",
+   "was_a_real_error": true,
+   "reason": "There is no NCCI edit bundling a therapeutic IV push (96374) into a head CT scan (70470), as these are distinct clinical services."
+  }
+ ],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71250"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.005386500000000001,
+   "seconds": 3.010133981704712,
+   "tokens_in": 531,
+   "tokens_out": 510
+  },
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.007480500000000001,
+   "tokens_in": 2185,
+   "tokens_out": 467,
+   "seconds": 6.559910774230957
+  },
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.013933500000000001,
+   "tokens_in": 3013,
+   "tokens_out": 1046,
+   "seconds": 12.263706684112549,
+   "critic_rejected_true": 1,
+   "critic_rejected_false": 0
+  }
+ ]
+}

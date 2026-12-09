@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "Urinalysis with microscopy (CPT 81001) is billed with 2 units, but typically only one urinalysis is performed per visit."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "The charge of $484.72 for a simple shoulder x-ray is abnormally high, especially when compared to the CT chest with contrast priced at $253.50."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "81001"
+     ]
+    ],
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.005037,
+   "seconds": 4.684795141220093,
+   "tokens_in": 448,
+   "tokens_out": 485
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.011901,
+   "tokens_in": 1934,
+   "tokens_out": 1000,
+   "seconds": 8.421695470809937
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.015996,
+   "tokens_in": 2690,
+   "tokens_out": 1329,
+   "seconds": 11.489858627319336,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-07",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "CT chest without contrast (CPT 71250) is listed twice on the same day. This appears to be a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray, 1 view (CPT 71045) is billed with a quantity of 2. It is uncommon to perform two separate single-view chest x-rays on the same visit; normally a multi-view code would be used if multiple views were taken, or this is a duplicate unit error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.005136000000000001,
+   "seconds": 12.720684051513672,
+   "tokens_in": 454,
+   "tokens_out": 495
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0130365,
+   "tokens_in": 2151,
+   "tokens_out": 1090,
+   "seconds": 15.747328042984009
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.016420499999999998,
+   "tokens_in": 3015,
+   "tokens_out": 1322,
+   "seconds": 18.96900200843811,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

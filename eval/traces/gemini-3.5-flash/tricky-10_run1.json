@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-10",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "99285",
+     "99291"
+    ],
+    "explanation": "An emergency department visit (99285) and critical care services (99291) cannot be billed together for the same patient encounter on the same day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Ankle x-ray 3 views (73610) was billed with 2 units. If both ankles were imaged, they should be billed with appropriate modifiers (LT, RT, or 50) rather than multiple units of the same code, or it is a unit billing error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "99285",
+      "99291"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.0065685,
+   "seconds": 5.7650299072265625,
+   "tokens_in": 473,
+   "tokens_out": 651
+  },
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.009243,
+   "tokens_in": 2094,
+   "tokens_out": 678,
+   "seconds": 6.063411235809326
+  },
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.009243,
+   "tokens_in": 2094,
+   "tokens_out": 678,
+   "seconds": 6.063453197479248,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-12",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "CPT 76705 (Abdominal ultrasound, limited) is billed with a quantity of 2. Typically, only one limited ultrasound is billed per session. If multiple areas or views were evaluated, a complete ultrasound (76700) should be billed instead, or a modifier should be used if medically necessary to perform two separate sessions."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0065205,
+   "seconds": 5.145653963088989,
+   "tokens_in": 441,
+   "tokens_out": 651
+  },
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0077685,
+   "tokens_in": 1861,
+   "tokens_out": 553,
+   "seconds": 5.482532978057861
+  },
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0077685,
+   "tokens_in": 1861,
+   "tokens_out": 553,
+   "seconds": 5.482557058334351,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

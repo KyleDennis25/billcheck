@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71045"
+    ],
+    "explanation": "Chest x-ray 2 views (71046) and Chest x-ray 1 view (71045) should not be billed together on the same day. The 2-view study includes or supersedes the single-view study."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.004857,
+   "seconds": 5.297539949417114,
+   "tokens_in": 538,
+   "tokens_out": 450
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.006942,
+   "tokens_in": 2168,
+   "tokens_out": 410,
+   "seconds": 5.556297063827515
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.0117855,
+   "tokens_in": 3003,
+   "tokens_out": 809,
+   "seconds": 33.13179111480713,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

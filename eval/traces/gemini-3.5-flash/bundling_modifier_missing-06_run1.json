@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "73562",
+     "73560"
+    ],
+    "explanation": "X-rays of the same knee (73562 for 3 views and 73560 for 1-2 views) should not be billed together. They should either be combined into a single code representing the total number of views (such as 73564 for 4 or more views) or only the single most comprehensive code should be billed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.0053159999999999995,
+   "seconds": 3.252748966217041,
+   "tokens_in": 526,
+   "tokens_out": 503
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.0084315,
+   "tokens_in": 2339,
+   "tokens_out": 547,
+   "seconds": 5.561814308166504
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.010572,
+   "tokens_in": 3280,
+   "tokens_out": 628,
+   "seconds": 6.685943365097046,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

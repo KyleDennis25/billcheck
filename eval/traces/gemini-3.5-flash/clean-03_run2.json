@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-03",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT scan of abdomen and pelvis (74176) was billed with 2 units. This study is typically performed only once per visit, making a quantity of 2 highly unusual and likely a billing error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.004971000000000001,
+   "seconds": 22.55371403694153,
+   "tokens_in": 470,
+   "tokens_out": 474
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.008145,
+   "tokens_in": 1944,
+   "tokens_out": 581,
+   "seconds": 27.339986324310303
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.008145,
+   "tokens_in": 1944,
+   "tokens_out": 581,
+   "seconds": 27.340027570724487,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

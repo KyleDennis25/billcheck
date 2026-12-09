@@ -1,0 +1,77 @@
+{
+ "bill_id": "clean-11",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "71046",
+     "72125"
+    ],
+    "explanation": "The pricing structure is highly anomalous; a chest x-ray (71046) is billed at $177.03, which is significantly higher than the charge for a CT scan of the neck spine (72125) at $137.16. Typically, CT scans are far more expensive than standard x-rays."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "71046",
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.0099,
+   "seconds": 12.554501056671143,
+   "tokens_in": 414,
+   "tokens_out": 1031
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.009447,
+   "tokens_in": 1726,
+   "tokens_out": 762,
+   "seconds": 8.015933990478516
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.009447,
+   "tokens_in": 1726,
+   "tokens_out": 762,
+   "seconds": 8.016003847122192,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

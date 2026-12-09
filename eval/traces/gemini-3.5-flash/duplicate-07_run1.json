@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "CPT code 71250 (CT chest without contrast) is billed twice on the same date of service, which represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "CPT code 71045 represents a single-view chest x-ray. Billing 2 units of 71045 is incorrect; if two views were performed, CPT 71046 (Chest x-ray, 2 views) should have been billed instead."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.004812,
+   "seconds": 8.946837186813354,
+   "tokens_in": 454,
+   "tokens_out": 459
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0091305,
+   "tokens_in": 2157,
+   "tokens_out": 655,
+   "seconds": 7.642606019973755
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0128295,
+   "tokens_in": 3021,
+   "tokens_out": 922,
+   "seconds": 11.563588857650757,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

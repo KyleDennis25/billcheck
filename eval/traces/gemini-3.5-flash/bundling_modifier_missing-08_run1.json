@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71045"
+    ],
+    "explanation": "Chest x-ray 2 views (71046) and Chest x-ray 1 view (71045) are billed together. Since a 2-view x-ray includes single views, billing both represents unbundling. Only the 2-view code should be billed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.007098,
+   "seconds": 5.881155729293823,
+   "tokens_in": 538,
+   "tokens_out": 699
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.008689500000000001,
+   "tokens_in": 2181,
+   "tokens_out": 602,
+   "seconds": 8.307894229888916
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.012903000000000001,
+   "tokens_in": 3016,
+   "tokens_out": 931,
+   "seconds": 12.084031105041504,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

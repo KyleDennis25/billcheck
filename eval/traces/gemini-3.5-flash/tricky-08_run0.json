@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Bilateral knee x-rays were billed as two separate line items (LT and RT modifiers) at full charge. Typically, bilateral procedures should be billed on a single line with modifier 50, which often results in a 50% discount on the second side."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "99284",
+     "96365"
+    ],
+    "explanation": "The IV infusion (96365) may be considered bundled into the emergency department visit (99284) unless a modifier such as 25 is applied to the ER visit to indicate a significant, separately identifiable evaluation and management service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "73560"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "96365",
+      "99284"
+     ]
+    ]
+   ],
+   "cost": 0.010296,
+   "seconds": 8.433430194854736,
+   "tokens_in": 576,
+   "tokens_out": 1048
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0096585,
+   "tokens_in": 2185,
+   "tokens_out": 709,
+   "seconds": 6.727097988128662
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0096585,
+   "tokens_in": 2185,
+   "tokens_out": 709,
+   "seconds": 6.727139949798584,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,207 @@
+{
+ "bill_id": "combo-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "70450"
+    ],
+    "explanation": "CT head without contrast (CPT 70450) was billed twice on the same day. Unless two separate CT scans were clinically indicated and documented with appropriate modifiers, this represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "84484"
+    ],
+    "explanation": "Six units of Troponin testing (CPT 84484) were billed. This is an unusually high number of troponin tests for a single emergency department visit, where typically only 1 to 3 serial tests are ordered."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "36410",
+     "99285"
+    ],
+    "explanation": "Venipuncture requiring the skill of a physician or highly skilled nurse (CPT 36410) is generally considered bundled into the emergency department evaluation and management charge (CPT 99285) or standard laboratory processing fees, and should not be billed separately."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L2-L3",
+  "bundling-L6-L7",
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "36410",
+      "99285"
+     ]
+    ]
+   ],
+   "cost": 0.007593,
+   "seconds": 6.298164129257202,
+   "tokens_in": 574,
+   "tokens_out": 748
+  },
+  {
+   "bill_id": "combo-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ]
+   ],
+   "cost": 0.0096975,
+   "tokens_in": 2559,
+   "tokens_out": 651,
+   "seconds": 6.638258934020996
+  },
+  {
+   "bill_id": "combo-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ]
+   ],
+   "cost": 0.012906,
+   "tokens_in": 3786,
+   "tokens_out": 803,
+   "seconds": 9.947416067123413,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

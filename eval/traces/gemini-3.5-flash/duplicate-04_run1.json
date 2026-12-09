@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "The blood draw (CPT 36410) was billed twice on separate lines (Line 5 and Line 6) on the same day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Two units of basic metabolic panel (CPT 80048) were billed, but typically only one is performed per visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.006363000000000001,
+   "seconds": 12.49352502822876,
+   "tokens_in": 468,
+   "tokens_out": 629
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.0118335,
+   "tokens_in": 2081,
+   "tokens_out": 968,
+   "seconds": 10.149485111236572
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.015903,
+   "tokens_in": 2922,
+   "tokens_out": 1280,
+   "seconds": 16.69224214553833,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Four units of a unilateral knee x-ray (1-2 views) were billed, which is an excessive number of units for a single encounter. Typically, a maximum of 1 unit (or 2 units if bilateral) is expected."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.0040695,
+   "seconds": 12.21221399307251,
+   "tokens_in": 457,
+   "tokens_out": 376
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.011379,
+   "tokens_in": 1778,
+   "tokens_out": 968,
+   "seconds": 7.662710905075073
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.011379,
+   "tokens_in": 1778,
+   "tokens_out": 968,
+   "seconds": 7.662725925445557,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "bill_id": "duplicate-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "83735"
+    ],
+    "explanation": "The Magnesium test (CPT 83735) is billed twice on the same day. This appears to be a duplicate charge."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.0038370000000000006,
+   "seconds": 3.574471950531006,
+   "tokens_in": 434,
+   "tokens_out": 354
+  },
+  {
+   "bill_id": "duplicate-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.012228000000000001,
+   "tokens_in": 1954,
+   "tokens_out": 1033,
+   "seconds": 9.323195457458496
+  },
+  {
+   "bill_id": "duplicate-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.015793500000000002,
+   "tokens_in": 2729,
+   "tokens_out": 1300,
+   "seconds": 16.896286487579346,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

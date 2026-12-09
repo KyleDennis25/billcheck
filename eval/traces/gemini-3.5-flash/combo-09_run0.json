@@ -1,0 +1,194 @@
+{
+ "bill_id": "combo-09",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "51701"
+    ],
+    "explanation": "Bladder catheter insertion (CPT 51701) is billed twice on the same day, which represents a duplicate charge."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "explanation": "Comprehensive metabolic panel (80053) and Basic metabolic panel (80048) should not be billed together. A CMP already includes all the elements of a BMP, so billing both constitutes unbundling."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L2-L3",
+  "bundling-L5-L6",
+  "price-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-09",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ],
+    [
+     "price",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.006258,
+   "seconds": 6.763062000274658,
+   "tokens_in": 518,
+   "tokens_out": 609
+  },
+  {
+   "bill_id": "combo-09",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ],
+    [
+     "price",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ],
+    [
+     "price",
+     [
+      "70450"
+     ]
+    ]
+   ],
+   "cost": 0.0072075,
+   "tokens_in": 2411,
+   "tokens_out": 399,
+   "seconds": 5.236315011978149
+  },
+  {
+   "bill_id": "combo-09",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ],
+    [
+     "price",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ],
+    [
+     "price",
+     [
+      "70450"
+     ]
+    ]
+   ],
+   "cost": 0.010738500000000002,
+   "tokens_in": 3607,
+   "tokens_out": 592,
+   "seconds": 23.746054887771606,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

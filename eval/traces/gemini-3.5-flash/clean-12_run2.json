@@ -1,0 +1,88 @@
+{
+ "bill_id": "clean-12",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "Therapeutic injection administration (CPT 96372) is billed without an accompanying J-code representing the drug or substance that was administered."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "93306"
+    ],
+    "explanation": "The charge of $1,297.10 for a complete transthoracic echocardiogram (CPT 93306) is significantly inflated compared to standard Medicare reimbursement and average market rates."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96372"
+     ]
+    ],
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ]
+   ],
+   "cost": 0.006984,
+   "seconds": 27.35592293739319,
+   "tokens_in": 444,
+   "tokens_out": 702
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0053595000000000005,
+   "tokens_in": 1743,
+   "tokens_out": 305,
+   "seconds": 31.64655089378357
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0053595000000000005,
+   "tokens_in": 1743,
+   "tokens_out": 305,
+   "seconds": 31.646595001220703,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

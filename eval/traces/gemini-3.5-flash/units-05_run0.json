@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Five units of a complete blood count (CBC) were billed for a single, low-acuity (Level 2) emergency room visit, which is highly atypical and likely a billing error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "70450"
+    ],
+    "explanation": "Two units of CT head without contrast were billed, which is unusual for a standard emergency room presentation unless a repeat scan was clinically indicated."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "70450"
+     ]
+    ]
+   ],
+   "cost": 0.005778,
+   "seconds": 5.625421047210693,
+   "tokens_in": 438,
+   "tokens_out": 569
+  },
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.006877500000000001,
+   "tokens_in": 2041,
+   "tokens_out": 424,
+   "seconds": 7.684955835342407
+  },
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.010446,
+   "tokens_in": 2848,
+   "tokens_out": 686,
+   "seconds": 14.242263078689575,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

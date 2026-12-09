@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "Standard billing guidelines state that CPT 36415 (collection of venous blood by venipuncture) should typically only be billed once per patient encounter, regardless of how many tubes or draws are performed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0030915,
+   "seconds": 26.656677961349487,
+   "tokens_in": 387,
+   "tokens_out": 279
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.011028,
+   "tokens_in": 1700,
+   "tokens_out": 942,
+   "seconds": 8.827115774154663
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.011028,
+   "tokens_in": 1700,
+   "tokens_out": 942,
+   "seconds": 8.827143907546997,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

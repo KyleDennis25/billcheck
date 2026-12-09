@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT 36415 (collection of venous blood by venipuncture) is billed with 2 units. Typically, blood draws are billed only once per session or encounter, regardless of how many tubes of blood are drawn."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0033525,
+   "seconds": 26.742850065231323,
+   "tokens_in": 387,
+   "tokens_out": 308
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006429000000000001,
+   "tokens_in": 1688,
+   "tokens_out": 433,
+   "seconds": 7.994954586029053
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006429000000000001,
+   "tokens_in": 1688,
+   "tokens_out": 433,
+   "seconds": 7.994983434677124,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

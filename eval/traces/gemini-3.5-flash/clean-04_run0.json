@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT code 96375 is an add-on code representing an additional IV push. It cannot be billed alone without a primary administration code, such as CPT 96374."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0054675,
+   "seconds": 4.340948820114136,
+   "tokens_in": 363,
+   "tokens_out": 547
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0057345,
+   "tokens_in": 1597,
+   "tokens_out": 371,
+   "seconds": 5.730698108673096
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0057345,
+   "tokens_in": 1597,
+   "tokens_out": 371,
+   "seconds": 5.730734825134277,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

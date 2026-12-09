@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-06",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "72125"
+    ],
+    "explanation": "CT neck spine (72125) is billed with 3 units, which is highly unusual and likely a billing error as a patient typically only receives one cervical spine CT scan per visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.0037635,
+   "seconds": 3.2555251121520996,
+   "tokens_in": 421,
+   "tokens_out": 348
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.007759500000000001,
+   "tokens_in": 1957,
+   "tokens_out": 536,
+   "seconds": 11.180941820144653
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.0107895,
+   "tokens_in": 2729,
+   "tokens_out": 744,
+   "seconds": 14.492030143737793,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

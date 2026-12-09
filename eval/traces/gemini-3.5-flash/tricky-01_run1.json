@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT code 36410 represents a venipuncture requiring a physician's skill. Routine venipuncture performed by a nurse should be billed under CPT code 36415, which has a significantly lower reimbursement rate."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "96374",
+     "96372"
+    ],
+    "explanation": "CPT 96372 (subcutaneous/intramuscular injection) is bundled into the more intensive IV push service (CPT 96374) when administered during the same encounter, unless they were entirely separate injections at separate sites which must be clearly documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "96372",
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.007891500000000001,
+   "seconds": 5.637056112289429,
+   "tokens_in": 407,
+   "tokens_out": 809
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007455000000000001,
+   "tokens_in": 1826,
+   "tokens_out": 524,
+   "seconds": 22.11096692085266
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007455000000000001,
+   "tokens_in": 1826,
+   "tokens_out": 524,
+   "seconds": 22.111000061035156,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

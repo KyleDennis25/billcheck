@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "CPT code 71046 (Chest x-ray, 2 views) is billed twice on the same day on lines 4 and 5, which represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "CPT code 71260 (CT chest, with contrast) is billed with a quantity of 2. It is highly unusual to perform and bill two chest CT scans with contrast on the same patient on the same day without distinct clinical justification."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0045915,
+   "seconds": 6.051979064941406,
+   "tokens_in": 445,
+   "tokens_out": 436
+  },
+  {
+   "bill_id": "duplicate-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.013031999999999998,
+   "tokens_in": 2028,
+   "tokens_out": 1110,
+   "seconds": 9.521996974945068
+  },
+  {
+   "bill_id": "duplicate-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.0166515,
+   "tokens_in": 2785,
+   "tokens_out": 1386,
+   "seconds": 13.108556032180786,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

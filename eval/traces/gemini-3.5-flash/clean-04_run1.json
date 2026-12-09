@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code representing an additional sequential IV push. It cannot be billed without an initial/primary infusion or injection service code (such as CPT 96374) on the same claim."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0042615,
+   "seconds": 22.325905084609985,
+   "tokens_in": 363,
+   "tokens_out": 413
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006054,
+   "tokens_in": 1624,
+   "tokens_out": 402,
+   "seconds": 25.970876693725586
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006054,
+   "tokens_in": 1624,
+   "tokens_out": 402,
+   "seconds": 25.970943689346313,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

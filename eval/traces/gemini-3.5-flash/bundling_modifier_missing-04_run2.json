@@ -1,0 +1,130 @@
+{
+ "bill_id": "bundling_modifier_missing-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "CT scan of the chest without contrast (71250) is billed with 2 units. This procedure is typically performed once per session; multiple units usually represent an error unless a repeat study was specifically ordered and documented."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "The charge of $388.12 for a single IV push injection (96374) is excessively high and well above standard regional average rates for this administrative service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71250"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.007699500000000001,
+   "seconds": 5.631962776184082,
+   "tokens_in": 531,
+   "tokens_out": 767
+  },
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.006883500000000001,
+   "tokens_in": 2153,
+   "tokens_out": 406,
+   "seconds": 7.739716291427612
+  },
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.013129500000000002,
+   "tokens_in": 2981,
+   "tokens_out": 962,
+   "seconds": 12.988727331161499,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

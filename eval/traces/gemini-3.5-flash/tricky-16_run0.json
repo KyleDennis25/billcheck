@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-16",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "An IV push was billed without any corresponding J-codes for the administered medication or substance, which is required to justify the administration charge."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.005137500000000001,
+   "seconds": 5.147118091583252,
+   "tokens_in": 461,
+   "tokens_out": 494
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006339000000000001,
+   "tokens_in": 1886,
+   "tokens_out": 390,
+   "seconds": 5.157322883605957
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006339000000000001,
+   "tokens_in": 1886,
+   "tokens_out": 390,
+   "seconds": 5.157371997833252,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

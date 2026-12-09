@@ -1,0 +1,112 @@
+{
+ "bill_id": "price-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "99282"
+    ],
+    "explanation": "The charge of $912.19 for CPT code 99282 (Emergency department visit, level 2) is excessively high for a low-intensity ER visit, which normally averages between $150 and $300."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "cost": 0.006529500000000001,
+   "seconds": 4.349456071853638,
+   "tokens_in": 453,
+   "tokens_out": 650
+  },
+  {
+   "bill_id": "price-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "cost": 0.0057105,
+   "tokens_in": 1923,
+   "tokens_out": 314,
+   "seconds": 5.0787599086761475
+  },
+  {
+   "bill_id": "price-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "99282"
+     ]
+    ]
+   ],
+   "cost": 0.007458,
+   "tokens_in": 2686,
+   "tokens_out": 381,
+   "seconds": 8.054621934890747,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

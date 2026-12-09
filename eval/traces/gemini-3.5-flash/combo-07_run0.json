@@ -1,0 +1,156 @@
+{
+ "bill_id": "combo-07",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "84484"
+    ],
+    "explanation": "Five units of CPT 84484 (Troponin test) are billed, which is an unusually high number of units for a single ER encounter where 2 to 3 serial tests are the clinical standard."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT 36410 is billed for a routine blood draw by a skilled nurse. CPT 36410 is specifically for venipuncture requiring the skill of a physician or qualified healthcare professional. Standard nurse blood draws should be billed under CPT 36415."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L4",
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.0075645,
+   "seconds": 6.053424835205078,
+   "tokens_in": 381,
+   "tokens_out": 777
+  },
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.0057135,
+   "tokens_in": 1985,
+   "tokens_out": 304,
+   "seconds": 6.339532852172852
+  },
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.008454,
+   "tokens_in": 2930,
+   "tokens_out": 451,
+   "seconds": 7.977344751358032,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

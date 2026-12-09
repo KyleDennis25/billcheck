@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Two units of Complete Blood Count (85025) were billed. A CBC is typically performed only once per encounter unless there is an acute, documented clinical need for serial monitoring."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "Three units of CT chest with contrast (71260) were billed. It is highly unusual and rarely medically necessary to perform three chest CT scans on the same patient on the same day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.005628,
+   "seconds": 6.818975925445557,
+   "tokens_in": 470,
+   "tokens_out": 547
+  },
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.013078500000000002,
+   "tokens_in": 2077,
+   "tokens_out": 1107,
+   "seconds": 12.137415885925293
+  },
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.016260000000000004,
+   "tokens_in": 2902,
+   "tokens_out": 1323,
+   "seconds": 30.614943027496338,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

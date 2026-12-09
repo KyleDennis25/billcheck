@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Basic metabolic panel (CPT 80048) is billed with 2 units. This laboratory test is normally performed and billed only once per 24-hour cycle unless there is an extraordinary clinical need for repeat testing."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT abdomen and pelvis without contrast (CPT 74176) is billed twice on the same day, which represents duplicate billing for the same imaging study."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.005103,
+   "seconds": 4.367472887039185,
+   "tokens_in": 504,
+   "tokens_out": 483
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.009561,
+   "tokens_in": 2216,
+   "tokens_out": 693,
+   "seconds": 5.448271989822388
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.012847500000000001,
+   "tokens_in": 3075,
+   "tokens_out": 915,
+   "seconds": 7.875166177749634,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "bill_id": "bundling_modifier_missing-03",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Chest x-ray (2 views) billed with 2 units. A single chest x-ray exam of 2 views is covered under 1 unit of CPT code 71046."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Ankle x-ray (3 views) billed with 2 units. A standard single-leg ankle x-ray series of 3 views is represented by 1 unit of CPT 73610; bilateral studies should use modifiers rather than multi-unit billing."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.007437,
+   "seconds": 6.456560134887695,
+   "tokens_in": 470,
+   "tokens_out": 748
+  },
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "cost": 0.016782,
+   "tokens_in": 2230,
+   "tokens_out": 1493,
+   "seconds": 13.889407634735107
+  },
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "cost": 0.02307,
+   "tokens_in": 3110,
+   "tokens_out": 2045,
+   "seconds": 20.205322742462158,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

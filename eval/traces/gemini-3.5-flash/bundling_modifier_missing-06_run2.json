@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "73562",
+     "73560"
+    ],
+    "explanation": "Billing for both a 3-view knee x-ray (73562) and a 1-2 view knee x-ray (73560) is typically considered unbundling or double-billing for the same encounter. Only the code representing the total cumulative views should be billed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.005271,
+   "seconds": 4.378178119659424,
+   "tokens_in": 526,
+   "tokens_out": 498
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.010341000000000001,
+   "tokens_in": 2346,
+   "tokens_out": 758,
+   "seconds": 6.7510387897491455
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.0125175,
+   "tokens_in": 3287,
+   "tokens_out": 843,
+   "seconds": 7.735649824142456,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

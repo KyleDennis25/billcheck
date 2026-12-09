@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-12",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound (limited) is billed with 2 units. This procedure is typically billed once per session; multiple units of a limited ultrasound on the same day is highly unusual and likely a billing error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0043245,
+   "seconds": 3.679459810256958,
+   "tokens_in": 441,
+   "tokens_out": 407
+  },
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.013176,
+   "tokens_in": 1836,
+   "tokens_out": 1158,
+   "seconds": 9.85159182548523
+  },
+  {
+   "bill_id": "tricky-12",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.013176,
+   "tokens_in": 1836,
+   "tokens_out": 1158,
+   "seconds": 9.85162878036499,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

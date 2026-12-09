@@ -1,0 +1,101 @@
+{
+ "bill_id": "tricky-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT scan of the abdomen and pelvis (74176) is a combined study and should only be billed as a single unit. Billing 2 units represents an overcharge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray, 3 views (73562) was billed with 2 units. Unless bilateral x-rays were performed and documented with modifiers, this should only be 1 unit."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "The therapeutic injection code 96372 is billed twice. While modifier -76 is appended to the second line to indicate a repeat procedure, multiple injections should be reviewed to ensure they were not part of a single session or bundled administration."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "96372"
+     ]
+    ]
+   ],
+   "cost": 0.007748999999999999,
+   "seconds": 8.254112005233765,
+   "tokens_in": 438,
+   "tokens_out": 788
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006750000000000001,
+   "tokens_in": 1944,
+   "tokens_out": 426,
+   "seconds": 5.299587249755859
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006750000000000001,
+   "tokens_in": 1944,
+   "tokens_out": 426,
+   "seconds": 5.299628257751465,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

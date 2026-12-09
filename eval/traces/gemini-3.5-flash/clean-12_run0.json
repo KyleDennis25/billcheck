@@ -1,0 +1,101 @@
+{
+ "bill_id": "clean-12",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "93306"
+    ],
+    "explanation": "The charge of $1,297.10 for a complete echocardiogram (93306) is significantly higher than the average Medicare reimbursement rate and standard market rate for this diagnostic service."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "CPT code 96372 (therapeutic injection administration) is billed without any accompanying J-code or HCPCS code representing the actual medication or drug that was administered."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "The administration fee of $160.65 for a single injection is excessive compared to typical commercial and government reimbursement benchmarks."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96372"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96372"
+     ]
+    ]
+   ],
+   "cost": 0.007686,
+   "seconds": 28.791900157928467,
+   "tokens_in": 444,
+   "tokens_out": 780
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0058575,
+   "tokens_in": 1739,
+   "tokens_out": 361,
+   "seconds": 72.93879413604736
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0058575,
+   "tokens_in": 1739,
+   "tokens_out": 361,
+   "seconds": 72.93882131576538,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

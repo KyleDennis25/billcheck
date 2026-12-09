@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "96365"
+    ],
+    "explanation": "The charge of $1,574.25 for a single hour of IV infusion (CPT 96365) is excessively high and far above the standard market rate."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Two units of Basic Metabolic Panel (CPT 80048) were billed. Typically, only one BMP is performed and billed per day unless specific clinical exceptions apply."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.006804,
+   "seconds": 5.757163047790527,
+   "tokens_in": 516,
+   "tokens_out": 670
+  },
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.0066914999999999995,
+   "tokens_in": 2157,
+   "tokens_out": 384,
+   "seconds": 5.8303070068359375
+  },
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.0105315,
+   "tokens_in": 3031,
+   "tokens_out": 665,
+   "seconds": 10.20350193977356,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

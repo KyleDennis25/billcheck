@@ -1,0 +1,187 @@
+{
+ "bill_id": "combo-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "51701"
+    ],
+    "explanation": "CPT code 51701 for bladder catheter insertion is listed twice on separate lines, which represents a duplicate billing error for the same procedure."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "CPT code 74177 for CT scan of the abdomen and pelvis is billed with 3 units, which is excessive and likely a billing entry error since this scan is typically performed only once per session."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "units-L6",
+  "price-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "cost": 0.0060615,
+   "seconds": 5.014271974563599,
+   "tokens_in": 477,
+   "tokens_out": 594
+  },
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ]
+   ],
+   "cost": 0.014112000000000001,
+   "tokens_in": 2358,
+   "tokens_out": 1175,
+   "seconds": 10.551103830337524
+  },
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ]
+   ],
+   "cost": 0.0174915,
+   "tokens_in": 3507,
+   "tokens_out": 1359,
+   "seconds": 19.249753713607788,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

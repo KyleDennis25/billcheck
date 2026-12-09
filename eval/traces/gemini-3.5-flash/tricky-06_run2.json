@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "36410",
+     "36415"
+    ],
+    "explanation": "Multiple blood draws (venipunctures) are billed for the same visit. Typically, only one venipuncture code (usually 36415 for routine draw) should be billed per patient encounter."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "The charge of $501.99 for a Basic Metabolic Panel (80048) is excessively high compared to average hospital chargemaster rates and standard insurance/Medicare reimbursement rates for this routine laboratory test."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-06",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "36410",
+      "36415"
+     ]
+    ],
+    [
+     "price",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.0050295,
+   "seconds": 4.841502904891968,
+   "tokens_in": 437,
+   "tokens_out": 486
+  },
+  {
+   "bill_id": "tricky-06",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0059955,
+   "tokens_in": 1861,
+   "tokens_out": 356,
+   "seconds": 12.997023105621338
+  },
+  {
+   "bill_id": "tricky-06",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0059955,
+   "tokens_in": 1861,
+   "tokens_out": 356,
+   "seconds": 12.997053146362305,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

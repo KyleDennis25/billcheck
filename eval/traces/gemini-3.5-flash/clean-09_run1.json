@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-09",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "CPT 76705 for a limited abdominal ultrasound has been billed with 2 units. This procedure should typically only be billed as a single unit per session or encounter, as a limited ultrasound covers all necessary structures evaluated in that session."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.00819,
+   "seconds": 11.281477928161621,
+   "tokens_in": 474,
+   "tokens_out": 831
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.008357999999999999,
+   "tokens_in": 1954,
+   "tokens_out": 603,
+   "seconds": 59.23693490028381
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.008357999999999999,
+   "tokens_in": 1954,
+   "tokens_out": 603,
+   "seconds": 59.23698902130127,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

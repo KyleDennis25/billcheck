@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-01",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CPT 74176 (CT abdomen and pelvis, no contrast) was billed twice on the same service date (Line 6 and Line 7), which represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "CPT 80048 (Basic metabolic panel) was billed with a quantity of 2, but this lab test is typically only billed once per day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.003141,
+   "seconds": 4.3864052295684814,
+   "tokens_in": 504,
+   "tokens_out": 265
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.007542,
+   "tokens_in": 2214,
+   "tokens_out": 469,
+   "seconds": 8.047212600708008
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.010918500000000001,
+   "tokens_in": 3073,
+   "tokens_out": 701,
+   "seconds": 19.811047554016113,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

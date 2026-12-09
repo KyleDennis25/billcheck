@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-02",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "93005"
+    ],
+    "explanation": "CPT 93005 (ECG tracing) is billed twice on the same day, which represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "CPT 70470 (CT head, with and without contrast) is billed with 2 units, which is highly unusual for a single emergency room visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ],
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0054615,
+   "seconds": 4.01207709312439,
+   "tokens_in": 491,
+   "tokens_out": 525
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.007764,
+   "tokens_in": 1996,
+   "tokens_out": 530,
+   "seconds": 5.9760658740997314
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.0117195,
+   "tokens_in": 2743,
+   "tokens_out": 845,
+   "seconds": 9.319916725158691,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

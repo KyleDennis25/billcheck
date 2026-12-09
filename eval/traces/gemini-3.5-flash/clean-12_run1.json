@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-12",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "99283",
+     "96372"
+    ],
+    "explanation": "The therapeutic injection administration (96372) is bundled into the emergency department visit (99283) because there is no modifier 25 on the E/M code to indicate it was a separate, identifiable service."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "The injection administration (96372) is billed without any corresponding HCPCS J-code representing the actual medication or substance that was administered."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "96372",
+      "99283"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96372"
+     ]
+    ]
+   ],
+   "cost": 0.006848999999999999,
+   "seconds": 7.141941785812378,
+   "tokens_in": 444,
+   "tokens_out": 687
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.00723,
+   "tokens_in": 1814,
+   "tokens_out": 501,
+   "seconds": 45.92764759063721
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.00723,
+   "tokens_in": 1814,
+   "tokens_out": 501,
+   "seconds": 45.927711725234985,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

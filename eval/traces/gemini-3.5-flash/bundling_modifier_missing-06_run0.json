@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-06",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "73560",
+     "73562"
+    ],
+    "explanation": "CPT codes 73560 (Knee x-ray, 1-2 views) and 73562 (Knee x-ray, 3 views) should not be billed together for the same knee. If 4 or more total views were performed, CPT 73564 should be used instead of billing these codes separately."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.006846,
+   "seconds": 6.356256008148193,
+   "tokens_in": 526,
+   "tokens_out": 673
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.0078045,
+   "tokens_in": 2323,
+   "tokens_out": 480,
+   "seconds": 5.4295055866241455
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.011277,
+   "tokens_in": 3264,
+   "tokens_out": 709,
+   "seconds": 8.804084539413452,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

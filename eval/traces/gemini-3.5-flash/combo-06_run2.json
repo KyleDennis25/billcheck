@@ -1,0 +1,191 @@
+{
+ "bill_id": "combo-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 (routine venipuncture) is billed twice. Only one blood draw charge should be billed per session or day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "83735"
+    ],
+    "explanation": "CPT code 83735 (magnesium test) is billed with 5 units, which is highly unusual and likely a billing error for a single emergency department encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "bundling-L6-L7",
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [
+  {
+   "flag": "bundling-L6-L7",
+   "was_a_real_error": true,
+   "reason": "An injection (96372) is not routinely bundled into a bladder catheterization (51701) under Medicare NCCI edits; the catheter insertion is not the primary procedure that inherently includes therapeutic injections."
+  }
+ ],
+ "records": [
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.0057209999999999995,
+   "seconds": 5.77995491027832,
+   "tokens_in": 478,
+   "tokens_out": 556
+  },
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.014059499999999999,
+   "tokens_in": 2479,
+   "tokens_out": 1149,
+   "seconds": 13.498004913330078
+  },
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.017859,
+   "tokens_in": 3710,
+   "tokens_out": 1366,
+   "seconds": 16.015017986297607,
+   "critic_rejected_true": 1,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "bill_id": "combo-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "93306"
+    ],
+    "explanation": "The charge of $3,976.29 for a complete echocardiogram (CPT 93306) is excessively high compared to national averages."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "Two units of CPT 74177 (CT abdomen and pelvis with contrast) were billed, which is typically a single combined procedure and should only be billed as 1 unit."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80053"
+    ],
+    "explanation": "Comprehensive metabolic panel (CPT 80053) was billed with a quantity of 2. This test is typically only performed once per day."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71250",
+     "71260"
+    ],
+    "explanation": "CT chest without contrast (71250) and with contrast (71260) were billed separately. When both are performed during the same session, they should be bundled and billed under the single combined CPT code 71270."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L8-L9",
+  "units-L7",
+  "price-L2"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "80053"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ],
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80053"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0092145,
+   "seconds": 5.095163106918335,
+   "tokens_in": 557,
+   "tokens_out": 931
+  },
+  {
+   "bill_id": "combo-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "80053"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ],
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80053"
+     ]
+    ],
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ]
+   ],
+   "cost": 0.0113055,
+   "tokens_in": 2743,
+   "tokens_out": 799,
+   "seconds": 7.389533042907715
+  },
+  {
+   "bill_id": "combo-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "80053"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ],
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80053"
+     ]
+    ],
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ]
+   ],
+   "cost": 0.0151815,
+   "tokens_in": 4097,
+   "tokens_out": 1004,
+   "seconds": 8.809029340744019,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-09",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 for routine venipuncture/blood draw should only be billed with a quantity of 1 per encounter, regardless of how many tubes or times blood was drawn during that visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0040845,
+   "seconds": 4.676571846008301,
+   "tokens_in": 539,
+   "tokens_out": 364
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007968,
+   "tokens_in": 2228,
+   "tokens_out": 514,
+   "seconds": 12.495853900909424
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007968,
+   "tokens_in": 2228,
+   "tokens_out": 514,
+   "seconds": 12.49589490890503,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

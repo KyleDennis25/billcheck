@@ -1,0 +1,88 @@
+{
+ "bill_id": "clean-14",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "CT abdomen and pelvis with contrast was billed for 2 units. This procedure is typically performed and billed once per clinical encounter."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Chest x-ray (2 views) was billed for 2 units. A single encounter usually only requires one chest x-ray series unless a change in patient status is being monitored."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-14",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.004788000000000001,
+   "seconds": 4.01290488243103,
+   "tokens_in": 540,
+   "tokens_out": 442
+  },
+  {
+   "bill_id": "clean-14",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007089000000000001,
+   "tokens_in": 2044,
+   "tokens_out": 447,
+   "seconds": 6.654412031173706
+  },
+  {
+   "bill_id": "clean-14",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007089000000000001,
+   "tokens_in": 2044,
+   "tokens_out": 447,
+   "seconds": 6.654447317123413,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

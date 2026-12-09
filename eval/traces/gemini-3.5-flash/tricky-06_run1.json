@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "36410",
+     "36415"
+    ],
+    "explanation": "Both CPT 36410 (physician/nurse blood draw) and 36415 (routine blood draw) are billed for venipuncture. These represent the same basic service and should not be billed together."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "The charge of $501.99 for a basic metabolic panel (CPT 80048) is excessively high and far above the standard national average rate."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-06",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "36410",
+      "36415"
+     ]
+    ],
+    [
+     "price",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.0060645000000000004,
+   "seconds": 5.816970109939575,
+   "tokens_in": 437,
+   "tokens_out": 601
+  },
+  {
+   "bill_id": "tricky-06",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006006,
+   "tokens_in": 1862,
+   "tokens_out": 357,
+   "seconds": 5.592512607574463
+  },
+  {
+   "bill_id": "tricky-06",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006006,
+   "tokens_in": 1862,
+   "tokens_out": 357,
+   "seconds": 5.5925445556640625,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

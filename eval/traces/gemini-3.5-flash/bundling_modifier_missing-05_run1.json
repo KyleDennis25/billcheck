@@ -1,0 +1,130 @@
+{
+ "bill_id": "bundling_modifier_missing-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "Billing for two units of CT chest with contrast (71260) on the same day is typically a units error; a single scan is standard unless distinct clinical justifications and modifiers are present."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "12001"
+    ],
+    "explanation": "The charge of $484.53 for a simple wound repair of the body/extremities (12001) is disproportionately high, especially when compared to the more complex facial wound repair (12011) billed at $354.99."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "12001"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12001"
+     ]
+    ]
+   ],
+   "cost": 0.0069975,
+   "seconds": 6.012698173522949,
+   "tokens_in": 573,
+   "tokens_out": 682
+  },
+  {
+   "bill_id": "bundling_modifier_missing-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "12001"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12001",
+      "12011"
+     ]
+    ]
+   ],
+   "cost": 0.007467,
+   "tokens_in": 2296,
+   "tokens_out": 447,
+   "seconds": 7.5100579261779785
+  },
+  {
+   "bill_id": "bundling_modifier_missing-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "12001"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12001",
+      "12011"
+     ]
+    ]
+   ],
+   "cost": 0.009555,
+   "tokens_in": 3190,
+   "tokens_out": 530,
+   "seconds": 10.698505878448486,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

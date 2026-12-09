@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Four units of CPT 73560 (Knee x-ray, 1-2 views) were billed, which is highly unusual and likely an over-billing of units for a standard knee x-ray on a single encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.0046725000000000004,
+   "seconds": 5.595085144042969,
+   "tokens_in": 457,
+   "tokens_out": 443
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.009672,
+   "tokens_in": 1786,
+   "tokens_out": 777,
+   "seconds": 7.268970966339111
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.009672,
+   "tokens_in": 1786,
+   "tokens_out": 777,
+   "seconds": 7.26899790763855,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

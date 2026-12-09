@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Billing 2 units of a two-view chest x-ray (71046) on the same date of service is unusual and typically represents an overbilling of units, as a single procedure covers the standard two-view exam."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.004305,
+   "seconds": 11.141334056854248,
+   "tokens_in": 374,
+   "tokens_out": 416
+  },
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.004959,
+   "tokens_in": 1608,
+   "tokens_out": 283,
+   "seconds": 5.838430881500244
+  },
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.004959,
+   "tokens_in": 1608,
+   "tokens_out": 283,
+   "seconds": 5.838458776473999,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

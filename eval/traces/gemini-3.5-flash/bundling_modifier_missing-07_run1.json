@@ -1,0 +1,134 @@
+{
+ "bill_id": "bundling_modifier_missing-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71045",
+     "71046"
+    ],
+    "explanation": "Billing both 71045 (chest x-ray, 1 view) and 71046 (chest x-ray, 2 views) on the same day is generally considered unbundling; the 2-view code should encompass the imaging needed, or they should not be billed together without a modifier."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "71045",
+     "71046"
+    ],
+    "explanation": "The price charged for a single-view chest x-ray (71045, $208.65) is higher than the price charged for a two-view chest x-ray (71046, $181.58), which is an unusual pricing structure."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ],
+    [
+     "price",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.0065415000000000004,
+   "seconds": 3.6067779064178467,
+   "tokens_in": 479,
+   "tokens_out": 647
+  },
+  {
+   "bill_id": "bundling_modifier_missing-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.007968,
+   "tokens_in": 2312,
+   "tokens_out": 500,
+   "seconds": 5.4379050731658936
+  },
+  {
+   "bill_id": "bundling_modifier_missing-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.0101685,
+   "tokens_in": 3275,
+   "tokens_out": 584,
+   "seconds": 6.840256929397583,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

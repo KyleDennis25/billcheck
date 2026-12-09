@@ -1,0 +1,127 @@
+{
+ "bill_id": "price-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "CPT code 73030 represents a complete shoulder x-ray with a minimum of 2 views for one shoulder. Billing 2 units of this code is typically an error unless bilateral procedures were performed, which should be billed with appropriate modifiers (like -50) rather than a simple quantity increase."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71045",
+     "71260"
+    ],
+    "explanation": "A single-view chest x-ray (71045) is frequently bundled into or considered redundant when a high-resolution CT scan of the chest (71260) is performed on the same day, unless distinct medical necessity for both at different times is documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71045",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0092145,
+   "seconds": 7.593028783798218,
+   "tokens_in": 473,
+   "tokens_out": 945
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.011671500000000001,
+   "tokens_in": 2099,
+   "tokens_out": 947,
+   "seconds": 12.241004943847656
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0157125,
+   "tokens_in": 2933,
+   "tokens_out": 1257,
+   "seconds": 15.56351089477539,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

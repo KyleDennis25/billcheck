@@ -1,0 +1,103 @@
+{
+ "bill_id": "tricky-11",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Basic metabolic panel (80048) is typically only billed once per encounter; billing two units is likely a billing error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray, single view (71045) was billed with two units instead of combining them or billing as a multi-view chest x-ray."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176",
+     "74176-76"
+    ],
+    "explanation": "CT scan of abdomen and pelvis (74176) is billed twice, with the second line using modifier -76. This is frequently a duplicate charge unless there was a documented medical necessity to repeat the entire scan."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "74176",
+      "74176-76"
+     ]
+    ]
+   ],
+   "cost": 0.004509000000000001,
+   "seconds": 5.052505016326904,
+   "tokens_in": 468,
+   "tokens_out": 423
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.015855,
+   "tokens_in": 2086,
+   "tokens_out": 1414,
+   "seconds": 9.074415922164917
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.015855,
+   "tokens_in": 2086,
+   "tokens_out": 1414,
+   "seconds": 9.074466943740845,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

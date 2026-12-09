@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Five units of complete blood count (CBC) were billed, which is highly unusual and likely a units error for a single day of service."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "Two units of CT chest without contrast were billed, which is typically only performed and billed once per patient encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0051855,
+   "seconds": 3.415755033493042,
+   "tokens_in": 415,
+   "tokens_out": 507
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.009138,
+   "tokens_in": 1940,
+   "tokens_out": 692,
+   "seconds": 7.731352090835571
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.011955,
+   "tokens_in": 2708,
+   "tokens_out": 877,
+   "seconds": 10.366331815719604,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

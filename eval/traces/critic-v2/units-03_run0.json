@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Six units of a single-view chest X-ray (71045) on a single day is highly unusual and likely a clerical or unit error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Two units of a 3-view knee X-ray (73562) were billed without appropriate bilateral modifiers to justify imaging both knees."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.0061905,
+   "seconds": 7.068301200866699,
+   "tokens_in": 533,
+   "tokens_out": 599
+  },
+  {
+   "bill_id": "units-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.006906,
+   "tokens_in": 2138,
+   "tokens_out": 411,
+   "seconds": 6.972548246383667
+  },
+  {
+   "bill_id": "units-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.00981,
+   "tokens_in": 3000,
+   "tokens_out": 590,
+   "seconds": 9.727243185043335,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

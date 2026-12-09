@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "Two units of CT chest with contrast (71260) were billed. Typically, only one unit of this imaging study is performed and billed per session, representing a potential overbilling of units or duplicate charge."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0040215,
+   "seconds": 3.377044916152954,
+   "tokens_in": 383,
+   "tokens_out": 383
+  },
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0058815000000000004,
+   "tokens_in": 1605,
+   "tokens_out": 386,
+   "seconds": 45.709452867507935
+  },
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0058815000000000004,
+   "tokens_in": 1605,
+   "tokens_out": 386,
+   "seconds": 45.70948791503906,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

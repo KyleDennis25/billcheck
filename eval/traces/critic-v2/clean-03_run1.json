@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-03",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CPT code 74176 for CT scan of the abdomen and pelvis should not be billed with a quantity of 2, as a patient only has one abdomen and pelvis region scanned during a single session. The Medically Unlikely Edit (MUE) limit for this code is 1."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.005034,
+   "seconds": 4.14036226272583,
+   "tokens_in": 470,
+   "tokens_out": 481
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.010989,
+   "tokens_in": 1944,
+   "tokens_out": 897,
+   "seconds": 75.56935667991638
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.010989,
+   "tokens_in": 1944,
+   "tokens_out": 897,
+   "seconds": 75.56939172744751,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

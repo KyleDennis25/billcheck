@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "96365"
+    ],
+    "explanation": "The charge of $1,574.25 for a single hour of IV infusion (CPT 96365) is significantly higher than the standard market rate, which typically ranges from $150 to $300."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "The basic metabolic panel (CPT 80048) is billed with a quantity of 2. This test is typically performed only once per day, and billing multiple units is generally incorrect unless specifically ordered as separate clinical events."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.005355,
+   "seconds": 6.137021064758301,
+   "tokens_in": 516,
+   "tokens_out": 509
+  },
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.0066825,
+   "tokens_in": 2157,
+   "tokens_out": 383,
+   "seconds": 7.994774103164673
+  },
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.008661,
+   "tokens_in": 3092,
+   "tokens_out": 447,
+   "seconds": 12.05997896194458,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

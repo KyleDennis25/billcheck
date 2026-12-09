@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "Billing two units of CT chest without contrast (71250) on the same day is highly unusual for an ER visit and likely represents a duplicate billing or unit error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Billing five units of Complete Blood Count (85025) on a single day of service is highly excessive and likely a data entry error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.0048705,
+   "seconds": 14.932140111923218,
+   "tokens_in": 415,
+   "tokens_out": 472
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.011079,
+   "tokens_in": 1932,
+   "tokens_out": 909,
+   "seconds": 22.289077043533325
+  },
+  {
+   "bill_id": "units-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.014842500000000002,
+   "tokens_in": 2761,
+   "tokens_out": 1189,
+   "seconds": 32.52957010269165,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

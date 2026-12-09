@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 (routine venipuncture) is typically billed with a maximum of 1 unit per encounter, regardless of how many blood tubes are drawn or how many separate blood draws are performed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0034335,
+   "seconds": 6.343456029891968,
+   "tokens_in": 387,
+   "tokens_out": 317
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.005152500000000001,
+   "tokens_in": 1689,
+   "tokens_out": 291,
+   "seconds": 10.838632106781006
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.005152500000000001,
+   "tokens_in": 1689,
+   "tokens_out": 291,
+   "seconds": 10.83870005607605,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

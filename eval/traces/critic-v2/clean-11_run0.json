@@ -1,0 +1,81 @@
+{
+ "bill_id": "clean-11",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "99282",
+     "76700",
+     "72125",
+     "71046"
+    ],
+    "explanation": "The bill shows $0.00 in insurance adjustments, indicating that health insurance has not yet been processed or applied to any of the line items."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "71046",
+      "72125",
+      "76700",
+      "99282"
+     ]
+    ]
+   ],
+   "cost": 0.007191,
+   "seconds": 7.272842884063721,
+   "tokens_in": 414,
+   "tokens_out": 730
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.011823,
+   "tokens_in": 1714,
+   "tokens_out": 1028,
+   "seconds": 10.442628860473633
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.011823,
+   "tokens_in": 1714,
+   "tokens_out": 1028,
+   "seconds": 10.442668914794922,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

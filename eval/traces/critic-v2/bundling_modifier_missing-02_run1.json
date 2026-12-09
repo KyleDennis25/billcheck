@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_modifier_missing-02",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound, complete (76700) and abdominal ultrasound, limited (76705) should not be billed together on the same day as the limited study is bundled into the complete study."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "The charge of $409.46 for 96360 (IV hydration, first hour) is excessively high and significantly exceeds typical market rates for this service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.005538,
+   "seconds": 4.412327766418457,
+   "tokens_in": 530,
+   "tokens_out": 527
+  },
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.007887,
+   "tokens_in": 2318,
+   "tokens_out": 490,
+   "seconds": 5.774862051010132
+  },
+  {
+   "bill_id": "bundling_modifier_missing-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.010141500000000001,
+   "tokens_in": 3305,
+   "tokens_out": 576,
+   "seconds": 6.899937152862549,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

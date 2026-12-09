@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_never-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Complete blood count (85025) was billed for 2 units, but typically only one CBC is ordered or allowed per emergency department encounter."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "70450",
+     "70470"
+    ],
+    "explanation": "CT head without contrast (70450) is bundled into CT head with and without contrast (70470). Coding guidelines state that the 'with and without contrast' code (70470) includes the 'without contrast' portion (70450), so they should not be billed together."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0069195,
+   "seconds": 4.729695081710815,
+   "tokens_in": 485,
+   "tokens_out": 688
+  },
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0075855,
+   "tokens_in": 2027,
+   "tokens_out": 505,
+   "seconds": 6.879652500152588
+  },
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.011838,
+   "tokens_in": 2894,
+   "tokens_out": 833,
+   "seconds": 10.105948448181152,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

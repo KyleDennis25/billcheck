@@ -1,0 +1,207 @@
+{
+ "bill_id": "combo-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "70450"
+    ],
+    "explanation": "CT head without contrast (70450) was billed twice on the same day without any modifier to indicate a separate, medically necessary repeat scan."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "84484"
+    ],
+    "explanation": "Six units of Troponin testing (84484) were billed, which is an unusually high number of repetitions for a single emergency department visit."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "36410",
+     "99285"
+    ],
+    "explanation": "Blood draw by a skilled professional (36410) is a routine part of emergency care and is typically bundled into the evaluation and management charge for the ER visit (99285)."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L2-L3",
+  "bundling-L6-L7",
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "36410",
+      "99285"
+     ]
+    ]
+   ],
+   "cost": 0.006558,
+   "seconds": 5.571058034896851,
+   "tokens_in": 574,
+   "tokens_out": 633
+  },
+  {
+   "bill_id": "combo-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ]
+   ],
+   "cost": 0.007716,
+   "tokens_in": 2558,
+   "tokens_out": 431,
+   "seconds": 18.810407876968384
+  },
+  {
+   "bill_id": "combo-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12011",
+      "36410"
+     ]
+    ],
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ]
+   ],
+   "cost": 0.01107,
+   "tokens_in": 3846,
+   "tokens_out": 589,
+   "seconds": 28.529541969299316,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

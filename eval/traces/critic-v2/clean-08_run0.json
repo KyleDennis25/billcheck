@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "CPT code 73562 (Knee x-ray, 3 views) has a Medically Unlikely Edit (MUE) limit of 1 unit per day. Billing 2 units is inappropriate; if both knees were imaged, it should be billed as a single unit with modifier 50 or on separate lines with appropriate anatomical modifiers."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "71046",
+     "71250"
+    ],
+    "explanation": "Billing both a chest x-ray (71046) and a chest CT scan (71250) on the same day is often redundant. Unless there is a documented clinical reason for sequential imaging, the chest x-ray is typically considered unnecessary when a more advanced CT scan of the same area is performed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "other",
+     [
+      "71046",
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0097575,
+   "seconds": 6.641174077987671,
+   "tokens_in": 397,
+   "tokens_out": 1018
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.005775,
+   "tokens_in": 1720,
+   "tokens_out": 355,
+   "seconds": 8.426224946975708
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.005775,
+   "tokens_in": 1720,
+   "tokens_out": 355,
+   "seconds": 8.426269054412842,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-01",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT 36410 represents venipuncture requiring the skill of a physician or advanced practitioner. Standard blood draws performed by nursing staff should be billed under CPT 36415, which is significantly less expensive."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.0058845,
+   "seconds": 5.537815093994141,
+   "tokens_in": 407,
+   "tokens_out": 586
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0102645,
+   "tokens_in": 1821,
+   "tokens_out": 837,
+   "seconds": 13.776381015777588
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0102645,
+   "tokens_in": 1821,
+   "tokens_out": 837,
+   "seconds": 13.77643084526062,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

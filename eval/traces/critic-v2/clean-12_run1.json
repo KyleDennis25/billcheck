@@ -1,0 +1,77 @@
+{
+ "bill_id": "clean-12",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "99283",
+     "96372"
+    ],
+    "explanation": "Therapeutic injection (CPT 96372) is bundled into the emergency department evaluation and management service (CPT 99283) under NCCI guidelines unless a significant, separately identifiable service is documented and modifier 25 is appended to the E/M code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "96372",
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.006435000000000001,
+   "seconds": 12.329720973968506,
+   "tokens_in": 444,
+   "tokens_out": 641
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006517500000000001,
+   "tokens_in": 1747,
+   "tokens_out": 433,
+   "seconds": 6.996537685394287
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006517500000000001,
+   "tokens_in": 1747,
+   "tokens_out": 433,
+   "seconds": 6.9965808391571045,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

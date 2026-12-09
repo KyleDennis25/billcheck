@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "93005"
+    ],
+    "explanation": "ECG tracing (CPT 93005) is listed twice on the same day, which is a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "CT head with and without contrast (CPT 70470) was billed with a quantity of 2, which is typically only performed once per visit unless clinically justified with modifiers."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ],
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.006055500000000001,
+   "seconds": 5.579217910766602,
+   "tokens_in": 491,
+   "tokens_out": 591
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.007675500000000001,
+   "tokens_in": 1997,
+   "tokens_out": 520,
+   "seconds": 8.301276206970215
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.009544500000000001,
+   "tokens_in": 2805,
+   "tokens_out": 593,
+   "seconds": 9.726309299468994,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

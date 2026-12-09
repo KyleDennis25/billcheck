@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-09",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT 36415 (routine venipuncture) is billed twice. This code represents a single blood collection session and should generally only be billed with a single unit per encounter, regardless of how many tubes of blood or separate draws were required."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.008566500000000001,
+   "seconds": 5.239259958267212,
+   "tokens_in": 539,
+   "tokens_out": 862
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0099345,
+   "tokens_in": 2219,
+   "tokens_out": 734,
+   "seconds": 12.05580997467041
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0099345,
+   "tokens_in": 2219,
+   "tokens_out": 734,
+   "seconds": 12.055853605270386,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

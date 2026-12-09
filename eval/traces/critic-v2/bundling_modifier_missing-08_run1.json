@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71045"
+    ],
+    "explanation": "Chest x-ray 1 view (71045) should not be billed alongside chest x-ray 2 views (71046) on the same day. If three views were performed, CPT 71047 should be used instead of billing these separately."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.005919000000000001,
+   "seconds": 12.186058044433594,
+   "tokens_in": 538,
+   "tokens_out": 568
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.0072675000000000005,
+   "tokens_in": 2181,
+   "tokens_out": 444,
+   "seconds": 8.602097034454346
+  },
+  {
+   "bill_id": "bundling_modifier_missing-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71046",
+      "71045"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71045",
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.009376500000000001,
+   "tokens_in": 3077,
+   "tokens_out": 529,
+   "seconds": 10.341531038284302,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

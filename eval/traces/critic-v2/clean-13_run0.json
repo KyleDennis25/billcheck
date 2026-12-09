@@ -1,0 +1,88 @@
+{
+ "bill_id": "clean-13",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional IV push and cannot be billed without an initial/primary injection service code (such as CPT 96374) billed on the same day."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "The charge of $483.54 for one hour of IV hydration (CPT 96360) is significantly higher than the national average Medicare and commercial reimbursement rates, which typically range between $100 and $200."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.005695500000000001,
+   "seconds": 5.469908952713013,
+   "tokens_in": 479,
+   "tokens_out": 553
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006108000000000001,
+   "tokens_in": 1882,
+   "tokens_out": 365,
+   "seconds": 7.264575958251953
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006108000000000001,
+   "tokens_in": 1882,
+   "tokens_out": 365,
+   "seconds": 7.264607906341553,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

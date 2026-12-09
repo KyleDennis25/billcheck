@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "CPT code 81001 (Urinalysis with microscopy) was billed twice on the same day. This appears to be a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "CPT code 73030 (Shoulder x-ray, minimum of 2 views) has a quantity of 2. If x-rays were performed on both shoulders, it should be billed with appropriate modifiers (such as -50, -RT, -LT) or as a single unit depending on payor guidelines, rather than simply doubling the units of a unilateral code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.005781,
+   "seconds": 3.964146852493286,
+   "tokens_in": 482,
+   "tokens_out": 562
+  },
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.007894499999999999,
+   "tokens_in": 2029,
+   "tokens_out": 539,
+   "seconds": 6.287492275238037
+  },
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.012473999999999999,
+   "tokens_in": 2886,
+   "tokens_out": 905,
+   "seconds": 13.512733459472656,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

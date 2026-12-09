@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-02",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "Vaccine administration code 90471 is billed without a corresponding CPT code for the actual vaccine/toxoid product itself."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "The charge of $131.79 for a single vaccine administration is significantly higher than the standard market rate and typical insurance reimbursement for this service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "90471"
+     ]
+    ],
+    [
+     "price",
+     [
+      "90471"
+     ]
+    ]
+   ],
+   "cost": 0.0053115,
+   "seconds": 4.4449567794799805,
+   "tokens_in": 421,
+   "tokens_out": 520
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0059175,
+   "tokens_in": 1797,
+   "tokens_out": 358,
+   "seconds": 5.4675891399383545
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0059175,
+   "tokens_in": 1797,
+   "tokens_out": 358,
+   "seconds": 5.467632293701172,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "CPT code 96360 represents the first hour of intravenous hydration and should only be billed for 1 unit. Additional hours must be reported using the add-on code 96361."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.0042375,
+   "seconds": 3.667952060699463,
+   "tokens_in": 437,
+   "tokens_out": 398
+  },
+  {
+   "bill_id": "units-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.006405,
+   "tokens_in": 1984,
+   "tokens_out": 381,
+   "seconds": 13.435764789581299
+  },
+  {
+   "bill_id": "units-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.0095475,
+   "tokens_in": 2825,
+   "tokens_out": 590,
+   "seconds": 15.777877807617188,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

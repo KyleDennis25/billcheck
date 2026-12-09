@@ -1,0 +1,127 @@
+{
+ "bill_id": "price-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "CPT code 73030 represents a shoulder x-ray with a minimum of 2 views. Billing 2 units for this code is an error, as the code itself covers the multiple views of a single shoulder. If both shoulders were imaged, it should be billed as 1 unit with a bilateral modifier."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "71260",
+     "71045"
+    ],
+    "explanation": "Billing for both a chest CT with contrast (71260) and a single-view chest X-ray (71045) on the same day is often redundant, as the CT scan provides a much more detailed evaluation of the same area."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "other",
+     [
+      "71045",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0102495,
+   "seconds": 17.289232969284058,
+   "tokens_in": 473,
+   "tokens_out": 1060
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.01182,
+   "tokens_in": 2102,
+   "tokens_out": 963,
+   "seconds": 9.70114779472351
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0137835,
+   "tokens_in": 2997,
+   "tokens_out": 1032,
+   "seconds": 18.407104969024658,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT code 36410 represents venipuncture necessitating the skill of a physician or qualified healthcare professional. Since the description indicates it was performed by a skilled nurse, the correct and less costly code 36415 (routine venipuncture) should have been billed instead."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "36410",
+     "99285"
+    ],
+    "explanation": "Venipuncture is considered an integral part of the emergency department evaluation and management service (99285) and should not be billed separately under NCCI edit guidelines."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "36410",
+      "99285"
+     ]
+    ]
+   ],
+   "cost": 0.0073514999999999995,
+   "seconds": 10.149382829666138,
+   "tokens_in": 407,
+   "tokens_out": 749
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.013122,
+   "tokens_in": 1836,
+   "tokens_out": 1152,
+   "seconds": 12.395097732543945
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.013122,
+   "tokens_in": 1836,
+   "tokens_out": 1152,
+   "seconds": 12.395135641098022,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_never-07",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "explanation": "Comprehensive metabolic panel (80053) includes all components of the Basic metabolic panel (80048). They should not be billed together for the same service date."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "CPT 73560 for knee x-ray (1-2 views) was billed with 2 units. If bilateral x-rays were performed, they should be billed with modifier 50 or on separate lines with appropriate modifiers rather than increasing the unit quantity of a single-view code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "check_units",
+  "check_bundling",
+  "find_duplicates",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.00696,
+   "seconds": 4.390233993530273,
+   "tokens_in": 500,
+   "tokens_out": 690
+  },
+  {
+   "bill_id": "bundling_never-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0071055,
+   "tokens_in": 2211,
+   "tokens_out": 421,
+   "seconds": 4.626279830932617
+  },
+  {
+   "bill_id": "bundling_never-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0092325,
+   "tokens_in": 3167,
+   "tokens_out": 498,
+   "seconds": 12.111485958099365,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

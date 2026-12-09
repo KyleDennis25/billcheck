@@ -1,0 +1,183 @@
+{
+ "bill_id": "combo-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "CT chest with contrast was billed for 2 units, which is highly unusual for a single visit and likely a data entry error."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound complete (76700) and limited (76705) should not be billed together as the limited scan is bundled into the complete scan. Additionally, the limited scan is priced higher than the complete scan."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "70470",
+     "70450"
+    ],
+    "explanation": "CT head without contrast (70450) is bundled into CT head without and with contrast (70470) and should not be billed separately."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L8-L9",
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0077729999999999995,
+   "seconds": 4.218590974807739,
+   "tokens_in": 556,
+   "tokens_out": 771
+  },
+  {
+   "bill_id": "combo-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.010794,
+   "tokens_in": 2576,
+   "tokens_out": 770,
+   "seconds": 29.984111070632935
+  },
+  {
+   "bill_id": "combo-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.014076,
+   "tokens_in": 3804,
+   "tokens_out": 930,
+   "seconds": 34.28570818901062,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

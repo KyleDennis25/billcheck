@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "The charge of $484.72 for a single shoulder x-ray is excessively high, particularly when compared to the chest CT scan which was billed at a much lower rate of $253.50."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "Two units of urinalysis with microscopy (CPT 81001) were billed, which is typically a single-unit service per patient encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "units",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.005892,
+   "seconds": 5.3258280754089355,
+   "tokens_in": 448,
+   "tokens_out": 580
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.006069,
+   "tokens_in": 1934,
+   "tokens_out": 352,
+   "seconds": 13.921798706054688
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.0099495,
+   "tokens_in": 2751,
+   "tokens_out": 647,
+   "seconds": 17.769760847091675,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

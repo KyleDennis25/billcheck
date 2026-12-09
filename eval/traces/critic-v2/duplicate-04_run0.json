@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "A basic metabolic panel (CPT 80048) is typically only billed once per encounter or day. Billing 2 units is likely an error."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "The blood draw service (CPT 36410) was billed twice on separate lines (Line 5 and Line 6) for the same date of service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.005499,
+   "seconds": 6.225332975387573,
+   "tokens_in": 468,
+   "tokens_out": 533
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.00825,
+   "tokens_in": 2092,
+   "tokens_out": 568,
+   "seconds": 8.539557218551636
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.010296,
+   "tokens_in": 2994,
+   "tokens_out": 645,
+   "seconds": 9.789959192276001,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,192 @@
+{
+ "bill_id": "combo-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 (Blood draw) is billed twice on the same service date, which appears to be a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "83735"
+    ],
+    "explanation": "CPT code 83735 (Magnesium test) is billed with 5 units, which is an excessive number of units for a standard emergency department visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "bundling-L6-L7",
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.005901,
+   "seconds": 4.582019090652466,
+   "tokens_in": 478,
+   "tokens_out": 576
+  },
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.009318,
+   "tokens_in": 2432,
+   "tokens_out": 630,
+   "seconds": 36.91009020805359
+  },
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.012507,
+   "tokens_in": 3724,
+   "tokens_out": 769,
+   "seconds": 38.39132523536682,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

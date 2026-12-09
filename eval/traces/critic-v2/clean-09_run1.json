@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-09",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "CPT code 76705 (limited abdominal ultrasound) is billed with a quantity of 2. Typically, only one limited abdominal ultrasound is billed per session. If multiple quadrants or organs were evaluated, a single complete abdominal ultrasound (76700) should be billed instead of multiple limited exams."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.007659,
+   "seconds": 5.238749980926514,
+   "tokens_in": 474,
+   "tokens_out": 772
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.008289,
+   "tokens_in": 1944,
+   "tokens_out": 597,
+   "seconds": 59.14267301559448
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.008289,
+   "tokens_in": 1944,
+   "tokens_out": 597,
+   "seconds": 59.14275527000427,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

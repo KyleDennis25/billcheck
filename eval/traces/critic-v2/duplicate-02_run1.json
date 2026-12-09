@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-02",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "93005"
+    ],
+    "explanation": "CPT code 93005 (ECG tracing) was billed twice on the same day, which appears to be a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "CPT code 70470 (CT head, with and without contrast) was billed with 2 units, which is highly unusual for a single day and likely a units error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ],
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0046065,
+   "seconds": 3.6553378105163574,
+   "tokens_in": 491,
+   "tokens_out": 430
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.00639,
+   "tokens_in": 2004,
+   "tokens_out": 376,
+   "seconds": 11.305320739746094
+  },
+  {
+   "bill_id": "duplicate-02",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "93005"
+     ]
+    ]
+   ],
+   "cost": 0.010248,
+   "tokens_in": 2812,
+   "tokens_out": 670,
+   "seconds": 15.762050867080688,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

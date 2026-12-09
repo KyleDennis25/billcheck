@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Billing 4 units of a unilateral knee x-ray (1-2 views) is highly unusual and likely a billing unit error, as a patient only has two knees, and multiple views of the same joint are typically bundled into higher-level CPT codes such as 73562 or 73564."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.0043755,
+   "seconds": 3.421555995941162,
+   "tokens_in": 457,
+   "tokens_out": 410
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.005712,
+   "tokens_in": 1792,
+   "tokens_out": 336,
+   "seconds": 5.5001091957092285
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.005712,
+   "tokens_in": 1792,
+   "tokens_out": 336,
+   "seconds": 5.50015115737915,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

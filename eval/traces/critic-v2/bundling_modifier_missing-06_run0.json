@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_modifier_missing-06",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "73562",
+     "73560"
+    ],
+    "explanation": "Billing both 73562 (Knee x-ray, 3 views) and 73560 (Knee x-ray, 1-2 views) for the same joint on the same day is incorrect. Only the code for the highest number of total views should be billed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.006657,
+   "seconds": 48.47454595565796,
+   "tokens_in": 526,
+   "tokens_out": 652
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.008026499999999999,
+   "tokens_in": 2339,
+   "tokens_out": 502,
+   "seconds": 7.871133327484131
+  },
+  {
+   "bill_id": "bundling_modifier_missing-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "73562",
+      "73560"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "73560",
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.0100965,
+   "tokens_in": 3341,
+   "tokens_out": 565,
+   "seconds": 15.770185470581055,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

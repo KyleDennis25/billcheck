@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "Code 74176 (CT abdomen and pelvis, no contrast) was billed twice on separate lines (Line 6 and Line 7). This represents a duplicate charge for a single imaging study."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Code 80048 (Basic metabolic panel) was billed with a quantity of 2. A basic metabolic panel is typically only run once per patient encounter or day, so billing multiple units is likely an error unless there is clear documentation of medical necessity for a repeat test."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.007181999999999999,
+   "seconds": 5.429009199142456,
+   "tokens_in": 504,
+   "tokens_out": 714
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.015543,
+   "tokens_in": 2202,
+   "tokens_out": 1360,
+   "seconds": 10.0351881980896
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.017616,
+   "tokens_in": 3122,
+   "tokens_out": 1437,
+   "seconds": 11.325807094573975,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

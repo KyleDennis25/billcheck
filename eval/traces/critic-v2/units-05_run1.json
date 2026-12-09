@@ -1,0 +1,138 @@
+{
+ "bill_id": "units-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "70450"
+    ],
+    "explanation": "A CT scan of the head without contrast (70450) is typically only performed once during an emergency department visit. Billing for two units is highly unusual and likely a billing error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Five units of a complete blood count (85025) is an excessive amount for a single routine emergency room visit, indicating a probable over-billing of units."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Billing two units of a unilateral knee x-ray (73560) is typically incorrect. If both knees were x-rayed, it should be billed with modifier -50 or distinct anatomical modifiers, rather than simply doubling the units."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "70450"
+     ]
+    ],
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.006867,
+   "seconds": 7.885432243347168,
+   "tokens_in": 438,
+   "tokens_out": 690
+  },
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.006606000000000001,
+   "tokens_in": 2022,
+   "tokens_out": 397,
+   "seconds": 16.38576316833496
+  },
+  {
+   "bill_id": "units-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ]
+   ],
+   "cost": 0.010338,
+   "tokens_in": 2890,
+   "tokens_out": 667,
+   "seconds": 21.86693835258484,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

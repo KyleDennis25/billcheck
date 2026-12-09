@@ -1,0 +1,119 @@
+{
+ "bill_id": "bundling_never-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "71250",
+     "71260"
+    ],
+    "explanation": "CT scan of the chest without contrast (71250) and with contrast (71260) were billed separately. These should be combined and billed under the single comprehensive CPT code 71270 (CT chest, without contrast, followed by contrast)."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.006950999999999999,
+   "seconds": 6.805596351623535,
+   "tokens_in": 416,
+   "tokens_out": 703
+  },
+  {
+   "bill_id": "bundling_never-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0129855,
+   "tokens_in": 1955,
+   "tokens_out": 1117,
+   "seconds": 9.619034767150879
+  },
+  {
+   "bill_id": "bundling_never-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "71260",
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "71250",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.017784,
+   "tokens_in": 2796,
+   "tokens_out": 1510,
+   "seconds": 16.512789726257324,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

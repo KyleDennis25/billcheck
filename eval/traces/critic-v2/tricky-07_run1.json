@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray (single view, CPT 71045) was billed with 2 units on 10/05/2026 and 2 units on 10/06/2026. A single-view chest x-ray is typically billed as a single unit per encounter."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray (3 views, CPT 73562) was billed with 2 units on 10/05/2026. If both knees were imaged, appropriate modifiers (RT/LT or 50) should be applied, otherwise 2 units of a unilateral knee x-ray is an overbilling of units."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-07",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.007815,
+   "seconds": 6.266232967376709,
+   "tokens_in": 566,
+   "tokens_out": 774
+  },
+  {
+   "bill_id": "tricky-07",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0073545,
+   "tokens_in": 2137,
+   "tokens_out": 461,
+   "seconds": 4.780624866485596
+  },
+  {
+   "bill_id": "tricky-07",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0073545,
+   "tokens_in": 2137,
+   "tokens_out": 461,
+   "seconds": 4.780666828155518,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

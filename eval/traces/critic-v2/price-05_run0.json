@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Billing 2 units of CPT 73560 (Knee x-ray, 1-2 views) is likely incorrect. If multiple views were taken on a single knee, a higher-level code such as 73562 or 73564 should be used instead. If both knees were imaged, it should be billed as a single unit with a bilateral modifier (modifier 50) rather than 2 units of the unilateral code."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "99283"
+    ],
+    "explanation": "The charge of $2,206.84 for a level 3 emergency department visit (CPT 99283) is significantly higher than the standard national average for this level of care."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.007879500000000001,
+   "seconds": 8.6195650100708,
+   "tokens_in": 423,
+   "tokens_out": 805
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.01134,
+   "tokens_in": 1932,
+   "tokens_out": 938,
+   "seconds": 8.42356562614441
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.016697999999999998,
+   "tokens_in": 2750,
+   "tokens_out": 1397,
+   "seconds": 14.260512828826904,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

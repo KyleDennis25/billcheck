@@ -1,0 +1,145 @@
+{
+ "bill_id": "bundling_never-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "explanation": "Comprehensive metabolic panel (80053) and Basic metabolic panel (80048) cannot be billed together on the same day. CMP includes all the tests in BMP, so billing both is unbundling."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "CPT 96360 represents the first hour of IV hydration and should only be billed as 1 unit. Additional hours should be billed under CPT 96361."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional sequential IV push and requires an appropriate primary administration code (such as 96374 or 96365) to be billed alongside it."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ],
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.008607,
+   "seconds": 6.565138339996338,
+   "tokens_in": 590,
+   "tokens_out": 858
+  },
+  {
+   "bill_id": "bundling_never-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0078375,
+   "tokens_in": 2399,
+   "tokens_out": 471,
+   "seconds": 4.977185010910034
+  },
+  {
+   "bill_id": "bundling_never-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0100935,
+   "tokens_in": 3423,
+   "tokens_out": 551,
+   "seconds": 13.402075052261353,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

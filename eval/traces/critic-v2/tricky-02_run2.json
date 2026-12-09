@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "Vaccine administration code 90471 is billed without the corresponding vaccine product (toxoid) code, which is required to identify what substance was administered."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "The charge of $131.79 for a single vaccine administration is significantly higher than the standard medical billing rates, which typically range from $20 to $50."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "90471"
+     ]
+    ],
+    [
+     "price",
+     [
+      "90471"
+     ]
+    ]
+   ],
+   "cost": 0.0076065,
+   "seconds": 6.401534080505371,
+   "tokens_in": 421,
+   "tokens_out": 775
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.010158,
+   "tokens_in": 1774,
+   "tokens_out": 833,
+   "seconds": 8.888583421707153
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.010158,
+   "tokens_in": 1774,
+   "tokens_out": 833,
+   "seconds": 8.888599395751953,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

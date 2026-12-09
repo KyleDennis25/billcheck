@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "A CT of the abdomen and pelvis (74177) is typically billed as a single study. Billing 2 units is highly unusual and likely a billing error unless two separate, distinct scans were performed and documented."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Billing 2 units of a single-view chest X-ray (71045) is incorrect. If multiple views were taken, it should be billed under the appropriate multi-view CPT code (such as 71046 for 2 views) rather than multiple units of a single-view code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.0065715,
+   "seconds": 15.058067083358765,
+   "tokens_in": 493,
+   "tokens_out": 648
+  },
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0060465,
+   "tokens_in": 2027,
+   "tokens_out": 334,
+   "seconds": 5.014890909194946
+  },
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.011484000000000001,
+   "tokens_in": 2880,
+   "tokens_out": 796,
+   "seconds": 8.907565832138062,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

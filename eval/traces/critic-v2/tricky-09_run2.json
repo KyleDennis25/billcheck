@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-09",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 for routine venipuncture is billed with 2 units. This service should only be billed once per patient encounter, regardless of how many tubes of blood are drawn."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0046425,
+   "seconds": 4.538516998291016,
+   "tokens_in": 539,
+   "tokens_out": 426
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.00996,
+   "tokens_in": 2218,
+   "tokens_out": 737,
+   "seconds": 6.194835662841797
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.00996,
+   "tokens_in": 2218,
+   "tokens_out": 737,
+   "seconds": 6.194862604141235,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

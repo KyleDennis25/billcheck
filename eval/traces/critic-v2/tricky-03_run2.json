@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-03",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT scan of abdomen and pelvis (74176) is a combined code and should typically only be billed for 1 unit per encounter."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray 3 views (73562) is billed with 2 units. If both knees were imaged, bilateral modifier 50 or LT/RT modifiers should be used instead of 2 units of the same code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.007839,
+   "seconds": 6.310336112976074,
+   "tokens_in": 438,
+   "tokens_out": 798
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006537,
+   "tokens_in": 1934,
+   "tokens_out": 404,
+   "seconds": 8.885402202606201
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006537,
+   "tokens_in": 1934,
+   "tokens_out": 404,
+   "seconds": 8.88544511795044,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

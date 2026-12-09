@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Basic metabolic panel (BMP) is billed with a quantity of 2. Typically, only one BMP is billed per day unless there is a specific clinical necessity for serial testing, which would require appropriate modifiers."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96365"
+    ],
+    "explanation": "The charge of $1,574.25 for a single hour of IV infusion (CPT 96365) is significantly higher than standard Medicare and commercial insurance reimbursement rates, which typically range between $150 and $300 for this service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.005463000000000001,
+   "seconds": 11.474297761917114,
+   "tokens_in": 516,
+   "tokens_out": 521
+  },
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.0066885,
+   "tokens_in": 2149,
+   "tokens_out": 385,
+   "seconds": 8.891890048980713
+  },
+  {
+   "bill_id": "price-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.008532,
+   "tokens_in": 3084,
+   "tokens_out": 434,
+   "seconds": 13.017153263092041,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

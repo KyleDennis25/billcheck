@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT code 96375 is an add-on code representing an additional IV push. It cannot be billed on its own without a primary hydration or infusion/injection service code, such as CPT 96374."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0041805,
+   "seconds": 26.55549907684326,
+   "tokens_in": 363,
+   "tokens_out": 404
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0048224999999999995,
+   "tokens_in": 1589,
+   "tokens_out": 271,
+   "seconds": 16.860478162765503
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0048224999999999995,
+   "tokens_in": 1589,
+   "tokens_out": 271,
+   "seconds": 16.860507249832153,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

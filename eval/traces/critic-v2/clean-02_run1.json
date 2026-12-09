@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-02",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "Routine venipuncture (CPT 36415) should typically only be billed once per patient encounter, regardless of the number of blood draws or tubes of blood collected."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0031274999999999996,
+   "seconds": 4.302516222000122,
+   "tokens_in": 387,
+   "tokens_out": 283
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0083625,
+   "tokens_in": 1693,
+   "tokens_out": 647,
+   "seconds": 10.378643989562988
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0083625,
+   "tokens_in": 1693,
+   "tokens_out": 647,
+   "seconds": 10.378690004348755,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

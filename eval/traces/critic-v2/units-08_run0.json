@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "A complete blood count (CBC) under CPT 85025 is typically only billed once per encounter. Billing for 2 units is likely a duplicate entry or unit error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "Billing 3 units of a CT chest with contrast (CPT 71260) on a single day is highly unusual and likely a clerical error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.005232,
+   "seconds": 4.502157926559448,
+   "tokens_in": 470,
+   "tokens_out": 503
+  },
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.006705,
+   "tokens_in": 2082,
+   "tokens_out": 398,
+   "seconds": 5.738232135772705
+  },
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.010518,
+   "tokens_in": 2968,
+   "tokens_out": 674,
+   "seconds": 9.718348026275635,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

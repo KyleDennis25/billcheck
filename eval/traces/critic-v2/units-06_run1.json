@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "72125"
+    ],
+    "explanation": "CT neck spine, no contrast (72125) was billed for 3 units, which is highly unlikely for a single emergency room encounter. Normally only 1 unit of a cervical spine CT is billed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.0036375,
+   "seconds": 12.852818012237549,
+   "tokens_in": 421,
+   "tokens_out": 334
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.012576,
+   "tokens_in": 1976,
+   "tokens_out": 1068,
+   "seconds": 9.105948686599731
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.017479500000000002,
+   "tokens_in": 2809,
+   "tokens_out": 1474,
+   "seconds": 14.127773761749268,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

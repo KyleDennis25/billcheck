@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_never-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "CPT code 96360 represents the first hour of IV hydration and must only be billed with a quantity of 1. Additional hours of hydration should be billed using the add-on code 96361."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "explanation": "CPT code 80048 (Basic Metabolic Panel) is bundled within CPT code 80053 (Comprehensive Metabolic Panel) because the comprehensive panel includes all the tests of the basic panel. They should not be billed together for the same encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0060435,
+   "seconds": 4.694033145904541,
+   "tokens_in": 525,
+   "tokens_out": 584
+  },
+  {
+   "bill_id": "bundling_never-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.008151,
+   "tokens_in": 2338,
+   "tokens_out": 516,
+   "seconds": 5.343180894851685
+  },
+  {
+   "bill_id": "bundling_never-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.010482000000000002,
+   "tokens_in": 3334,
+   "tokens_out": 609,
+   "seconds": 6.820292949676514,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

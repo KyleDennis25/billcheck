@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85610"
+    ],
+    "explanation": "Prothrombin time (85610) is typically billed as a single unit per date of service. Billing 2 units is likely an error unless serial testing was specifically ordered and justified."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "29125",
+     "73610"
+    ],
+    "explanation": "A short arm splint (29125) is billed alongside an ankle x-ray (73610). This mismatch suggests either the wrong splint code was billed (e.g., a short leg splint should have been billed) or there was an unrelated arm injury that was not x-rayed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-06",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85610"
+     ]
+    ],
+    [
+     "other",
+     [
+      "29125",
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.005154,
+   "seconds": 4.915092945098877,
+   "tokens_in": 388,
+   "tokens_out": 508
+  },
+  {
+   "bill_id": "clean-06",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006551999999999999,
+   "tokens_in": 1698,
+   "tokens_out": 445,
+   "seconds": 19.66536283493042
+  },
+  {
+   "bill_id": "clean-06",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006551999999999999,
+   "tokens_in": 1698,
+   "tokens_out": 445,
+   "seconds": 19.665411710739136,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

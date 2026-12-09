@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-07",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "The CT chest scan without contrast (CPT 71250) was billed twice on the same date of service."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray, 1 view (CPT 71045) was billed with 2 units. If multiple views were performed, a multi-view code like 71046 should have been used instead of multiple units of a single-view code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.006675,
+   "seconds": 5.623304843902588,
+   "tokens_in": 454,
+   "tokens_out": 666
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0121215,
+   "tokens_in": 2165,
+   "tokens_out": 986,
+   "seconds": 9.419659852981567
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.014192999999999999,
+   "tokens_in": 3090,
+   "tokens_out": 1062,
+   "seconds": 10.512225866317749,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "CPT 96360 represents the first hour of IV hydration. Only 1 unit of the initial hour can be billed per encounter. Additional hours must be billed using the add-on code 96361."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.0041475,
+   "seconds": 9.729102849960327,
+   "tokens_in": 437,
+   "tokens_out": 388
+  },
+  {
+   "bill_id": "units-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.0063465,
+   "tokens_in": 1981,
+   "tokens_out": 375,
+   "seconds": 7.782428741455078
+  },
+  {
+   "bill_id": "units-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.010533,
+   "tokens_in": 2822,
+   "tokens_out": 700,
+   "seconds": 11.16304087638855,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

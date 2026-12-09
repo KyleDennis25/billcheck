@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-16",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "An IV push administration (96374) was billed, but there is no corresponding HCPCS J-code billed for the medication that was administered."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.0065865,
+   "seconds": 8.32124638557434,
+   "tokens_in": 461,
+   "tokens_out": 655
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006252000000000001,
+   "tokens_in": 1888,
+   "tokens_out": 380,
+   "seconds": 18.405438899993896
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006252000000000001,
+   "tokens_in": 1888,
+   "tokens_out": 380,
+   "seconds": 18.40547823905945,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT code 36410 (Blood draw by skilled nurse) is billed twice on lines 5 and 6. Venipuncture should typically only be billed once per session."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "CPT code 80048 (Basic metabolic panel) is billed for 2 units. Typically, only one basic metabolic panel is performed and billed per day/encounter."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.005130000000000001,
+   "seconds": 6.729393243789673,
+   "tokens_in": 468,
+   "tokens_out": 492
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.012423,
+   "tokens_in": 2114,
+   "tokens_out": 1028,
+   "seconds": 9.575955867767334
+  },
+  {
+   "bill_id": "duplicate-04",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.014253,
+   "tokens_in": 3016,
+   "tokens_out": 1081,
+   "seconds": 10.80245065689087,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-04",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Billing 4 units of CPT code 73560 (knee x-ray, 1-2 views) on the same date of service is highly unusual and likely a unit error. Multiple views are typically represented by a different CPT code or a single unit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.0041865,
+   "seconds": 3.534341812133789,
+   "tokens_in": 457,
+   "tokens_out": 389
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.010053000000000001,
+   "tokens_in": 1782,
+   "tokens_out": 820,
+   "seconds": 8.46746277809143
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.010053000000000001,
+   "tokens_in": 1782,
+   "tokens_out": 820,
+   "seconds": 8.467489004135132,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "bill_id": "clean-12",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "The therapeutic injection code (96372) is billed without a corresponding HCPCS J-code representing the medication administered."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "93306"
+    ],
+    "explanation": "The charge of $1,297.10 for a complete heart ultrasound (93306) is significantly higher than the average Medicare and commercial insurance reimbursement rates for this procedure."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "99283",
+     "96372"
+    ],
+    "explanation": "An emergency department visit (99283) billed alongside an injection (96372) requires modifier -25 on the evaluation and management code to indicate it was a significant, separately identifiable service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96372"
+     ]
+    ],
+    [
+     "price",
+     [
+      "93306"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96372",
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.008154,
+   "seconds": 6.244364976882935,
+   "tokens_in": 444,
+   "tokens_out": 832
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.008922,
+   "tokens_in": 1772,
+   "tokens_out": 696,
+   "seconds": 10.12076210975647
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.008922,
+   "tokens_in": 1772,
+   "tokens_out": 696,
+   "seconds": 10.12079405784607,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

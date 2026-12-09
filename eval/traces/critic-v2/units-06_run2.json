@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "72125"
+    ],
+    "explanation": "CT scan of the cervical spine is a single procedure and should only be billed as 1 unit. Billing 3 units for CPT 72125 is an error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.0054195,
+   "seconds": 4.026028156280518,
+   "tokens_in": 421,
+   "tokens_out": 532
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.005941500000000001,
+   "tokens_in": 1939,
+   "tokens_out": 337,
+   "seconds": 3.9285900592803955
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.010026,
+   "tokens_in": 2772,
+   "tokens_out": 652,
+   "seconds": 9.795712232589722,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "The chest x-ray (CPT 71046) is listed twice on lines 4 and 5 for the same service date, which represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "A quantity of 2 units was billed for a CT scan of the chest with contrast (CPT 71260) on the same service date, which is highly unusual and likely an over-billing of units."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0050865,
+   "seconds": 7.172492980957031,
+   "tokens_in": 445,
+   "tokens_out": 491
+  },
+  {
+   "bill_id": "duplicate-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.012588,
+   "tokens_in": 1954,
+   "tokens_out": 1073,
+   "seconds": 9.007402658462524
+  },
+  {
+   "bill_id": "duplicate-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.016911,
+   "tokens_in": 2772,
+   "tokens_out": 1417,
+   "seconds": 14.934504985809326,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "bill_id": "clean-13",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT code 96375 is an add-on code for an additional IV push. It is billed without the required primary code for the initial IV push (96374) or initial IV infusion (96365)."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96360"
+    ],
+    "explanation": "The charge of $483.54 for a single hour of IV hydration (96360) is significantly higher than the typical fair-market rate, which generally ranges between $100 and $200."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96360"
+     ]
+    ]
+   ],
+   "cost": 0.006847500000000001,
+   "seconds": 5.427577018737793,
+   "tokens_in": 479,
+   "tokens_out": 681
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007452,
+   "tokens_in": 1866,
+   "tokens_out": 517,
+   "seconds": 5.78813099861145
+  },
+  {
+   "bill_id": "clean-13",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007452,
+   "tokens_in": 1866,
+   "tokens_out": 517,
+   "seconds": 5.788174629211426,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

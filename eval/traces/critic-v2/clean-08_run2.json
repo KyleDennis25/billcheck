@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Billing two units of 73562 (Knee x-ray, 3 views) is unusual and likely represents an over-billing of units. If both knees were imaged, it should be billed as a single unit with a bilateral modifier (50) or individual unilateral modifiers rather than multiple units of the same code."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71250"
+    ],
+    "explanation": "Billing both a 2-view chest x-ray (71046) and a chest CT without contrast (71250) on the same date of service is often redundant. The higher-resolution CT scan typically supersedes or includes the diagnostic utility of the basic chest x-ray, making them mutually exclusive or bundled under standard corrective coding initiatives unless separate, distinct clinical indications are documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71046",
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.008479500000000001,
+   "seconds": 6.038940191268921,
+   "tokens_in": 397,
+   "tokens_out": 876
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0065639999999999995,
+   "tokens_in": 1706,
+   "tokens_out": 445,
+   "seconds": 13.838653802871704
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0065639999999999995,
+   "tokens_in": 1706,
+   "tokens_out": 445,
+   "seconds": 13.838693618774414,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

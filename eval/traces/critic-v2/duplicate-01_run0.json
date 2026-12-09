@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-01",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT abdomen and pelvis (74176) is billed twice on Line 6 and Line 7."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Basic metabolic panel (80048) is billed with 2 units. This laboratory test is typically only billed once per day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ]
+   ],
+   "cost": 0.005238,
+   "seconds": 11.839826822280884,
+   "tokens_in": 504,
+   "tokens_out": 498
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.0076455,
+   "tokens_in": 2211,
+   "tokens_out": 481,
+   "seconds": 5.175941228866577
+  },
+  {
+   "bill_id": "duplicate-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.0094935,
+   "tokens_in": 3131,
+   "tokens_out": 533,
+   "seconds": 12.852217197418213,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

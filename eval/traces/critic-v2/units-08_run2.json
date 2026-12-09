@@ -1,0 +1,125 @@
+{
+ "bill_id": "units-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "Complete blood count (CBC) was billed for 2 units. This test is typically performed only once per day, and a second unit is usually redundant or represents a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "CT chest with contrast was billed for 3 units on the same service date. Multiple chest CT scans on the same day are extremely rare and likely indicate a clerical billing error or excessive units."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.005736000000000001,
+   "seconds": 5.662639141082764,
+   "tokens_in": 470,
+   "tokens_out": 559
+  },
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0067485,
+   "tokens_in": 2087,
+   "tokens_out": 402,
+   "seconds": 8.56928014755249
+  },
+  {
+   "bill_id": "units-08",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.010804500000000002,
+   "tokens_in": 2973,
+   "tokens_out": 705,
+   "seconds": 16.574655294418335,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

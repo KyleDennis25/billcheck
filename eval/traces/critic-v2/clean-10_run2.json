@@ -1,0 +1,79 @@
+{
+ "bill_id": "clean-10",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "99281",
+     "74177",
+     "71260"
+    ],
+    "explanation": "An Emergency Department visit level 1 (99281) represents the lowest level of severity and complexity, which is inconsistent with ordering and performing high-complexity diagnostic imaging such as CT scans of the chest, abdomen, and pelvis (74177, 71260). This suggests a potential coding discrepancy in the level of ER care billed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "71260",
+      "74177",
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.007659,
+   "seconds": 6.137495040893555,
+   "tokens_in": 414,
+   "tokens_out": 782
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0090885,
+   "tokens_in": 1613,
+   "tokens_out": 741,
+   "seconds": 8.831053972244263
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0090885,
+   "tokens_in": 1613,
+   "tokens_out": 741,
+   "seconds": 8.83108901977539,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "bill_id": "tricky-11",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176",
+     "74176-76"
+    ],
+    "explanation": "The CT scan of the abdomen and pelvis was billed twice on the same day, which is likely a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Basic metabolic panel was billed for 2 units, but typically only one is performed per day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Two units of single-view chest x-rays were billed, which is typically a duplicate or excessive unit error for a single visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176",
+      "74176-76"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.005679000000000001,
+   "seconds": 4.602319240570068,
+   "tokens_in": 468,
+   "tokens_out": 553
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0088965,
+   "tokens_in": 2067,
+   "tokens_out": 644,
+   "seconds": 7.47461724281311
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0088965,
+   "tokens_in": 2067,
+   "tokens_out": 644,
+   "seconds": 7.474640369415283,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

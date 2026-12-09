@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CPT code 74176 (CT abdomen and pelvis, without contrast) is billed with a quantity of 2. Since this code represents a combined study of both the abdomen and pelvis, billing multiple units for a single session is typically a billing unit error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.006456,
+   "seconds": 6.232573986053467,
+   "tokens_in": 470,
+   "tokens_out": 639
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007869,
+   "tokens_in": 1934,
+   "tokens_out": 552,
+   "seconds": 6.400834083557129
+  },
+  {
+   "bill_id": "clean-03",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007869,
+   "tokens_in": 1934,
+   "tokens_out": 552,
+   "seconds": 6.400881052017212,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "bill_id": "price-03",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "Code 73030 represents a shoulder x-ray (complete, minimum of 2 views). Billing this with a quantity of 2 is likely a units error unless bilateral shoulders were imaged, which should be documented with appropriate modifiers (such as modifier 50 or RT/LT) rather than multiple units of the same code."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "71260",
+     "71045"
+    ],
+    "explanation": "A single-view chest x-ray (71045) and a CT scan of the chest with contrast (71260) were performed on the same day. Performing both diagnostic imaging tests on the same anatomical area is often redundant and may not be medically necessary unless the x-ray was used as an initial screening prior to the advanced imaging."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "other",
+     [
+      "71045",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0098445,
+   "seconds": 12.289276123046875,
+   "tokens_in": 473,
+   "tokens_out": 1015
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.01587,
+   "tokens_in": 2120,
+   "tokens_out": 1410,
+   "seconds": 11.989868879318237
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.017680500000000002,
+   "tokens_in": 3015,
+   "tokens_out": 1462,
+   "seconds": 19.4777090549469,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

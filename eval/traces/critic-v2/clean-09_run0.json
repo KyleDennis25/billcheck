@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-09",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound (limited) was billed for 2 units. This is typically performed only once per visit, so billing multiple units of this diagnostic procedure is likely a coding or data entry error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.005886000000000001,
+   "seconds": 6.230668067932129,
+   "tokens_in": 474,
+   "tokens_out": 575
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0125385,
+   "tokens_in": 1939,
+   "tokens_out": 1070,
+   "seconds": 8.49941611289978
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0125385,
+   "tokens_in": 1939,
+   "tokens_out": 1070,
+   "seconds": 8.499476194381714,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

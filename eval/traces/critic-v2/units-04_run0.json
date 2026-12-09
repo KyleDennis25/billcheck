@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "Three units of CPT code 70470 (CT head with and without contrast) are billed. It is highly unusual and medically unnecessary to perform three separate head CTs of this type during a single emergency room visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.004038,
+   "seconds": 9.441402196884155,
+   "tokens_in": 460,
+   "tokens_out": 372
+  },
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.0091995,
+   "tokens_in": 2083,
+   "tokens_out": 675,
+   "seconds": 7.2068469524383545
+  },
+  {
+   "bill_id": "units-04",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.011000999999999999,
+   "tokens_in": 2978,
+   "tokens_out": 726,
+   "seconds": 8.287841081619263,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

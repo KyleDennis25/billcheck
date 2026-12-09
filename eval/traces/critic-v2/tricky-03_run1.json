@@ -1,0 +1,103 @@
+{
+ "bill_id": "tricky-03",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT scan of the abdomen and pelvis (74176) is a combined study and should only be billed as a single unit per session."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray 3 views (73562) is billed with 2 units. Bilateral knee x-rays should be billed as 1 unit with modifier 50, or on separate lines with RT and LT modifiers, rather than multiple units on a single line."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "96372",
+     "96372-76"
+    ],
+    "explanation": "The therapeutic injection code 96372 was billed twice. While modifier 76 indicates a repeat procedure, multiple administration codes on the same day are frequently billing errors or should be bundled under a single administration code depending on what was injected."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "96372",
+      "96372-76"
+     ]
+    ]
+   ],
+   "cost": 0.010043999999999999,
+   "seconds": 9.624207019805908,
+   "tokens_in": 438,
+   "tokens_out": 1043
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0111375,
+   "tokens_in": 1935,
+   "tokens_out": 915,
+   "seconds": 8.030643939971924
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0111375,
+   "tokens_in": 1935,
+   "tokens_out": 915,
+   "seconds": 8.030734062194824,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

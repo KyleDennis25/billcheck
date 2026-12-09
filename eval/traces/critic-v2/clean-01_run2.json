@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-01",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "CT scan of the head with and without contrast (CPT 70470) was billed with 2 units, which is highly unusual for a single emergency department encounter and likely represents a duplicate billing of the same procedure."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.005271,
+   "seconds": 5.128367185592651,
+   "tokens_in": 538,
+   "tokens_out": 496
+  },
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0064275,
+   "tokens_in": 2005,
+   "tokens_out": 380,
+   "seconds": 5.463391065597534
+  },
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0064275,
+   "tokens_in": 2005,
+   "tokens_out": 380,
+   "seconds": 5.4634482860565186,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

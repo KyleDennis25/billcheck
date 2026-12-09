@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-07",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "CT chest without contrast (71250) was billed twice on the same date of service. Only one unit of this scan is typically performed and billed per visit unless medically justified with a modifier."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray, single view (71045) was billed with two units. If multiple views of the chest were performed, a multi-view chest x-ray code (such as 71046 for 2 views) should have been billed instead, or the second unit is an error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.006126,
+   "seconds": 5.0630011558532715,
+   "tokens_in": 454,
+   "tokens_out": 605
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.009033000000000001,
+   "tokens_in": 2146,
+   "tokens_out": 646,
+   "seconds": 6.537893056869507
+  },
+  {
+   "bill_id": "duplicate-07",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0111135,
+   "tokens_in": 3071,
+   "tokens_out": 723,
+   "seconds": 10.242522239685059,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

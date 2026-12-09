@@ -1,0 +1,117 @@
+{
+ "bill_id": "bundling_modifier_missing-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71250"
+    ],
+    "explanation": "CT chest (71250) was billed with 2 units. Typically, only one CT chest without contrast is performed during a single encounter; multiple units are rarely medically indicated."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L5-L6"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.005773500000000001,
+   "seconds": 5.020857810974121,
+   "tokens_in": 531,
+   "tokens_out": 553
+  },
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.006954,
+   "tokens_in": 2170,
+   "tokens_out": 411,
+   "seconds": 18.020009994506836
+  },
+  {
+   "bill_id": "bundling_modifier_missing-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70470",
+      "96374"
+     ]
+    ]
+   ],
+   "cost": 0.0113295,
+   "tokens_in": 3059,
+   "tokens_out": 749,
+   "seconds": 22.23421883583069,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

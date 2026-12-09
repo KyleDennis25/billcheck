@@ -1,0 +1,112 @@
+{
+ "bill_id": "price-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "29515"
+    ],
+    "explanation": "The charge of $963.48 for a short leg splint application (CPT 29515) is extremely inflated. The typical cost for this procedure ranges from $100 to $300."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "cost": 0.00345,
+   "seconds": 4.827173233032227,
+   "tokens_in": 386,
+   "tokens_out": 319
+  },
+  {
+   "bill_id": "price-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "cost": 0.0068205,
+   "tokens_in": 1847,
+   "tokens_out": 450,
+   "seconds": 10.753130197525024
+  },
+  {
+   "bill_id": "price-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "29515"
+     ]
+    ]
+   ],
+   "cost": 0.0086385,
+   "tokens_in": 2663,
+   "tokens_out": 516,
+   "seconds": 16.688944339752197,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

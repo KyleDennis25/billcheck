@@ -1,0 +1,79 @@
+{
+ "bill_id": "clean-10",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "99281",
+     "74177",
+     "71260"
+    ],
+    "explanation": "A Level 1 ER visit (99281) is reserved for minor/self-limiting presenting problems. Ordering and performing complex diagnostic imaging like a CT of the chest and a CT of the abdomen/pelvis with contrast indicates a much higher level of clinical severity and medical decision-making, suggesting an inconsistency or potential coding error in the ER evaluation and management level."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "71260",
+      "74177",
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.009261,
+   "seconds": 8.774483919143677,
+   "tokens_in": 414,
+   "tokens_out": 960
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0056445,
+   "tokens_in": 1699,
+   "tokens_out": 344,
+   "seconds": 5.635357856750488
+  },
+  {
+   "bill_id": "clean-10",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0056445,
+   "tokens_in": 1699,
+   "tokens_out": 344,
+   "seconds": 5.635404825210571,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

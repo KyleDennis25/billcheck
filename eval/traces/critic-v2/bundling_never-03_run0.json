@@ -1,0 +1,145 @@
+{
+ "bill_id": "bundling_never-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "80053",
+     "80048"
+    ],
+    "explanation": "Comprehensive metabolic panel (80053) includes all components of the Basic metabolic panel (80048). They should not be billed together."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray, 3 views (73562) is billed with 2 units. Typically, only one 3-view knee x-ray is performed per knee per session. If bilateral, it should be billed with appropriate modifiers rather than multiple units."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "83735"
+    ],
+    "explanation": "Magnesium test (83735) is billed with 2 units, but lab tests like this are typically only performed once during an ER visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L7-L8"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.0076185,
+   "seconds": 8.703243970870972,
+   "tokens_in": 525,
+   "tokens_out": 759
+  },
+  {
+   "bill_id": "bundling_never-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.0084045,
+   "tokens_in": 2363,
+   "tokens_out": 540,
+   "seconds": 5.77762770652771
+  },
+  {
+   "bill_id": "bundling_never-03",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "80053",
+      "80048"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "80048",
+      "80053"
+     ]
+    ]
+   ],
+   "cost": 0.010752000000000001,
+   "tokens_in": 3394,
+   "tokens_out": 629,
+   "seconds": 7.414025545120239,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

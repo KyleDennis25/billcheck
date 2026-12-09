@@ -1,0 +1,77 @@
+{
+ "bill_id": "clean-11",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "71046",
+     "72125"
+    ],
+    "explanation": "The charge for the 2-view chest X-ray (71046) at $177.03 is higher than the charge for a CT scan of the neck spine (72125) at $137.16, which is highly unusual as CT scans are significantly more complex and expensive to perform than standard X-rays."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "71046",
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.006507000000000001,
+   "seconds": 5.213528633117676,
+   "tokens_in": 414,
+   "tokens_out": 654
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0056235,
+   "tokens_in": 1733,
+   "tokens_out": 336,
+   "seconds": 5.756112813949585
+  },
+  {
+   "bill_id": "clean-11",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0056235,
+   "tokens_in": 1733,
+   "tokens_out": 336,
+   "seconds": 5.756145715713501,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

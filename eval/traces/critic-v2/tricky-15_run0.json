@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-15",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray (CPT 73562) was billed on consecutive days (Nov 17 and Nov 18). Unless a repeat study was clinically indicated and ordered, this is likely a duplicate charge."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "99283",
+     "12001"
+    ],
+    "explanation": "The evaluation and management service (99283) and the simple wound repair (12001) are billed together on the same day. Under standard NCCI edits, the wound repair includes a minor evaluation. To bill both, a modifier 25 is required on the E&M code to signify a separate, significant, unrelated E&M service was performed."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "12001",
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.008133000000000001,
+   "seconds": 6.701677083969116,
+   "tokens_in": 574,
+   "tokens_out": 808
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0091845,
+   "tokens_in": 2157,
+   "tokens_out": 661,
+   "seconds": 6.596951961517334
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0091845,
+   "tokens_in": 2157,
+   "tokens_out": 661,
+   "seconds": 6.596972942352295,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

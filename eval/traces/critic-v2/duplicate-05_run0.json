@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "85610"
+    ],
+    "explanation": "Prothrombin time (CPT 85610) was billed twice on the same date of service, which represents a duplicate charge."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional IV push and must be billed with a primary administration code (such as CPT 96374), which is missing from this bill."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0071565000000000005,
+   "seconds": 4.945563077926636,
+   "tokens_in": 553,
+   "tokens_out": 703
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.007428000000000001,
+   "tokens_in": 2258,
+   "tokens_out": 449,
+   "seconds": 18.85280179977417
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.009348,
+   "tokens_in": 3196,
+   "tokens_out": 506,
+   "seconds": 20.117841958999634,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

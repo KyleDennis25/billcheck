@@ -1,0 +1,187 @@
+{
+ "bill_id": "combo-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "51701"
+    ],
+    "explanation": "Bladder catheter insertion (CPT 51701) was billed twice as separate line items on the same day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "CT scan of the abdomen and pelvis (CPT 74177) was billed with 3 units, which is highly unusual and typically limited to 1 unit per session."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "units-L6",
+  "price-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "cost": 0.0046395,
+   "seconds": 6.481260061264038,
+   "tokens_in": 477,
+   "tokens_out": 436
+  },
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ]
+   ],
+   "cost": 0.0070739999999999996,
+   "tokens_in": 2340,
+   "tokens_out": 396,
+   "seconds": 10.751535892486572
+  },
+  {
+   "bill_id": "combo-08",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "51701"
+     ]
+    ],
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "price",
+     [
+      "72128"
+     ]
+    ]
+   ],
+   "cost": 0.010185,
+   "tokens_in": 3550,
+   "tokens_out": 540,
+   "seconds": 12.148268938064575,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

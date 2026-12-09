@@ -1,0 +1,101 @@
+{
+ "bill_id": "tricky-03",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT abdomen and pelvis (74176) is a combined scan representing both areas. Billing 2 units of this combination code is typically a units error, as it is extremely rare to perform this complete scan twice during a single ER visit."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray, 3 views (73562) is billed with 2 units. If both knees were imaged, it should be billed with appropriate modifiers (such as -50 for bilateral, or -RT and -LT) rather than multiple units of the same code, which often flags as a units error."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "The therapeutic injection code 96372 is billed twice. Although modifier -76 is appended to the second line to indicate a repeat procedure, multiple subcutaneous/intramuscular injections on the same day are frequently audited as billing duplicates or should be consolidated."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "96372"
+     ]
+    ]
+   ],
+   "cost": 0.008649,
+   "seconds": 6.4485979080200195,
+   "tokens_in": 438,
+   "tokens_out": 888
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.011757,
+   "tokens_in": 1928,
+   "tokens_out": 985,
+   "seconds": 8.879372835159302
+  },
+  {
+   "bill_id": "tricky-03",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.011757,
+   "tokens_in": 1928,
+   "tokens_out": 985,
+   "seconds": 8.879411697387695,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

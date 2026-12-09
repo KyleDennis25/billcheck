@@ -1,0 +1,140 @@
+{
+ "bill_id": "price-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "CT of the abdomen and pelvis with contrast (74177) was billed with 2 units. It is highly unusual to perform this complete scan twice on the same day, suggesting an over-billing of units."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray, single view (71045) was billed with 2 units. Multiple single-view chest x-rays are rarely medically necessary in a single visit; if two views were performed, CPT 71046 should have been billed instead."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "74177",
+     "76705"
+    ],
+    "explanation": "Billing both an abdominal ultrasound (76705) and a CT scan of the abdomen and pelvis (74177) on the same day represents redundant diagnostic imaging for the same anatomical area."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ],
+    [
+     "other",
+     [
+      "74177",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.007687500000000001,
+   "seconds": 7.576643943786621,
+   "tokens_in": 493,
+   "tokens_out": 772
+  },
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.006888,
+   "tokens_in": 2078,
+   "tokens_out": 419,
+   "seconds": 5.940354824066162
+  },
+  {
+   "bill_id": "price-02",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0112545,
+   "tokens_in": 2931,
+   "tokens_out": 762,
+   "seconds": 12.839144706726074,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

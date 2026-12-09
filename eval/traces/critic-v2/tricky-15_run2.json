@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-15",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "99283",
+     "12001"
+    ],
+    "explanation": "Emergency department visit (99283) and minor wound repair (12001) are billed together without modifier 25. Typically, the evaluation and management service is bundled into the surgical procedure code unless a separately identifiable service is documented and modified."
+   },
+   {
+    "kind": "duplicate",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray (73562) is billed on two consecutive days (Nov 17 and Nov 18). This may represent a duplicate billing error unless separate diagnostic clinical justifications for repeating the x-ray are documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12001",
+      "99283"
+     ]
+    ],
+    [
+     "duplicate",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.007809,
+   "seconds": 4.347841024398804,
+   "tokens_in": 574,
+   "tokens_out": 772
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007432500000000001,
+   "tokens_in": 2165,
+   "tokens_out": 465,
+   "seconds": 6.721823215484619
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007432500000000001,
+   "tokens_in": 2165,
+   "tokens_out": 465,
+   "seconds": 6.721885442733765,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

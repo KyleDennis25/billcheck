@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_modifier_missing-01",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "explanation": "Abdominal ultrasound, complete (76700) and abdominal ultrasound, limited (76705) should not be billed together on the same day. The limited scan is bundled into the complete scan."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "CPT 73560 for a knee x-ray (1-2 views) is billed with a quantity of 2. If bilateral x-rays were performed, they should be billed on separate lines with appropriate LT/RT modifiers or modifier 50, rather than multiple units of a single-sided code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.009849000000000002,
+   "seconds": 7.2655439376831055,
+   "tokens_in": 500,
+   "tokens_out": 1011
+  },
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.007089000000000001,
+   "tokens_in": 2212,
+   "tokens_out": 419,
+   "seconds": 4.522121906280518
+  },
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.009111000000000001,
+   "tokens_in": 3170,
+   "tokens_out": 484,
+   "seconds": 7.704206943511963,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

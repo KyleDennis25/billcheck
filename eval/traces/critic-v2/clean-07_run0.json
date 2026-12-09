@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-07",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Chest x-ray, 2 views (71046) is billed with 2 units. It is highly unusual to perform and bill two separate 2-view chest x-rays on the same day during a single ER visit without a clear clinical indication or modifier."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.003909,
+   "seconds": 4.839555025100708,
+   "tokens_in": 374,
+   "tokens_out": 372
+  },
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006608999999999999,
+   "tokens_in": 1724,
+   "tokens_out": 447,
+   "seconds": 26.380691051483154
+  },
+  {
+   "bill_id": "clean-07",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006608999999999999,
+   "tokens_in": 1724,
+   "tokens_out": 447,
+   "seconds": 26.380720853805542,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

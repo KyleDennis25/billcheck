@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-09",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "76705"
+    ],
+    "explanation": "The billing of 2 units for limited abdominal ultrasound (CPT 76705) on the same day exceeds the standard Medically Unlikely Edit (MUE) limit of 1 unit per day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.006363000000000001,
+   "seconds": 7.9884560108184814,
+   "tokens_in": 474,
+   "tokens_out": 628
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0064785,
+   "tokens_in": 1937,
+   "tokens_out": 397,
+   "seconds": 5.917204141616821
+  },
+  {
+   "bill_id": "clean-09",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0064785,
+   "tokens_in": 1937,
+   "tokens_out": 397,
+   "seconds": 5.917262315750122,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

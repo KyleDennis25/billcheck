@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_never-04",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "85025"
+    ],
+    "explanation": "A complete blood count (CBC) under CPT code 85025 was billed with 2 units. Typically, only a single CBC is necessary and billed per emergency room encounter unless there is a clear clinical justification for repeat testing."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "70470",
+     "70450"
+    ],
+    "explanation": "CPT code 70450 (CT scan of head, without contrast) is bundled into CPT code 70470 (CT scan of head, without and with contrast). It is inappropriate to bill both codes for the same encounter as the 'without and with' code already includes the non-contrast portion of the imaging study."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L4-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "85025"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.007108499999999999,
+   "seconds": 5.936064958572388,
+   "tokens_in": 485,
+   "tokens_out": 709
+  },
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.011185500000000001,
+   "tokens_in": 2033,
+   "tokens_out": 904,
+   "seconds": 10.957889318466187
+  },
+  {
+   "bill_id": "bundling_never-04",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "70470",
+      "70450"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "70450",
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.016077,
+   "tokens_in": 2900,
+   "tokens_out": 1303,
+   "seconds": 23.554116010665894,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "bill_id": "tricky-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "73560",
+     "73030"
+    ],
+    "explanation": "The charges for the knee x-rays ($170.66 each) and shoulder x-ray ($177.95) are disproportionately high compared to the CT scan of the abdomen and pelvis ($304.55), which is a much more complex imaging procedure and typically costs significantly more than standard x-rays."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "73030",
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.010773000000000001,
+   "seconds": 10.802239894866943,
+   "tokens_in": 576,
+   "tokens_out": 1101
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.009631500000000001,
+   "tokens_in": 2191,
+   "tokens_out": 705,
+   "seconds": 5.4439942836761475
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.009631500000000001,
+   "tokens_in": 2191,
+   "tokens_out": 705,
+   "seconds": 5.444099426269531,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

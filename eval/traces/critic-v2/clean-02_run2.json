@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "CPT code 36415 (routine venipuncture) should typically only be billed once per day or encounter, regardless of how many tubes of blood are drawn. Billing two units is likely a billing error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0044415,
+   "seconds": 6.742123126983643,
+   "tokens_in": 387,
+   "tokens_out": 429
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0054930000000000005,
+   "tokens_in": 1712,
+   "tokens_out": 325,
+   "seconds": 82.01671099662781
+  },
+  {
+   "bill_id": "clean-02",
+   "category": "clean",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0054930000000000005,
+   "tokens_in": 1712,
+   "tokens_out": 325,
+   "seconds": 82.01675391197205,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

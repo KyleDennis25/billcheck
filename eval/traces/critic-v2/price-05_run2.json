@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-05",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Code 73560 for a knee x-ray (1-2 views) is billed with a quantity of 2. If both knees were imaged, it should be billed using appropriate bilateral modifiers or separate codes, rather than multiple units of the same unilateral code."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "99283"
+    ],
+    "explanation": "The charge of $2,206.84 for a level 3 emergency department visit (CPT 99283) is significantly above the national average and standard regional pricing for this level of care."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.0070335,
+   "seconds": 4.446637868881226,
+   "tokens_in": 423,
+   "tokens_out": 711
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.0073485,
+   "tokens_in": 1929,
+   "tokens_out": 495,
+   "seconds": 7.7688188552856445
+  },
+  {
+   "bill_id": "price-05",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "99283"
+     ]
+    ]
+   ],
+   "cost": 0.0091965,
+   "tokens_in": 2747,
+   "tokens_out": 564,
+   "seconds": 8.99618673324585,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

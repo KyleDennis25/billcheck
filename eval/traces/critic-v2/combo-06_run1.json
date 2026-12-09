@@ -1,0 +1,192 @@
+{
+ "bill_id": "combo-06",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "The code 36415 for a blood draw was billed twice on the same day."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "83735"
+    ],
+    "explanation": "Five units of the magnesium test (83735) were billed, which is an unusually high quantity for a single outpatient ER visit."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "bundling-L6-L7",
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.004326,
+   "seconds": 36.8711678981781,
+   "tokens_in": 478,
+   "tokens_out": 401
+  },
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.0151425,
+   "tokens_in": 2481,
+   "tokens_out": 1269,
+   "seconds": 54.06804084777832
+  },
+  {
+   "bill_id": "combo-06",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "36415"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "51701",
+      "96372"
+     ]
+    ],
+    [
+     "units",
+     [
+      "83735"
+     ]
+    ]
+   ],
+   "cost": 0.0184395,
+   "tokens_in": 3773,
+   "tokens_out": 1420,
+   "seconds": 76.01308512687683,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

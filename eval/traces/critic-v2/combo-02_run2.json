@@ -1,0 +1,187 @@
+{
+ "bill_id": "combo-02",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "83735"
+    ],
+    "explanation": "The Magnesium test (CPT 83735) is billed twice on the same day as separate line items."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "Shoulder x-ray (CPT 73030) shows 6 units billed, which is highly excessive and likely a billing entry error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4",
+  "units-L6",
+  "price-L2"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.005383499999999999,
+   "seconds": 4.917804002761841,
+   "tokens_in": 445,
+   "tokens_out": 524
+  },
+  {
+   "bill_id": "combo-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ]
+   ],
+   "cost": 0.00918,
+   "tokens_in": 2370,
+   "tokens_out": 625,
+   "seconds": 6.987710952758789
+  },
+  {
+   "bill_id": "combo-02",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "83735"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "price",
+     [
+      "12002"
+     ]
+    ]
+   ],
+   "cost": 0.012648000000000001,
+   "tokens_in": 3620,
+   "tokens_out": 802,
+   "seconds": 14.332664728164673,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

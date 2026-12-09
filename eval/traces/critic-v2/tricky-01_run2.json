@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-01",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT code 36410 is for venipuncture requiring the skill of a physician or qualified healthcare professional. Because this blood draw was performed by a skilled nurse, it should have been billed under the standard routine venipuncture code 36415, which has a significantly lower reimbursement rate."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.008233500000000001,
+   "seconds": 8.730102062225342,
+   "tokens_in": 407,
+   "tokens_out": 847
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.005841000000000001,
+   "tokens_in": 1824,
+   "tokens_out": 345,
+   "seconds": 7.1289591789245605
+  },
+  {
+   "bill_id": "tricky-01",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.005841000000000001,
+   "tokens_in": 1824,
+   "tokens_out": 345,
+   "seconds": 7.129000186920166,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

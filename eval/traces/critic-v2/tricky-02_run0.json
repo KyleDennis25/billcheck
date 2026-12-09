@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-02",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "Vaccine administration code 90471 is billed without a corresponding CPT code for the vaccine toxoid/product itself (such as Tdap or influenza vaccine)."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "90471"
+    ],
+    "explanation": "The charge of $131.79 for vaccine administration is excessively high, as the average national cost for administering a single vaccine typically ranges between $20 and $45."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "90471"
+     ]
+    ],
+    [
+     "price",
+     [
+      "90471"
+     ]
+    ]
+   ],
+   "cost": 0.0070935,
+   "seconds": 6.110348701477051,
+   "tokens_in": 421,
+   "tokens_out": 718
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0053925,
+   "tokens_in": 1747,
+   "tokens_out": 308,
+   "seconds": 5.321864128112793
+  },
+  {
+   "bill_id": "tricky-02",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0053925,
+   "tokens_in": 1747,
+   "tokens_out": 308,
+   "seconds": 5.321895122528076,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

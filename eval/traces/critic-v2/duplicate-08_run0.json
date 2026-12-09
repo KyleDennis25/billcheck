@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-08",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "CPT code 81001 (Urinalysis with microscopy) is billed twice on the same service date (11/18/2026), which appears to be a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "CPT code 73030 (Shoulder x-ray, complete, minimum of 2 views) is billed with a quantity of 2. X-rays are typically billed as single units per side, and bilateral procedures should be billed with appropriate modifiers rather than multiple units."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.005196,
+   "seconds": 4.130118131637573,
+   "tokens_in": 482,
+   "tokens_out": 497
+  },
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.006024,
+   "tokens_in": 2006,
+   "tokens_out": 335,
+   "seconds": 16.076723098754883
+  },
+  {
+   "bill_id": "duplicate-08",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.0102705,
+   "tokens_in": 2863,
+   "tokens_out": 664,
+   "seconds": 30.844481945037842,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

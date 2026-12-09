@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Four units of a 1-2 view knee x-ray (CPT 73560) were billed. It is highly unusual to perform four separate 1-2 view x-rays on the same day; if multiple views were taken of the same knee, a single higher-level code (such as 73562 or 73564) should have been used, or modifiers LT and RT should have been applied if both knees were imaged."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.0048165000000000005,
+   "seconds": 4.520905017852783,
+   "tokens_in": 457,
+   "tokens_out": 459
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006603,
+   "tokens_in": 1774,
+   "tokens_out": 438,
+   "seconds": 6.788590669631958
+  },
+  {
+   "bill_id": "tricky-04",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006603,
+   "tokens_in": 1774,
+   "tokens_out": 438,
+   "seconds": 6.788651466369629,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

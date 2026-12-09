@@ -1,0 +1,112 @@
+{
+ "bill_id": "price-07",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "99281"
+    ],
+    "explanation": "The charge of $737.65 for a Level 1 Emergency Department visit (CPT 99281) is excessively high. Level 1 visits are for minor problems and typically cost significantly less."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.0028695,
+   "seconds": 3.2709219455718994,
+   "tokens_in": 359,
+   "tokens_out": 259
+  },
+  {
+   "bill_id": "price-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.009012,
+   "tokens_in": 1730,
+   "tokens_out": 713,
+   "seconds": 13.72615361213684
+  },
+  {
+   "bill_id": "price-07",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.0127935,
+   "tokens_in": 2517,
+   "tokens_out": 1002,
+   "seconds": 33.80024075508118,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

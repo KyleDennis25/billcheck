@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-08",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "73560",
+     "73610"
+    ],
+    "explanation": "The charge for a 1-2 view knee x-ray (73560) at $170.66 is higher than the more complex 3-view ankle x-ray (73610) at $119.25, indicating potential overcharging for the simpler knee procedure."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96365"
+    ],
+    "explanation": "IV infusion (96365) is billed, but there are no charges for any infused drugs or substances on this statement."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "73560",
+      "73610"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96365"
+     ]
+    ]
+   ],
+   "cost": 0.007857000000000001,
+   "seconds": 8.759610176086426,
+   "tokens_in": 576,
+   "tokens_out": 777
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.00957,
+   "tokens_in": 2174,
+   "tokens_out": 701,
+   "seconds": 5.4046547412872314
+  },
+  {
+   "bill_id": "tricky-08",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.00957,
+   "tokens_in": 2174,
+   "tokens_out": 701,
+   "seconds": 5.404685974121094,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

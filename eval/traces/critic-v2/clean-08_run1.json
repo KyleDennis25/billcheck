@@ -1,0 +1,90 @@
+{
+ "bill_id": "clean-08",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Billing 2 units for CPT 73562 (Knee x-ray, 3 views) is inappropriate. If x-rays were performed on both knees, it should be billed as a single unit with a bilateral modifier (modifier 50) or as separate line items with appropriate anatomical modifiers."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "71046",
+     "71250"
+    ],
+    "explanation": "CPT 71046 (Chest x-ray, 2 views) is bundled with CPT 71250 (CT chest, without contrast) when performed on the same day, as the CT scan is a more comprehensive imaging study of the same anatomical area."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73562"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "71046",
+      "71250"
+     ]
+    ]
+   ],
+   "cost": 0.0094245,
+   "seconds": 6.912718057632446,
+   "tokens_in": 397,
+   "tokens_out": 981
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006449999999999999,
+   "tokens_in": 1708,
+   "tokens_out": 432,
+   "seconds": 5.686708927154541
+  },
+  {
+   "bill_id": "clean-08",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006449999999999999,
+   "tokens_in": 1708,
+   "tokens_out": 432,
+   "seconds": 5.6867640018463135,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

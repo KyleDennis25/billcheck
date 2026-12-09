@@ -1,0 +1,101 @@
+{
+ "bill_id": "tricky-11",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT abdomen and pelvis (74176) was billed twice, once with modifier 76. Unless there was a documented medical necessity for repeating this scan on the same day, this is a duplicate charge."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "80048"
+    ],
+    "explanation": "Basic metabolic panel (80048) was billed with 2 units. This panel is normally only performed and billed once per encounter."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71045"
+    ],
+    "explanation": "Chest x-ray (71045) was billed for 2 units. Multiple single-view chest x-rays are rarely medically necessary on the same day, and instead, a multi-view chest x-ray code should be billed if multiple views were taken."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "74176"
+     ]
+    ],
+    [
+     "units",
+     [
+      "80048"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71045"
+     ]
+    ]
+   ],
+   "cost": 0.006354,
+   "seconds": 7.8515167236328125,
+   "tokens_in": 468,
+   "tokens_out": 628
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007164,
+   "tokens_in": 2076,
+   "tokens_out": 450,
+   "seconds": 5.770838022232056
+  },
+  {
+   "bill_id": "tricky-11",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007164,
+   "tokens_in": 2076,
+   "tokens_out": 450,
+   "seconds": 5.770864009857178,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

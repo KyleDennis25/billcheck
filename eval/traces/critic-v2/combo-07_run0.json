@@ -1,0 +1,156 @@
+{
+ "bill_id": "combo-07",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "84484"
+    ],
+    "explanation": "Five units of Troponin test (84484) were billed. Typically, serial troponin testing in an emergency department is performed 2 to 3 times to rule out myocardial infarction. Billing 5 units is excessive for a single routine encounter."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "36410"
+    ],
+    "explanation": "CPT code 36410 is for a venipuncture requiring the specific skill of a physician or physician assistant. A routine blood draw performed by a nurse should be billed using the standard venipuncture code CPT 36415."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L4",
+  "price-L1"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "other",
+     [
+      "36410"
+     ]
+    ]
+   ],
+   "cost": 0.007618499999999999,
+   "seconds": 7.473416805267334,
+   "tokens_in": 381,
+   "tokens_out": 783
+  },
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.005808000000000001,
+   "tokens_in": 1994,
+   "tokens_out": 313,
+   "seconds": 5.5232932567596436
+  },
+  {
+   "bill_id": "combo-07",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "84484"
+     ]
+    ],
+    [
+     "price",
+     [
+      "99281"
+     ]
+    ]
+   ],
+   "cost": 0.008271,
+   "tokens_in": 3000,
+   "tokens_out": 419,
+   "seconds": 32.12911820411682,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-15",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "73562"
+    ],
+    "explanation": "Knee x-ray (73562) was billed on both Nov 17 and Nov 18. Since the emergency department visit (99283) occurred on Nov 17, the second charge on Nov 18 is likely a duplicate or a delayed posting error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "73562"
+     ]
+    ]
+   ],
+   "cost": 0.006575999999999999,
+   "seconds": 15.90454387664795,
+   "tokens_in": 574,
+   "tokens_out": 635
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0071400000000000005,
+   "tokens_in": 2150,
+   "tokens_out": 435,
+   "seconds": 7.017893314361572
+  },
+  {
+   "bill_id": "tricky-15",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0071400000000000005,
+   "tokens_in": 2150,
+   "tokens_out": 435,
+   "seconds": 7.017944097518921,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

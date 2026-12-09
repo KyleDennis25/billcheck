@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-06",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "The charge of $484.72 for a standard shoulder X-ray is excessively high, particularly when compared to the chest CT scan which was billed at $253.50."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "A urinalysis is typically performed once during an ER visit. Billing for two units of CPT 81001 is likely an error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "units",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.005991000000000001,
+   "seconds": 4.010029077529907,
+   "tokens_in": 448,
+   "tokens_out": 591
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.0068205,
+   "tokens_in": 1901,
+   "tokens_out": 441,
+   "seconds": 13.309484958648682
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.010098,
+   "tokens_in": 2718,
+   "tokens_out": 669,
+   "seconds": 22.827046155929565,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "bill_id": "bundling_modifier_missing-03",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Chest x-ray (2 views) is billed with 2 units, which is atypical for a single emergency department visit without a documented clinical reason for a repeat study."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Ankle x-ray (3 views) is billed with 2 units. If both ankles were imaged, this should be billed with appropriate bilateral modifiers rather than 2 units of the same code, or it represents an overbilling of units."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.007347,
+   "seconds": 5.464745998382568,
+   "tokens_in": 470,
+   "tokens_out": 738
+  },
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "cost": 0.009367499999999999,
+   "tokens_in": 2195,
+   "tokens_out": 675,
+   "seconds": 21.673617124557495
+  },
+  {
+   "bill_id": "bundling_modifier_missing-03",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "12011",
+      "51701"
+     ]
+    ]
+   ],
+   "cost": 0.0114,
+   "tokens_in": 3136,
+   "tokens_out": 744,
+   "seconds": 24.81357502937317,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

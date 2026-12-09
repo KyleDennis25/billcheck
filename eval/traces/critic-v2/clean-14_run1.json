@@ -1,0 +1,88 @@
+{
+ "bill_id": "clean-14",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74177"
+    ],
+    "explanation": "CT abdomen and pelvis with contrast (CPT 74177) is a single combined study. Billing for 2 units is highly likely to be a units error unless two distinct procedures were performed, which is rare for a single ER visit."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "71046"
+    ],
+    "explanation": "Chest x-ray, 2 views (CPT 71046) is billed with 2 units, which is uncommon for a standard ER encounter unless separate sessions were clinically necessary and documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-14",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74177"
+     ]
+    ],
+    [
+     "units",
+     [
+      "71046"
+     ]
+    ]
+   ],
+   "cost": 0.005517,
+   "seconds": 3.9962310791015625,
+   "tokens_in": 540,
+   "tokens_out": 523
+  },
+  {
+   "bill_id": "clean-14",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.006819,
+   "tokens_in": 2032,
+   "tokens_out": 419,
+   "seconds": 5.255293369293213
+  },
+  {
+   "bill_id": "clean-14",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.006819,
+   "tokens_in": 2032,
+   "tokens_out": 419,
+   "seconds": 5.255345344543457,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

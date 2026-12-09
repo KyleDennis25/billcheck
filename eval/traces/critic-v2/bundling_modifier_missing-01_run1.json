@@ -1,0 +1,132 @@
+{
+ "bill_id": "bundling_modifier_missing-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "CPT 73560 represents a knee x-ray (1-2 views). Billing 2 units of this code is likely an error; if both knees were x-rayed, it should be billed as a bilateral procedure with modifier 50 or on separate lines with appropriate modifiers."
+   },
+   {
+    "kind": "bundling",
+    "codes": [
+     "76700",
+     "76705"
+    ],
+    "explanation": "CPT 76700 (complete abdominal ultrasound) and 76705 (limited abdominal ultrasound) are bundled. A complete and limited ultrasound of the same anatomic region should not be billed together on the same day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "bundling-L6-L7"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73560"
+     ]
+    ],
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.007365,
+   "seconds": 8.777281761169434,
+   "tokens_in": 500,
+   "tokens_out": 735
+  },
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.0094065,
+   "tokens_in": 2227,
+   "tokens_out": 674,
+   "seconds": 11.387201309204102
+  },
+  {
+   "bill_id": "bundling_modifier_missing-01",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "bundling",
+     [
+      "76700",
+      "76705"
+     ]
+    ]
+   ],
+   "cost": 0.011608499999999999,
+   "tokens_in": 3185,
+   "tokens_out": 759,
+   "seconds": 12.817281246185303,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

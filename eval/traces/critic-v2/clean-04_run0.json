@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-04",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT 96375 is an add-on code for an additional IV push and must be billed in conjunction with the primary base code 96374 for the initial IV push, which is missing from this bill."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0044955,
+   "seconds": 4.5060811042785645,
+   "tokens_in": 363,
+   "tokens_out": 439
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.005039999999999999,
+   "tokens_in": 1608,
+   "tokens_out": 292,
+   "seconds": 5.733835935592651
+  },
+  {
+   "bill_id": "clean-04",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.005039999999999999,
+   "tokens_in": 1608,
+   "tokens_out": 292,
+   "seconds": 5.733866930007935,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

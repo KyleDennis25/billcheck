@@ -1,0 +1,125 @@
+{
+ "bill_id": "price-06",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "The charge of $484.72 for a basic shoulder x-ray (CPT 73030) is excessively high and exceeds normal pricing, particularly when compared to the CT chest scan which is priced lower at $253.50."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "81001"
+    ],
+    "explanation": "Urinalysis with microscopy (CPT 81001) is billed with 2 units. A urinalysis is typically only performed once per emergency department encounter unless medically necessary and documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "units",
+     [
+      "81001"
+     ]
+    ]
+   ],
+   "cost": 0.005973,
+   "seconds": 8.539180040359497,
+   "tokens_in": 448,
+   "tokens_out": 589
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.00687,
+   "tokens_in": 1904,
+   "tokens_out": 446,
+   "seconds": 13.15215277671814
+  },
+  {
+   "bill_id": "price-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "73030"
+     ]
+    ]
+   ],
+   "cost": 0.010030500000000001,
+   "tokens_in": 2721,
+   "tokens_out": 661,
+   "seconds": 24.908185720443726,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-13",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CT scan of the abdomen and pelvis (74176) was billed for 2 units. This procedure code already combines both the abdomen and pelvis into a single study, so billing multiple units is typically an error unless distinct sessions were medically necessary and documented."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.0043155,
+   "seconds": 4.047444820404053,
+   "tokens_in": 429,
+   "tokens_out": 408
+  },
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.008391,
+   "tokens_in": 1928,
+   "tokens_out": 611,
+   "seconds": 10.05782675743103
+  },
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.008391,
+   "tokens_in": 1928,
+   "tokens_out": 611,
+   "seconds": 10.057868719100952,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

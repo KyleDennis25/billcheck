@@ -1,0 +1,127 @@
+{
+ "bill_id": "price-03",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "73030"
+    ],
+    "explanation": "CPT 73030 represents a complete shoulder x-ray of a single shoulder. Billing 2 units is likely a units error; if performed bilaterally, it should be billed as a single unit with modifier 50 or on separate lines with anatomical modifiers (LT/RT)."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "71045",
+     "71260"
+    ],
+    "explanation": "A single-view chest x-ray (71045) and a chest CT scan with contrast (71260) were billed on the same day. This is often medically redundant as the CT scan provides a superior and more detailed view of the same region."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "price-L3"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "73030"
+     ]
+    ],
+    [
+     "other",
+     [
+      "71045",
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0092865,
+   "seconds": 10.079895734786987,
+   "tokens_in": 473,
+   "tokens_out": 953
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0083325,
+   "tokens_in": 2105,
+   "tokens_out": 575,
+   "seconds": 15.56970739364624
+  },
+  {
+   "bill_id": "price-03",
+   "category": "planted",
+   "run": 2,
+   "truth": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "price",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.010088999999999999,
+   "tokens_in": 3000,
+   "tokens_out": 621,
+   "seconds": 18.34579038619995,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

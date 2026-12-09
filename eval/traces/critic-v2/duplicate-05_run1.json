@@ -1,0 +1,125 @@
+{
+ "bill_id": "duplicate-05",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "duplicate",
+    "codes": [
+     "85610"
+    ],
+    "explanation": "CPT code 85610 (Prothrombin time) was billed twice on the same date of service (Nov 26, 2026). This appears to be a duplicate charge."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "96375"
+    ],
+    "explanation": "CPT code 96375 (IV push, additional drug) is an add-on code and must be billed in conjunction with a primary administration code, such as 96374. There is no primary injection/infusion code present on this bill."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "duplicate-L3-L4"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ],
+    [
+     "other",
+     [
+      "96375"
+     ]
+    ]
+   ],
+   "cost": 0.0069855,
+   "seconds": 4.715278148651123,
+   "tokens_in": 553,
+   "tokens_out": 684
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.0075015,
+   "tokens_in": 2259,
+   "tokens_out": 457,
+   "seconds": 5.423387765884399
+  },
+  {
+   "bill_id": "duplicate-05",
+   "category": "planted",
+   "run": 1,
+   "truth": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "duplicate",
+     [
+      "85610"
+     ]
+    ]
+   ],
+   "cost": 0.0096285,
+   "tokens_in": 3197,
+   "tokens_out": 537,
+   "seconds": 11.573744773864746,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

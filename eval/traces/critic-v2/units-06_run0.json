@@ -1,0 +1,112 @@
+{
+ "bill_id": "units-06",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "72125"
+    ],
+    "explanation": "CT neck spine (72125) is billed as 3 units, which is highly unusual and likely a billing error as it is typically performed as a single procedure per day."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [
+  "units-L5"
+ ],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.0041595,
+   "seconds": 3.7249419689178467,
+   "tokens_in": 421,
+   "tokens_out": 392
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_nocritic",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.0078015,
+   "tokens_in": 1961,
+   "tokens_out": 540,
+   "seconds": 5.629873991012573
+  },
+  {
+   "bill_id": "units-06",
+   "category": "planted",
+   "run": 0,
+   "truth": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "mode": "agent_full",
+   "pred": [
+    [
+     "units",
+     [
+      "72125"
+     ]
+    ]
+   ],
+   "cost": 0.011265,
+   "tokens_in": 2794,
+   "tokens_out": 786,
+   "seconds": 9.422540187835693,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

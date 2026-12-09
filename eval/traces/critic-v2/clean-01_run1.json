@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-01",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "70470"
+    ],
+    "explanation": "Two units of CPT 70470 (CT head, with and without contrast) were billed, which is highly unusual for a single encounter and likely represents a billing unit error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "70470"
+     ]
+    ]
+   ],
+   "cost": 0.005163000000000001,
+   "seconds": 5.023488998413086,
+   "tokens_in": 538,
+   "tokens_out": 484
+  },
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.008271,
+   "tokens_in": 2016,
+   "tokens_out": 583,
+   "seconds": 15.86739182472229
+  },
+  {
+   "bill_id": "clean-01",
+   "category": "clean",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.008271,
+   "tokens_in": 2016,
+   "tokens_out": 583,
+   "seconds": 15.867437839508057,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

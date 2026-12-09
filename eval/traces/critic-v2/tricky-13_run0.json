@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-13",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "74176"
+    ],
+    "explanation": "CPT code 74176 represents a computed tomography (CT) scan of both the abdomen and pelvis. Billing 2 units for this code on the same date of service is highly likely to be an error, as this study encompasses both areas in a single combined scan."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "74176"
+     ]
+    ]
+   ],
+   "cost": 0.0040275,
+   "seconds": 4.0481767654418945,
+   "tokens_in": 429,
+   "tokens_out": 376
+  },
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0092175,
+   "tokens_in": 1915,
+   "tokens_out": 705,
+   "seconds": 12.118523836135864
+  },
+  {
+   "bill_id": "tricky-13",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0092175,
+   "tokens_in": 1915,
+   "tokens_out": 705,
+   "seconds": 12.118573188781738,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

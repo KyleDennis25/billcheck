@@ -1,0 +1,88 @@
+{
+ "bill_id": "tricky-16",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "price",
+    "codes": [
+     "96374"
+    ],
+    "explanation": "The charge of $315.56 for a single intravenous push is significantly higher than average fair market rates."
+   },
+   {
+    "kind": "other",
+    "codes": [
+     "73560"
+    ],
+    "explanation": "Bilateral knee x-rays are billed on two separate lines with LT and RT modifiers. Many insurance providers require bilateral procedures to be billed on a single line with modifier 50 to prevent automated duplicate denials."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "price",
+     [
+      "96374"
+     ]
+    ],
+    [
+     "other",
+     [
+      "73560"
+     ]
+    ]
+   ],
+   "cost": 0.009412499999999999,
+   "seconds": 5.409964084625244,
+   "tokens_in": 461,
+   "tokens_out": 969
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007704,
+   "tokens_in": 1890,
+   "tokens_out": 541,
+   "seconds": 5.756355285644531
+  },
+  {
+   "bill_id": "tricky-16",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007704,
+   "tokens_in": 1890,
+   "tokens_out": 541,
+   "seconds": 5.756383419036865,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

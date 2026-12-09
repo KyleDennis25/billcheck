@@ -1,0 +1,75 @@
+{
+ "bill_id": "clean-05",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "71260"
+    ],
+    "explanation": "A CT scan of the chest with contrast (71260) should normally only be billed with a quantity of 1 for a single diagnostic session. Billing 2 units of this service appears to be a units error."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "71260"
+     ]
+    ]
+   ],
+   "cost": 0.0030225,
+   "seconds": 3.071763038635254,
+   "tokens_in": 383,
+   "tokens_out": 272
+  },
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0057435,
+   "tokens_in": 1603,
+   "tokens_out": 371,
+   "seconds": 7.167614936828613
+  },
+  {
+   "bill_id": "clean-05",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0057435,
+   "tokens_in": 1603,
+   "tokens_out": 371,
+   "seconds": 7.16765570640564,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "bill_id": "tricky-05",
+ "run": 2,
+ "errors": [],
+ "plain": {
+  "flags": []
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-05",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "plain",
+   "pred": [],
+   "cost": 0.007278000000000001,
+   "seconds": 5.880715847015381,
+   "tokens_in": 418,
+   "tokens_out": 739
+  },
+  {
+   "bill_id": "tricky-05",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0067395,
+   "tokens_in": 1733,
+   "tokens_out": 460,
+   "seconds": 7.400785684585571
+  },
+  {
+   "bill_id": "tricky-05",
+   "category": "tricky",
+   "run": 2,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0067395,
+   "tokens_in": 1733,
+   "tokens_out": 460,
+   "seconds": 7.400834798812866,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

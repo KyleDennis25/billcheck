@@ -1,0 +1,75 @@
+{
+ "bill_id": "tricky-09",
+ "run": 1,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "units",
+    "codes": [
+     "36415"
+    ],
+    "explanation": "Venipuncture (blood draw) code 36415 should typically only be billed once per day/encounter, regardless of how many tubes of blood are drawn."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "units",
+     [
+      "36415"
+     ]
+    ]
+   ],
+   "cost": 0.0055065,
+   "seconds": 3.993403911590576,
+   "tokens_in": 539,
+   "tokens_out": 522
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.008112000000000001,
+   "tokens_in": 2222,
+   "tokens_out": 531,
+   "seconds": 6.110151529312134
+  },
+  {
+   "bill_id": "tricky-09",
+   "category": "tricky",
+   "run": 1,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.008112000000000001,
+   "tokens_in": 2222,
+   "tokens_out": 531,
+   "seconds": 6.110228538513184,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

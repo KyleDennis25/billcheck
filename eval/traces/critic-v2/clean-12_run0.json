@@ -1,0 +1,88 @@
+{
+ "bill_id": "clean-12",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "other",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "CPT 96372 (therapeutic injection administration) is billed without an accompanying J-code or HCPCS code for the actual drug/substance administered."
+   },
+   {
+    "kind": "price",
+    "codes": [
+     "96372"
+    ],
+    "explanation": "The charge of $160.65 for a therapeutic injection administration (CPT 96372) is significantly above the average national Medicare rate and standard commercial insurance allowable amounts for this service."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "other",
+     [
+      "96372"
+     ]
+    ],
+    [
+     "price",
+     [
+      "96372"
+     ]
+    ]
+   ],
+   "cost": 0.005553,
+   "seconds": 3.787048101425171,
+   "tokens_in": 444,
+   "tokens_out": 543
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.0053205,
+   "tokens_in": 1735,
+   "tokens_out": 302,
+   "seconds": 4.8120200634002686
+  },
+  {
+   "bill_id": "clean-12",
+   "category": "clean",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.0053205,
+   "tokens_in": 1735,
+   "tokens_out": 302,
+   "seconds": 4.812065124511719,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

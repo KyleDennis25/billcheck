@@ -1,0 +1,90 @@
+{
+ "bill_id": "tricky-10",
+ "run": 0,
+ "errors": [],
+ "plain": {
+  "flags": [
+   {
+    "kind": "bundling",
+    "codes": [
+     "99285",
+     "99291"
+    ],
+    "explanation": "Emergency department visit code 99285 and critical care code 99291 cannot be billed together for the same encounter. Critical care services typically encompass the evaluation and management of the patient, making the separate ER visit charge a bundling error."
+   },
+   {
+    "kind": "units",
+    "codes": [
+     "73610"
+    ],
+    "explanation": "Two units of an ankle x-ray (CPT 73610) were billed. A single ankle x-ray code is typically billed per joint, and bilateral procedures are usually billed with modifier 50 or on separate lines rather than multiple units of the same code."
+   }
+  ]
+ },
+ "extraction": {
+  "status": "ok",
+  "exact": true
+ },
+ "drafts": [],
+ "tool_calls": [
+  "find_duplicates",
+  "check_bundling",
+  "check_units",
+  "lookup_medicare_rate"
+ ],
+ "critic_rejected": [],
+ "records": [
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "plain",
+   "pred": [
+    [
+     "bundling",
+     [
+      "99285",
+      "99291"
+     ]
+    ],
+    [
+     "units",
+     [
+      "73610"
+     ]
+    ]
+   ],
+   "cost": 0.0082785,
+   "seconds": 8.96259093284607,
+   "tokens_in": 473,
+   "tokens_out": 841
+  },
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_nocritic",
+   "pred": [],
+   "cost": 0.007372500000000001,
+   "tokens_in": 2101,
+   "tokens_out": 469,
+   "seconds": 6.7923583984375
+  },
+  {
+   "bill_id": "tricky-10",
+   "category": "tricky",
+   "run": 0,
+   "truth": [],
+   "mode": "agent_full",
+   "pred": [],
+   "cost": 0.007372500000000001,
+   "tokens_in": 2101,
+   "tokens_out": 469,
+   "seconds": 6.792394161224365,
+   "critic_rejected_true": 0,
+   "critic_rejected_false": 0
+  }
+ ]
+}

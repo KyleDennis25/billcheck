@@ -6,7 +6,7 @@ from fastapi import FastAPI, UploadFile
 from fastapi.responses import FileResponse, JSONResponse
 from pydantic import BaseModel
 
-from .agent import run_agent
+from .agent import CHECKS, run_agent
 from .extract import extract_bill, pdf_to_text
 from .letter import draft_letter
 from .llm import Usage
@@ -102,7 +102,10 @@ def audit(request: AuditRequest):
         return error(f"The model call failed: {type(e).__name__}: {str(e)[:200]}", 502)
     session_id = str(uuid.uuid4())
     sessions[session_id] = {"items": request.items, "result": result, "report": report}
-    return {"session_id": session_id, "report": report, "usage": usage_dict(usage)}
+    # What each check returned, for the cards in the page. The checks are plain code, so rerunning them is free.
+    checks = [{"name": name, **CHECKS[name][0](request.items).model_dump()}
+              for name in dict.fromkeys(result.tool_calls)]
+    return {"session_id": session_id, "report": report, "checks": checks, "usage": usage_dict(usage)}
 
 
 @app.post("/answer")
